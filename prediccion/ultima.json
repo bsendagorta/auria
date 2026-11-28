@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T21:44+01:00",
+ "generado": "2026-11-28T22:00+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
@@ -7,8 +7,8 @@
   "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 3.8,
-  "normal_6h": 3.6,
+  "salidas_esperadas_6h": 3.7,
+  "normal_6h": 3.5,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
    "desde_8": 0,
@@ -17,422 +17,24 @@
  },
  "parques": [
   {
-   "id": "ARTAZA",
-   "nombre": "Artaza (Leioa)",
-   "lat": 43.335,
-   "lon": -2.987,
-   "salidas_esperadas_6h": 0.78,
-   "normal_6h": 0.72,
-   "prob_6h": 0.54,
-   "ratio_max": 1.28,
-   "nivel": "verde",
-   "hora_pico": "2026-11-28T21:00:00",
-   "factores": [
-    "☔ Lluvia persistente / suelo saturado",
-    "Accidentes de tráfico activos en la zona",
-    "Incidencias de seguridad vial (objetos, desprendimientos)",
-    "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Noche de fin de semana"
-   ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
-   "situaciones_6h": [
-    "LLUVIA_PERSISTENTE"
-   ],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.1616,
-     "prob": 0.149,
-     "normal": 0.1262,
-     "ratio": 1.28,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0532,
-       "mult": 1.57
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0341,
-       "mult": 1.87
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Accidentes de tráfico activos en la zona",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 13.8,
-      "humedad": 67.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 18.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 11.4,
-      "dir_viento": 145.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 0.8,
-      "lluvia_72h": 64.4,
-      "ola_m": 2.0
-     }
-    },
-    {
-     "hora": "2026-11-28T22:00:00",
-     "lambda": 0.136,
-     "prob": 0.127,
-     "normal": 0.1217,
-     "ratio": 1.12,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0339,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0279,
-       "mult": 2.03
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Accidentes de tráfico activos en la zona",
-      "Incidencias de seguridad vial (objetos, desprendimientos)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 14.1,
-      "humedad": 64.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 24.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 14.5,
-      "dir_viento": 145.0,
-      "factor_racha": 1.7,
-      "dpresion_12h": 0.9,
-      "lluvia_72h": 57.5,
-      "ola_m": 2.0
-     }
-    },
-    {
-     "hora": "2026-11-28T23:00:00",
-     "lambda": 0.1245,
-     "prob": 0.117,
-     "normal": 0.1206,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0339,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0196,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 14.0,
-      "humedad": 65.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 24.5,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 14.9,
-      "dir_viento": 148.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 1.1,
-      "lluvia_72h": 49.4,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-29T00:00:00",
-     "lambda": 0.1226,
-     "prob": 0.115,
-     "normal": 0.1192,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0339,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0196,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.6,
-      "humedad": 66.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 22.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 13.6,
-      "dir_viento": 143.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 1.6,
-      "lluvia_72h": 42.2,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-29T01:00:00",
-     "lambda": 0.1185,
-     "prob": 0.112,
-     "normal": 0.1161,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0339,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0196,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.3,
-      "humedad": 66.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 21.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 12.9,
-      "dir_viento": 142.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 2.2,
-      "lluvia_72h": 35.5,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-29T02:00:00",
-     "lambda": 0.1133,
-     "prob": 0.107,
-     "normal": 0.1121,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0339,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0271,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0196,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.9,
-      "humedad": 68.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 20.5,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 12.3,
-      "dir_viento": 135.0,
-      "factor_racha": 1.7,
-      "dpresion_12h": 2.4,
-      "lluvia_72h": 30.7,
-      "ola_m": 1.9
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "BI-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0118,
-     "prob": 0.0117,
-     "accidentes_anio": 28.143,
-     "pct_graves": 3.6,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0105,
-     "prob": 0.0104,
-     "accidentes_anio": 25.0,
-     "pct_graves": 4.6,
-     "hora_pico": 7,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-637",
-     "km_ini": 5,
-     "km_fin": 10,
-     "esperados": 0.0048,
-     "prob": 0.0048,
-     "accidentes_anio": 11.429,
-     "pct_graves": 5.0,
-     "hora_pico": 18,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
-  {
    "id": "DERIO",
    "nombre": "Derio",
    "lat": 43.293,
    "lon": -2.884,
-   "salidas_esperadas_6h": 0.33,
-   "normal_6h": 0.3,
-   "prob_6h": 0.284,
-   "ratio_max": 1.26,
+   "salidas_esperadas_6h": 0.31,
+   "normal_6h": 0.29,
+   "prob_6h": 0.268,
+   "ratio_max": 1.14,
    "nivel": "verde",
-   "hora_pico": "2026-11-28T21:00:00",
+   "hora_pico": "2026-11-28T22:00:00",
    "factores": [
-    "☔ Lluvia persistente / suelo saturado",
-    "Accidentes de tráfico activos en la zona",
-    "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Noche de fin de semana"
+    "Noche de fin de semana",
+    "Accidentes de tráfico activos en la zona"
    ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
-   "situaciones_6h": [
-    "LLUVIA_PERSISTENTE"
-   ],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.0718,
-     "prob": 0.069,
-     "normal": 0.0569,
-     "ratio": 1.26,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0236,
-       "mult": 1.56
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0177,
-       "mult": 1.57
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0099,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Accidentes de tráfico activos en la zona",
-      "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 11.7,
-      "humedad": 76.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 15.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 4.9,
-      "dir_viento": 107.0,
-      "factor_racha": 3.0,
-      "dpresion_12h": 0.8,
-      "lluvia_72h": 65.1,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-28T22:00:00",
      "lambda": 0.0593,
@@ -481,21 +83,21 @@
     },
     {
      "hora": "2026-11-28T23:00:00",
-     "lambda": 0.0523,
-     "prob": 0.051,
+     "lambda": 0.0555,
+     "prob": 0.054,
      "normal": 0.0499,
-     "ratio": 1.05,
+     "ratio": 1.11,
      "nivel": "verde",
      "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0138,
+       "mult": 1.69
+      },
       {
        "familia": "METEO_ASISTENCIA",
        "lambda": 0.0113,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0106,
-       "mult": 1.3
       },
       {
        "familia": "INCENDIO_FORESTAL_EXTERIOR",
@@ -504,7 +106,8 @@
       }
      ],
      "factores": [
-      "Noche de fin de semana"
+      "Noche de fin de semana",
+      "Accidentes de tráfico activos en la zona"
      ],
      "situaciones": [],
      "situacion_txt": "",
@@ -658,6 +261,51 @@
       "lluvia_72h": 40.8,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0466,
+     "prob": 0.046,
+     "normal": 0.0455,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0113,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0099,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0077,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 9.9,
+      "humedad": 79.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 8.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 6.2,
+      "dir_viento": 92.0,
+      "factor_racha": 1.3,
+      "dpresion_12h": 3.2,
+      "lluvia_72h": 32.6,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -665,8 +313,8 @@
      "carretera": "N-637",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.006,
-     "prob": 0.006,
+     "esperados": 0.0047,
+     "prob": 0.0047,
      "accidentes_anio": 17.286,
      "pct_graves": 5.8,
      "hora_pico": 14,
@@ -677,8 +325,8 @@
      "carretera": "N-637",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0029,
-     "prob": 0.0029,
+     "esperados": 0.0023,
+     "prob": 0.0023,
      "accidentes_anio": 8.429,
      "pct_graves": 5.1,
      "hora_pico": 7,
@@ -689,11 +337,681 @@
      "carretera": "BI-631",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0028,
-     "prob": 0.0028,
+     "esperados": 0.0022,
+     "prob": 0.0022,
      "accidentes_anio": 8.143,
      "pct_graves": 1.8,
      "hora_pico": 13,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "ARTAZA",
+   "nombre": "Artaza (Leioa)",
+   "lat": 43.335,
+   "lon": -2.987,
+   "salidas_esperadas_6h": 0.74,
+   "normal_6h": 0.7,
+   "prob_6h": 0.522,
+   "ratio_max": 1.12,
+   "nivel": "verde",
+   "hora_pico": "2026-11-28T22:00:00",
+   "factores": [
+    "Noche de fin de semana",
+    "Accidentes de tráfico activos en la zona",
+    "Incidencias de seguridad vial (objetos, desprendimientos)"
+   ],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-11-28T22:00:00",
+     "lambda": 0.136,
+     "prob": 0.127,
+     "normal": 0.1217,
+     "ratio": 1.12,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0279,
+       "mult": 2.03
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 14.1,
+      "humedad": 64.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 24.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 14.5,
+      "dir_viento": 145.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": 0.9,
+      "lluvia_72h": 57.5,
+      "ola_m": 2.0
+     }
+    },
+    {
+     "hora": "2026-11-28T23:00:00",
+     "lambda": 0.1338,
+     "prob": 0.125,
+     "normal": 0.1206,
+     "ratio": 1.11,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0257,
+       "mult": 2.03
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 14.0,
+      "humedad": 65.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 24.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 14.9,
+      "dir_viento": 148.0,
+      "factor_racha": 1.6,
+      "dpresion_12h": 1.1,
+      "lluvia_72h": 49.4,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-29T00:00:00",
+     "lambda": 0.1226,
+     "prob": 0.115,
+     "normal": 0.1192,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0196,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.6,
+      "humedad": 66.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 22.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 13.6,
+      "dir_viento": 143.0,
+      "factor_racha": 1.6,
+      "dpresion_12h": 1.6,
+      "lluvia_72h": 42.2,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-29T01:00:00",
+     "lambda": 0.1185,
+     "prob": 0.112,
+     "normal": 0.1161,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0196,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.3,
+      "humedad": 66.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 21.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 12.9,
+      "dir_viento": 142.0,
+      "factor_racha": 1.6,
+      "dpresion_12h": 2.2,
+      "lluvia_72h": 35.5,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-29T02:00:00",
+     "lambda": 0.1133,
+     "prob": 0.107,
+     "normal": 0.1121,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0196,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.9,
+      "humedad": 68.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 20.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 12.3,
+      "dir_viento": 135.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": 2.4,
+      "lluvia_72h": 30.7,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.1149,
+     "prob": 0.109,
+     "normal": 0.1133,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0196,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.2,
+      "humedad": 70.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 19.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 11.6,
+      "dir_viento": 118.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": 3.0,
+      "lluvia_72h": 24.8,
+      "ola_m": 1.9
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "BI-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0096,
+     "prob": 0.0095,
+     "accidentes_anio": 28.143,
+     "pct_graves": 3.6,
+     "hora_pico": 14,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "N-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0085,
+     "prob": 0.0085,
+     "accidentes_anio": 25.0,
+     "pct_graves": 4.6,
+     "hora_pico": 7,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-637",
+     "km_ini": 5,
+     "km_fin": 10,
+     "esperados": 0.0039,
+     "prob": 0.0039,
+     "accidentes_anio": 11.429,
+     "pct_graves": 5.0,
+     "hora_pico": 18,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "IURRETA",
+   "nombre": "Iurreta",
+   "lat": 43.176,
+   "lon": -2.634,
+   "salidas_esperadas_6h": 0.34,
+   "normal_6h": 0.32,
+   "prob_6h": 0.288,
+   "ratio_max": 1.12,
+   "nivel": "verde",
+   "hora_pico": "2026-11-28T22:00:00",
+   "factores": [
+    "Noche de fin de semana",
+    "Accidentes de tráfico activos en la zona",
+    "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+   ],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-11-28T22:00:00",
+     "lambda": 0.0641,
+     "prob": 0.062,
+     "normal": 0.0573,
+     "ratio": 1.12,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0139,
+       "mult": 1.94
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Accidentes de tráfico activos en la zona",
+      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 9.7,
+      "humedad": 86.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 5.8,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 3.5,
+      "dir_viento": 66.0,
+      "factor_racha": 1.2,
+      "dpresion_12h": 0.8,
+      "lluvia_72h": 47.3,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-28T23:00:00",
+     "lambda": 0.0579,
+     "prob": 0.056,
+     "normal": 0.0541,
+     "ratio": 1.07,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Accidentes de tráfico activos en la zona",
+      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 9.4,
+      "humedad": 86.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 5.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 2.9,
+      "dir_viento": 60.0,
+      "factor_racha": 1.0,
+      "dpresion_12h": 1.2,
+      "lluvia_72h": 45.1,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-29T00:00:00",
+     "lambda": 0.0558,
+     "prob": 0.054,
+     "normal": 0.0539,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.9,
+      "humedad": 86.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 5.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 3.5,
+      "dir_viento": 66.0,
+      "factor_racha": 1.0,
+      "dpresion_12h": 1.6,
+      "lluvia_72h": 41.6,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-29T01:00:00",
+     "lambda": 0.0551,
+     "prob": 0.054,
+     "normal": 0.0535,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.9,
+      "humedad": 85.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 4.2,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 2.6,
+      "dir_viento": 70.0,
+      "factor_racha": 0.8,
+      "dpresion_12h": 2.2,
+      "lluvia_72h": 37.8,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-29T02:00:00",
+     "lambda": 0.0538,
+     "prob": 0.052,
+     "normal": 0.0529,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.8,
+      "humedad": 85.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 2.9,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 1.0,
+      "dir_viento": 45.0,
+      "factor_racha": 0.6,
+      "dpresion_12h": 2.5,
+      "lluvia_72h": 32.5,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0534,
+     "prob": 0.052,
+     "normal": 0.0527,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.6,
+      "humedad": 86.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 2.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 2.1,
+      "dir_viento": 61.0,
+      "factor_racha": 0.5,
+      "dpresion_12h": 3.2,
+      "lluvia_72h": 25.7,
+      "ola_m": null
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "N-634",
+     "km_ini": 80,
+     "km_fin": 85,
+     "esperados": 0.0032,
+     "prob": 0.0032,
+     "accidentes_anio": 9.857,
+     "pct_graves": 7.2,
+     "hora_pico": 10,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "N-634",
+     "km_ini": 85,
+     "km_fin": 90,
+     "esperados": 0.0027,
+     "prob": 0.0027,
+     "accidentes_anio": 8.571,
+     "pct_graves": 15.0,
+     "hora_pico": 14,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "N-634",
+     "km_ini": 90,
+     "km_fin": 95,
+     "esperados": 0.0019,
+     "prob": 0.0019,
+     "accidentes_anio": 5.857,
+     "pct_graves": 22.0,
+     "hora_pico": 20,
      "imd": null,
      "ip": null
     }
@@ -704,77 +1022,21 @@
    "nombre": "Basauri",
    "lat": 43.237,
    "lon": -2.885,
-   "salidas_esperadas_6h": 0.62,
-   "normal_6h": 0.59,
-   "prob_6h": 0.464,
-   "ratio_max": 1.15,
+   "salidas_esperadas_6h": 0.6,
+   "normal_6h": 0.58,
+   "prob_6h": 0.454,
+   "ratio_max": 1.1,
    "nivel": "verde",
-   "hora_pico": "2026-11-28T21:00:00",
+   "hora_pico": "2026-11-28T22:00:00",
    "factores": [
-    "☔ Lluvia persistente / suelo saturado",
+    "Noche de fin de semana",
     "Incidencias de seguridad vial (objetos, desprendimientos)",
-    "Evento: Fiestas: Programa Fiestas de Zugutzu 2026 en Galdakao",
-    "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Noche de fin de semana"
+    "Evento: Fiestas: Programa Fiestas de Zugutzu 2026 en Galdakao"
    ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
-   "situaciones_6h": [
-    "LLUVIA_PERSISTENTE"
-   ],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.1169,
-     "prob": 0.11,
-     "normal": 0.1015,
-     "ratio": 1.15,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0295,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.02,
-       "mult": 1.57
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0189,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Evento: Fiestas: Programa Fiestas de Zugutzu 2026 en Galdakao",
-      "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 13.6,
-      "humedad": 68.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 15.8,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 10.5,
-      "dir_viento": 176.0,
-      "factor_racha": 1.5,
-      "dpresion_12h": 0.6,
-      "lluvia_72h": 61.9,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-28T22:00:00",
      "lambda": 0.1117,
@@ -824,10 +1086,10 @@
     },
     {
      "hora": "2026-11-28T23:00:00",
-     "lambda": 0.106,
-     "prob": 0.101,
+     "lambda": 0.1101,
+     "prob": 0.104,
      "normal": 0.1009,
-     "ratio": 1.05,
+     "ratio": 1.09,
      "nivel": "verde",
      "familias_top": [
       {
@@ -841,13 +1103,14 @@
        "mult": 1.0
       },
       {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.016,
-       "mult": 1.0
+       "familia": "TRAFICO",
+       "lambda": 0.0185,
+       "mult": 1.79
       }
      ],
      "factores": [
       "Noche de fin de semana",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Evento: Fiestas: Programa Fiestas de Zugutzu 2026 en Galdakao"
      ],
      "situaciones": [],
@@ -1004,6 +1267,51 @@
       "lluvia_72h": 27.8,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0938,
+     "prob": 0.089,
+     "normal": 0.093,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0295,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0189,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.016,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.1,
+      "humedad": 70.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 16.7,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 8.6,
+      "dir_viento": 121.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 3.3,
+      "lluvia_72h": 21.1,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -1011,8 +1319,8 @@
      "carretera": "N-634",
      "km_ini": 100,
      "km_fin": 105,
-     "esperados": 0.0058,
-     "prob": 0.0058,
+     "esperados": 0.0047,
+     "prob": 0.0047,
      "accidentes_anio": 16.429,
      "pct_graves": 2.6,
      "hora_pico": 17,
@@ -1023,8 +1331,8 @@
      "carretera": "N-634",
      "km_ini": 95,
      "km_fin": 100,
-     "esperados": 0.0044,
-     "prob": 0.0044,
+     "esperados": 0.0035,
+     "prob": 0.0035,
      "accidentes_anio": 12.429,
      "pct_graves": 14.9,
      "hora_pico": 16,
@@ -1035,356 +1343,13 @@
      "carretera": "A-8",
      "km_ini": 110,
      "km_fin": 115,
-     "esperados": 0.0037,
-     "prob": 0.0037,
+     "esperados": 0.003,
+     "prob": 0.003,
      "accidentes_anio": 10.429,
      "pct_graves": 2.7,
      "hora_pico": 14,
      "imd": 45083,
      "ip": 12.7
-    }
-   ]
-  },
-  {
-   "id": "URIOSTE",
-   "nombre": "Urioste (Ortuella)",
-   "lat": 43.3075,
-   "lon": -3.051,
-   "salidas_esperadas_6h": 1.24,
-   "normal_6h": 1.2,
-   "prob_6h": 0.712,
-   "ratio_max": 1.14,
-   "nivel": "verde",
-   "hora_pico": "2026-11-28T21:00:00",
-   "factores": [
-    "☔ Lluvia persistente / suelo saturado",
-    "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026",
-    "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Noche de fin de semana"
-   ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
-   "situaciones_6h": [
-    "LLUVIA_PERSISTENTE"
-   ],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.2337,
-     "prob": 0.208,
-     "normal": 0.2056,
-     "ratio": 1.14,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.067,
-       "mult": 1.57
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026",
-      "Lluvia persistente: accidentes ×1.2 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 15.0,
-      "humedad": 63.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 24.5,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 15.1,
-      "dir_viento": 205.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 1.0,
-      "lluvia_72h": 64.6,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-28T22:00:00",
-     "lambda": 0.2057,
-     "prob": 0.186,
-     "normal": 0.2024,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0427,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 14.2,
-      "humedad": 65.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 16.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 14.9,
-      "dir_viento": 212.0,
-      "factor_racha": 1.1,
-      "dpresion_12h": 0.9,
-      "lluvia_72h": 58.6,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-28T23:00:00",
-     "lambda": 0.2028,
-     "prob": 0.184,
-     "normal": 0.2004,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0427,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.5,
-      "humedad": 68.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 16.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 14.8,
-      "dir_viento": 214.0,
-      "factor_racha": 1.1,
-      "dpresion_12h": 1.1,
-      "lluvia_72h": 52.3,
-      "ola_m": 1.9
-     }
-    },
-    {
-     "hora": "2026-11-29T00:00:00",
-     "lambda": 0.2012,
-     "prob": 0.182,
-     "normal": 0.1993,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0427,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.2,
-      "humedad": 69.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 19.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 16.5,
-      "dir_viento": 216.0,
-      "factor_racha": 1.2,
-      "dpresion_12h": 1.2,
-      "lluvia_72h": 39.5,
-      "ola_m": 1.8
-     }
-    },
-    {
-     "hora": "2026-11-29T01:00:00",
-     "lambda": 0.2008,
-     "prob": 0.182,
-     "normal": 0.199,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0427,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.8,
-      "humedad": 65.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 33.6,
-      "viento_sur": true,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 18.0,
-      "dir_viento": 216.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": 2.1,
-      "lluvia_72h": 29.6,
-      "ola_m": 1.8
-     }
-    },
-    {
-     "hora": "2026-11-29T02:00:00",
-     "lambda": 0.199,
-     "prob": 0.18,
-     "normal": 0.1982,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0645,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0427,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0389,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 14.1,
-      "humedad": 64.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 36.2,
-      "viento_sur": true,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 17.4,
-      "dir_viento": 216.0,
-      "factor_racha": 2.1,
-      "dpresion_12h": 2.0,
-      "lluvia_72h": 20.7,
-      "ola_m": 1.8
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "A-8",
-     "km_ini": 120,
-     "km_fin": 125,
-     "esperados": 0.013,
-     "prob": 0.0129,
-     "accidentes_anio": 27.714,
-     "pct_graves": 6.7,
-     "hora_pico": 14,
-     "imd": 78380,
-     "ip": 19.4
-    },
-    {
-     "carretera": "A-8",
-     "km_ini": 125,
-     "km_fin": 130,
-     "esperados": 0.0073,
-     "prob": 0.0073,
-     "accidentes_anio": 15.571,
-     "pct_graves": 2.8,
-     "hora_pico": 15,
-     "imd": 23330,
-     "ip": 36.6
-    },
-    {
-     "carretera": "N-637",
-     "km_ini": 5,
-     "km_fin": 10,
-     "esperados": 0.0056,
-     "prob": 0.0056,
-     "accidentes_anio": 12.0,
-     "pct_graves": 0.0,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
     }
    ]
   },
@@ -1395,63 +1360,18 @@
    "lon": -3.137,
    "salidas_esperadas_6h": 0.19,
    "normal_6h": 0.18,
-   "prob_6h": 0.175,
+   "prob_6h": 0.172,
    "ratio_max": 1.07,
    "nivel": "verde",
    "hora_pico": "2026-11-28T22:00:00",
    "factores": [
-    "Evento: Festival: Enkarzine 2026 - Festival internacional de Cortometrajes",
-    "Noche de fin de semana"
+    "Noche de fin de semana",
+    "Evento: Festival: Enkarzine 2026 - Festival internacional de Cortometrajes"
    ],
    "situacion_ahora": "",
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.0336,
-     "prob": 0.033,
-     "normal": 0.0328,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0083,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0066,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0062,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Festival: Enkarzine 2026 - Festival internacional de Cortometrajes"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.2,
-      "humedad": 75.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 9.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.5,
-      "dir_viento": 119.0,
-      "factor_racha": 1.8,
-      "dpresion_12h": 1.0,
-      "lluvia_72h": 37.1,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-28T22:00:00",
      "lambda": 0.034,
@@ -1680,6 +1600,51 @@
       "lluvia_72h": 20.2,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0297,
+     "prob": 0.029,
+     "normal": 0.0292,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0083,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0066,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0062,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 10.5,
+      "humedad": 79.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 9.3,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 3.6,
+      "dir_viento": 81.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 3.4,
+      "lluvia_72h": 14.0,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -1687,8 +1652,8 @@
      "carretera": "BI-636",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0018,
-     "prob": 0.0018,
+     "esperados": 0.0015,
+     "prob": 0.0015,
      "accidentes_anio": 4.714,
      "pct_graves": 18.2,
      "hora_pico": 8,
@@ -1699,8 +1664,8 @@
      "carretera": "BI-636",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0013,
-     "prob": 0.0013,
+     "esperados": 0.001,
+     "prob": 0.001,
      "accidentes_anio": 3.286,
      "pct_graves": 4.3,
      "hora_pico": 18,
@@ -1711,344 +1676,11 @@
      "carretera": "BI-3651",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0012,
-     "prob": 0.0012,
+     "esperados": 0.0009,
+     "prob": 0.0009,
      "accidentes_anio": 3.0,
      "pct_graves": 14.3,
      "hora_pico": 11,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
-  {
-   "id": "IURRETA",
-   "nombre": "Iurreta",
-   "lat": 43.176,
-   "lon": -2.634,
-   "salidas_esperadas_6h": 0.34,
-   "normal_6h": 0.33,
-   "prob_6h": 0.29,
-   "ratio_max": 1.06,
-   "nivel": "verde",
-   "hora_pico": "2026-11-28T22:00:00",
-   "factores": [
-    "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026",
-    "Noche de fin de semana"
-   ],
-   "situacion_ahora": "",
-   "situaciones_6h": [],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.0611,
-     "prob": 0.059,
-     "normal": 0.0597,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.011,
-       "mult": 1.15
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 9.9,
-      "humedad": 88.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.1,
-      "racha_kmh": 5.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 5.4,
-      "dir_viento": 90.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": 0.7,
-      "lluvia_72h": 55.0,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-11-28T22:00:00",
-     "lambda": 0.0609,
-     "prob": 0.059,
-     "normal": 0.0573,
-     "ratio": 1.06,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0107,
-       "mult": 1.49
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 9.7,
-      "humedad": 86.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 5.8,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 3.5,
-      "dir_viento": 66.0,
-      "factor_racha": 1.2,
-      "dpresion_12h": 0.8,
-      "lluvia_72h": 47.3,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-11-28T23:00:00",
-     "lambda": 0.0561,
-     "prob": 0.055,
-     "normal": 0.0541,
-     "ratio": 1.04,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0088,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 9.4,
-      "humedad": 86.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 5.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 2.9,
-      "dir_viento": 60.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": 1.2,
-      "lluvia_72h": 45.1,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-11-29T00:00:00",
-     "lambda": 0.0558,
-     "prob": 0.054,
-     "normal": 0.0539,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0088,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 8.9,
-      "humedad": 86.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 5.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 3.5,
-      "dir_viento": 66.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": 1.6,
-      "lluvia_72h": 41.6,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-11-29T01:00:00",
-     "lambda": 0.0551,
-     "prob": 0.054,
-     "normal": 0.0535,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0088,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana",
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 8.9,
-      "humedad": 85.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 4.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 2.6,
-      "dir_viento": 70.0,
-      "factor_racha": 0.8,
-      "dpresion_12h": 2.2,
-      "lluvia_72h": 37.8,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-11-29T02:00:00",
-     "lambda": 0.0538,
-     "prob": 0.052,
-     "normal": 0.0529,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0159,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0107,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0088,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Noche de fin de semana"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 8.8,
-      "humedad": 85.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 2.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 1.0,
-      "dir_viento": 45.0,
-      "factor_racha": 0.6,
-      "dpresion_12h": 2.5,
-      "lluvia_72h": 32.5,
-      "ola_m": null
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "N-634",
-     "km_ini": 80,
-     "km_fin": 85,
-     "esperados": 0.0041,
-     "prob": 0.0041,
-     "accidentes_anio": 9.857,
-     "pct_graves": 7.2,
-     "hora_pico": 10,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-634",
-     "km_ini": 85,
-     "km_fin": 90,
-     "esperados": 0.0036,
-     "prob": 0.0036,
-     "accidentes_anio": 8.571,
-     "pct_graves": 15.0,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-634",
-     "km_ini": 90,
-     "km_fin": 95,
-     "esperados": 0.0024,
-     "prob": 0.0024,
-     "accidentes_anio": 5.857,
-     "pct_graves": 22.0,
-     "hora_pico": 20,
      "imd": null,
      "ip": null
     }
@@ -2061,63 +1693,18 @@
    "lon": -2.64,
    "salidas_esperadas_6h": 0.16,
    "normal_6h": 0.15,
-   "prob_6h": 0.146,
+   "prob_6h": 0.144,
    "ratio_max": 1.04,
    "nivel": "verde",
    "hora_pico": "2026-11-28T22:00:00",
    "factores": [
-    "Evento: Fiestas: Programa Fiestas Santa Catalina 2026 en Mundaka",
-    "Noche de fin de semana"
+    "Noche de fin de semana",
+    "Evento: Fiestas: Programa Fiestas Santa Catalina 2026 en Mundaka"
    ],
    "situacion_ahora": "",
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.027,
-     "prob": 0.027,
-     "normal": 0.0267,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0096,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0065,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0035,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiestas: Programa Fiestas Santa Catalina 2026 en Mundaka"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 9.7,
-      "humedad": 86.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 3.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 4.5,
-      "dir_viento": 119.0,
-      "factor_racha": 0.6,
-      "dpresion_12h": 0.9,
-      "lluvia_72h": 33.7,
-      "ola_m": 1.4
-     }
-    },
     {
      "hora": "2026-11-28T22:00:00",
      "lambda": 0.0273,
@@ -2346,6 +1933,51 @@
       "lluvia_72h": 26.6,
       "ola_m": 1.3
      }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0251,
+     "prob": 0.025,
+     "normal": 0.025,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0096,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0065,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0035,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.5,
+      "humedad": 87.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 5.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 2.9,
+      "dir_viento": 102.0,
+      "factor_racha": 1.0,
+      "dpresion_12h": 3.1,
+      "lluvia_72h": 24.5,
+      "ola_m": 1.3
+     }
     }
    ],
    "carreteras": [
@@ -2353,8 +1985,8 @@
      "carretera": "BI-635",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0032,
-     "prob": 0.0032,
+     "esperados": 0.0025,
+     "prob": 0.0025,
      "accidentes_anio": 7.857,
      "pct_graves": 7.3,
      "hora_pico": 15,
@@ -2365,8 +1997,8 @@
      "carretera": "BI-631",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0022,
-     "prob": 0.0022,
+     "esperados": 0.0017,
+     "prob": 0.0017,
      "accidentes_anio": 5.429,
      "pct_graves": 10.5,
      "hora_pico": 19,
@@ -2377,8 +2009,8 @@
      "carretera": "BI-2238",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0013,
-     "prob": 0.0013,
+     "esperados": 0.001,
+     "prob": 0.001,
      "accidentes_anio": 3.286,
      "pct_graves": 0.0,
      "hora_pico": 17,
@@ -2394,7 +2026,7 @@
    "lon": -2.497,
    "salidas_esperadas_6h": 0.11,
    "normal_6h": 0.11,
-   "prob_6h": 0.108,
+   "prob_6h": 0.107,
    "ratio_max": 1.04,
    "nivel": "verde",
    "hora_pico": "2026-11-28T22:00:00",
@@ -2405,49 +2037,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-28T21:00:00",
-     "lambda": 0.0193,
-     "prob": 0.019,
-     "normal": 0.0193,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0059,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0056,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0028,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.5,
-      "humedad": 83.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 7.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 1.0,
-      "viento_kmh": 4.1,
-      "dir_viento": 195.0,
-      "factor_racha": 1.5,
-      "dpresion_12h": 0.7,
-      "lluvia_72h": 38.5,
-      "ola_m": 1.7
-     }
-    },
     {
      "hora": "2026-11-28T22:00:00",
      "lambda": 0.02,
@@ -2672,6 +2261,51 @@
       "lluvia_72h": 27.5,
       "ola_m": 1.6
      }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.0186,
+     "prob": 0.018,
+     "normal": 0.0182,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0059,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0056,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0028,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 10.3,
+      "humedad": 78.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 10.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 2.0,
+      "viento_kmh": 5.3,
+      "dir_viento": 248.0,
+      "factor_racha": 2.0,
+      "dpresion_12h": 2.9,
+      "lluvia_72h": 26.1,
+      "ola_m": 1.5
+     }
     }
    ],
    "carreteras": [
@@ -2679,8 +2313,8 @@
      "carretera": "BI-633",
      "km_ini": 55,
      "km_fin": 60,
-     "esperados": 0.0012,
-     "prob": 0.0012,
+     "esperados": 0.0011,
+     "prob": 0.0011,
      "accidentes_anio": 3.571,
      "pct_graves": 12.0,
      "hora_pico": 12,
@@ -2708,6 +2342,339 @@
      "accidentes_anio": 2.857,
      "pct_graves": 20.0,
      "hora_pico": 16,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "URIOSTE",
+   "nombre": "Urioste (Ortuella)",
+   "lat": 43.3075,
+   "lon": -3.051,
+   "salidas_esperadas_6h": 1.21,
+   "normal_6h": 1.2,
+   "prob_6h": 0.701,
+   "ratio_max": 1.02,
+   "nivel": "verde",
+   "hora_pico": "2026-11-28T22:00:00",
+   "factores": [
+    "Noche de fin de semana",
+    "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+   ],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-11-28T22:00:00",
+     "lambda": 0.2057,
+     "prob": 0.186,
+     "normal": 0.2024,
+     "ratio": 1.02,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 14.2,
+      "humedad": 65.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 16.2,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 14.9,
+      "dir_viento": 212.0,
+      "factor_racha": 1.1,
+      "dpresion_12h": 0.9,
+      "lluvia_72h": 58.6,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-28T23:00:00",
+     "lambda": 0.2028,
+     "prob": 0.184,
+     "normal": 0.2004,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.5,
+      "humedad": 68.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 16.2,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 14.8,
+      "dir_viento": 214.0,
+      "factor_racha": 1.1,
+      "dpresion_12h": 1.1,
+      "lluvia_72h": 52.3,
+      "ola_m": 1.9
+     }
+    },
+    {
+     "hora": "2026-11-29T00:00:00",
+     "lambda": 0.2012,
+     "prob": 0.182,
+     "normal": 0.1993,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.2,
+      "humedad": 69.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 19.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 16.5,
+      "dir_viento": 216.0,
+      "factor_racha": 1.2,
+      "dpresion_12h": 1.2,
+      "lluvia_72h": 39.5,
+      "ola_m": 1.8
+     }
+    },
+    {
+     "hora": "2026-11-29T01:00:00",
+     "lambda": 0.2008,
+     "prob": 0.182,
+     "normal": 0.199,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana",
+      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.8,
+      "humedad": 65.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 33.6,
+      "viento_sur": true,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 18.0,
+      "dir_viento": 216.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 2.1,
+      "lluvia_72h": 29.6,
+      "ola_m": 1.8
+     }
+    },
+    {
+     "hora": "2026-11-29T02:00:00",
+     "lambda": 0.199,
+     "prob": 0.18,
+     "normal": 0.1982,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 14.1,
+      "humedad": 64.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 36.2,
+      "viento_sur": true,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 17.4,
+      "dir_viento": 216.0,
+      "factor_racha": 2.1,
+      "dpresion_12h": 2.0,
+      "lluvia_72h": 20.7,
+      "ola_m": 1.8
+     }
+    },
+    {
+     "hora": "2026-11-29T03:00:00",
+     "lambda": 0.1986,
+     "prob": 0.18,
+     "normal": 0.1979,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Noche de fin de semana"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 14.1,
+      "humedad": 63.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 34.0,
+      "viento_sur": true,
+      "dias_sin_lluvia": 1.0,
+      "viento_kmh": 13.6,
+      "dir_viento": 215.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": 2.7,
+      "lluvia_72h": 14.7,
+      "ola_m": 1.8
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "A-8",
+     "km_ini": 120,
+     "km_fin": 125,
+     "esperados": 0.0099,
+     "prob": 0.0098,
+     "accidentes_anio": 27.714,
+     "pct_graves": 6.7,
+     "hora_pico": 14,
+     "imd": 78380,
+     "ip": 19.4
+    },
+    {
+     "carretera": "A-8",
+     "km_ini": 125,
+     "km_fin": 130,
+     "esperados": 0.0055,
+     "prob": 0.0055,
+     "accidentes_anio": 15.571,
+     "pct_graves": 2.8,
+     "hora_pico": 15,
+     "imd": 23330,
+     "ip": 36.6
+    },
+    {
+     "carretera": "N-637",
+     "km_ini": 5,
+     "km_fin": 10,
+     "esperados": 0.0043,
+     "prob": 0.0043,
+     "accidentes_anio": 12.0,
+     "pct_graves": 0.0,
+     "hora_pico": 14,
      "imd": null,
      "ip": null
     }
