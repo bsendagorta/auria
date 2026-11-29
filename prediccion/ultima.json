@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:54+01:00",
+ "generado": "2026-11-29T20:10+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
@@ -7,8 +7,8 @@
   "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 3.9,
-  "normal_6h": 3.8,
+  "salidas_esperadas_6h": 3.8,
+  "normal_6h": 3.6,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
    "desde_8": 0,
@@ -21,9 +21,9 @@
    "nombre": "Artaza (Leioa)",
    "lat": 43.335,
    "lon": -2.987,
-   "salidas_esperadas_6h": 0.82,
-   "normal_6h": 0.75,
-   "prob_6h": 0.561,
+   "salidas_esperadas_6h": 0.79,
+   "normal_6h": 0.71,
+   "prob_6h": 0.547,
    "ratio_max": 1.3,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -38,51 +38,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.1508,
-     "prob": 0.14,
-     "normal": 0.1487,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0491,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.035,
-       "mult": 1.0
-      },
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0156,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 11.9,
-      "humedad": 89.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 3.4,
-      "racha_kmh": 17.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 3.2,
-      "dir_viento": 297.0,
-      "factor_racha": 3.5,
-      "dpresion_12h": 5.7,
-      "lluvia_72h": 3.4,
-      "ola_m": 1.8
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.1624,
@@ -125,17 +80,17 @@
       "viento_kmh": 2.2,
       "dir_viento": 180.0,
       "factor_racha": 0.8,
-      "dpresion_12h": 5.2,
+      "dpresion_12h": 5.1,
       "lluvia_72h": 4.5,
       "ola_m": 1.7
      }
     },
     {
      "hora": "2026-11-29T21:00:00",
-     "lambda": 0.1311,
-     "prob": 0.123,
+     "lambda": 0.1368,
+     "prob": 0.128,
      "normal": 0.1233,
-     "ratio": 1.06,
+     "ratio": 1.11,
      "nivel": "verde",
      "familias_top": [
       {
@@ -149,12 +104,13 @@
        "mult": 1.0
       },
       {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0196,
-       "mult": 1.0
+       "familia": "TRAFICO",
+       "lambda": 0.0247,
+       "mult": 1.61
       }
      ],
      "factores": [
+      "Accidentes de tráfico activos en la zona",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.2 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
      ],
@@ -214,7 +170,7 @@
       "viento_kmh": 3.8,
       "dir_viento": 107.0,
       "factor_racha": 1.2,
-      "dpresion_12h": 2.9,
+      "dpresion_12h": 2.8,
       "lluvia_72h": 4.7,
       "ola_m": 1.7
      }
@@ -310,6 +266,49 @@
       "lluvia_72h": 6.2,
       "ola_m": 1.6
      }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.1121,
+     "prob": 0.106,
+     "normal": 0.1121,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0339,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0271,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0196,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 7.4,
+      "humedad": 96.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 2.8,
+      "racha_kmh": 11.6,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 7.0,
+      "dir_viento": 101.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": 1.9,
+      "lluvia_72h": 6.2,
+      "ola_m": 1.6
+     }
     }
    ],
    "carreteras": [
@@ -317,8 +316,8 @@
      "carretera": "BI-637",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0141,
-     "prob": 0.014,
+     "esperados": 0.0116,
+     "prob": 0.0115,
      "accidentes_anio": 28.143,
      "pct_graves": 3.6,
      "hora_pico": 14,
@@ -329,8 +328,8 @@
      "carretera": "N-637",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0125,
-     "prob": 0.0124,
+     "esperados": 0.0103,
+     "prob": 0.0103,
      "accidentes_anio": 25.0,
      "pct_graves": 4.6,
      "hora_pico": 7,
@@ -341,8 +340,8 @@
      "carretera": "BI-637",
      "km_ini": 5,
      "km_fin": 10,
-     "esperados": 0.0057,
-     "prob": 0.0057,
+     "esperados": 0.0047,
+     "prob": 0.0047,
      "accidentes_anio": 11.429,
      "pct_graves": 5.0,
      "hora_pico": 18,
@@ -356,9 +355,9 @@
    "nombre": "Zalla",
    "lat": 43.213,
    "lon": -3.137,
-   "salidas_esperadas_6h": 0.21,
-   "normal_6h": 0.21,
-   "prob_6h": 0.193,
+   "salidas_esperadas_6h": 0.19,
+   "normal_6h": 0.18,
+   "prob_6h": 0.171,
    "ratio_max": 1.14,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -371,53 +370,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.056,
-     "prob": 0.054,
-     "normal": 0.0541,
-     "ratio": 1.04,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0119,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0114,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0088,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.2 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 9.7,
-      "humedad": 91.0,
-      "lluvia_1h": 0.3,
-      "lluvia_12h": 2.0,
-      "racha_kmh": 5.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 3.1,
-      "dir_viento": 201.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": 5.6,
-      "lluvia_72h": 2.3,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.0389,
@@ -460,17 +412,17 @@
       "viento_kmh": 2.9,
       "dir_viento": 173.0,
       "factor_racha": 0.5,
-      "dpresion_12h": 5.2,
+      "dpresion_12h": 4.9,
       "lluvia_72h": 2.5,
       "ola_m": null
      }
     },
     {
      "hora": "2026-11-29T21:00:00",
-     "lambda": 0.032,
-     "prob": 0.031,
+     "lambda": 0.0333,
+     "prob": 0.033,
      "normal": 0.032,
-     "ratio": 1.0,
+     "ratio": 1.04,
      "nivel": "verde",
      "familias_top": [
       {
@@ -489,7 +441,9 @@
        "mult": 1.0
       }
      ],
-     "factores": [],
+     "factores": [
+      "Accidentes de tráfico activos en la zona"
+     ],
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
@@ -503,7 +457,7 @@
       "viento_kmh": 4.0,
       "dir_viento": 185.0,
       "factor_racha": 0.6,
-      "dpresion_12h": 3.8,
+      "dpresion_12h": 3.9,
       "lluvia_72h": 2.5,
       "ola_m": null
      }
@@ -589,7 +543,7 @@
       "viento_kmh": 2.8,
       "dir_viento": 214.0,
       "factor_racha": 0.3,
-      "dpresion_12h": 2.8,
+      "dpresion_12h": 2.7,
       "lluvia_72h": 2.5,
       "ola_m": null
      }
@@ -636,6 +590,49 @@
       "lluvia_72h": 2.5,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.0281,
+     "prob": 0.028,
+     "normal": 0.0281,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0083,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0066,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0062,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 6.8,
+      "humedad": 94.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 1.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 2.2,
+      "dir_viento": 275.0,
+      "factor_racha": 0.3,
+      "dpresion_12h": 2.6,
+      "lluvia_72h": 2.5,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -643,8 +640,8 @@
      "carretera": "BI-636",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0022,
-     "prob": 0.0022,
+     "esperados": 0.0016,
+     "prob": 0.0016,
      "accidentes_anio": 4.714,
      "pct_graves": 18.2,
      "hora_pico": 8,
@@ -655,8 +652,8 @@
      "carretera": "BI-636",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0016,
-     "prob": 0.0016,
+     "esperados": 0.0011,
+     "prob": 0.0011,
      "accidentes_anio": 3.286,
      "pct_graves": 4.3,
      "hora_pico": 18,
@@ -667,8 +664,8 @@
      "carretera": "BI-3651",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0014,
-     "prob": 0.0014,
+     "esperados": 0.001,
+     "prob": 0.001,
      "accidentes_anio": 3.0,
      "pct_graves": 14.3,
      "hora_pico": 11,
@@ -682,9 +679,9 @@
    "nombre": "Basauri",
    "lat": 43.237,
    "lon": -2.885,
-   "salidas_esperadas_6h": 0.65,
-   "normal_6h": 0.64,
-   "prob_6h": 0.48,
+   "salidas_esperadas_6h": 0.62,
+   "normal_6h": 0.6,
+   "prob_6h": 0.461,
    "ratio_max": 1.08,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -697,51 +694,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.1292,
-     "prob": 0.121,
-     "normal": 0.1273,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0291,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0203,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0197,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiesta local: San Andrés"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.1,
-      "humedad": 87.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.6,
-      "racha_kmh": 7.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 0.8,
-      "dir_viento": 117.0,
-      "factor_racha": 1.6,
-      "dpresion_12h": 5.6,
-      "lluvia_72h": 2.7,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.1172,
@@ -784,7 +736,7 @@
       "viento_kmh": 4.7,
       "dir_viento": 212.0,
       "factor_racha": 1.3,
-      "dpresion_12h": 5.3,
+      "dpresion_12h": 5.2,
       "lluvia_72h": 2.8,
       "ola_m": null
      }
@@ -829,7 +781,7 @@
       "viento_kmh": 4.2,
       "dir_viento": 200.0,
       "factor_racha": 0.8,
-      "dpresion_12h": 4.6,
+      "dpresion_12h": 4.7,
       "lluvia_72h": 2.8,
       "ola_m": null
      }
@@ -919,7 +871,7 @@
       "viento_kmh": 3.0,
       "dir_viento": 149.0,
       "factor_racha": 1.1,
-      "dpresion_12h": 2.8,
+      "dpresion_12h": 2.7,
       "lluvia_72h": 2.8,
       "ola_m": null
      }
@@ -968,6 +920,51 @@
       "lluvia_72h": 2.8,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.093,
+     "prob": 0.089,
+     "normal": 0.0927,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0295,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0189,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.016,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Fiesta local: San Andrés"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.4,
+      "humedad": 90.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 5.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 2.2,
+      "dir_viento": 144.0,
+      "factor_racha": 1.0,
+      "dpresion_12h": 2.2,
+      "lluvia_72h": 2.8,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -975,8 +972,8 @@
      "carretera": "N-634",
      "km_ini": 100,
      "km_fin": 105,
-     "esperados": 0.0097,
-     "prob": 0.0096,
+     "esperados": 0.0078,
+     "prob": 0.0077,
      "accidentes_anio": 16.429,
      "pct_graves": 2.6,
      "hora_pico": 17,
@@ -987,8 +984,8 @@
      "carretera": "N-634",
      "km_ini": 95,
      "km_fin": 100,
-     "esperados": 0.0073,
-     "prob": 0.0073,
+     "esperados": 0.0059,
+     "prob": 0.0059,
      "accidentes_anio": 12.429,
      "pct_graves": 14.9,
      "hora_pico": 16,
@@ -999,8 +996,8 @@
      "carretera": "A-8",
      "km_ini": 110,
      "km_fin": 115,
-     "esperados": 0.0061,
-     "prob": 0.0061,
+     "esperados": 0.0049,
+     "prob": 0.0049,
      "accidentes_anio": 10.429,
      "pct_graves": 2.7,
      "hora_pico": 14,
@@ -1014,10 +1011,10 @@
    "nombre": "Urioste (Ortuella)",
    "lat": 43.3075,
    "lon": -3.051,
-   "salidas_esperadas_6h": 1.27,
-   "normal_6h": 1.24,
-   "prob_6h": 0.718,
-   "ratio_max": 1.04,
+   "salidas_esperadas_6h": 1.23,
+   "normal_6h": 1.21,
+   "prob_6h": 0.708,
+   "ratio_max": 1.06,
    "nivel": "verde",
    "hora_pico": "2026-11-29T21:00:00",
    "factores": [
@@ -1030,52 +1027,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.2366,
-     "prob": 0.211,
-     "normal": 0.2347,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0957,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0465,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0314,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona",
-      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 11.7,
-      "humedad": 83.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.0,
-      "racha_kmh": 18.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 9.4,
-      "dir_viento": 252.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": 5.8,
-      "lluvia_72h": 2.3,
-      "ola_m": 1.7
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.2116,
@@ -1117,17 +1068,17 @@
       "viento_kmh": 5.2,
       "dir_viento": 258.0,
       "factor_racha": 2.7,
-      "dpresion_12h": 5.2,
+      "dpresion_12h": 5.0,
       "lluvia_72h": 2.0,
       "ola_m": 1.6
      }
     },
     {
      "hora": "2026-11-29T21:00:00",
-     "lambda": 0.2121,
-     "prob": 0.191,
+     "lambda": 0.2155,
+     "prob": 0.194,
      "normal": 0.2036,
-     "ratio": 1.04,
+     "ratio": 1.06,
      "nivel": "verde",
      "familias_top": [
       {
@@ -1147,6 +1098,7 @@
       }
      ],
      "factores": [
+      "Accidentes de tráfico activos en la zona",
       "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.2 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
@@ -1301,9 +1253,54 @@
       "viento_kmh": 3.1,
       "dir_viento": 281.0,
       "factor_racha": 2.0,
-      "dpresion_12h": 2.1,
+      "dpresion_12h": 2.0,
       "lluvia_72h": 2.3,
       "ola_m": 1.6
+     }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.197,
+     "prob": 0.179,
+     "normal": 0.1968,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0645,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0427,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0389,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Festival: Jornadas de Novela Histórica de Portugalete 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 8.8,
+      "humedad": 88.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.3,
+      "racha_kmh": 2.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.1,
+      "dir_viento": 303.0,
+      "factor_racha": 0.4,
+      "dpresion_12h": 1.9,
+      "lluvia_72h": 2.3,
+      "ola_m": 1.5
      }
     }
    ],
@@ -1312,8 +1309,8 @@
      "carretera": "A-8",
      "km_ini": 120,
      "km_fin": 125,
-     "esperados": 0.0178,
-     "prob": 0.0176,
+     "esperados": 0.0134,
+     "prob": 0.0133,
      "accidentes_anio": 27.714,
      "pct_graves": 6.7,
      "hora_pico": 14,
@@ -1324,8 +1321,8 @@
      "carretera": "A-8",
      "km_ini": 125,
      "km_fin": 130,
-     "esperados": 0.01,
-     "prob": 0.0099,
+     "esperados": 0.0075,
+     "prob": 0.0075,
      "accidentes_anio": 15.571,
      "pct_graves": 2.8,
      "hora_pico": 15,
@@ -1336,8 +1333,8 @@
      "carretera": "N-637",
      "km_ini": 5,
      "km_fin": 10,
-     "esperados": 0.0077,
-     "prob": 0.0077,
+     "esperados": 0.0058,
+     "prob": 0.0058,
      "accidentes_anio": 12.0,
      "pct_graves": 0.0,
      "hora_pico": 14,
@@ -1351,9 +1348,9 @@
    "nombre": "Derio",
    "lat": 43.293,
    "lon": -2.884,
-   "salidas_esperadas_6h": 0.33,
-   "normal_6h": 0.33,
-   "prob_6h": 0.284,
+   "salidas_esperadas_6h": 0.32,
+   "normal_6h": 0.31,
+   "prob_6h": 0.272,
    "ratio_max": 1.04,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -1364,51 +1361,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.0621,
-     "prob": 0.06,
-     "normal": 0.0613,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0145,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0116,
-       "mult": 1.0
-      },
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0113,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiesta local: San Andrés"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.8,
-      "humedad": 94.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.3,
-      "racha_kmh": 2.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 2.8,
-      "dir_viento": 140.0,
-      "factor_racha": 0.6,
-      "dpresion_12h": 5.6,
-      "lluvia_72h": 2.3,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.0617,
@@ -1449,7 +1401,7 @@
       "viento_kmh": 1.5,
       "dir_viento": 14.0,
       "factor_racha": 0.4,
-      "dpresion_12h": 5.4,
+      "dpresion_12h": 5.2,
       "lluvia_72h": 2.3,
       "ola_m": null
      }
@@ -1494,7 +1446,7 @@
       "viento_kmh": 3.3,
       "dir_viento": 96.0,
       "factor_racha": 0.6,
-      "dpresion_12h": 4.6,
+      "dpresion_12h": 4.7,
       "lluvia_72h": 2.3,
       "ola_m": null
      }
@@ -1584,7 +1536,7 @@
       "viento_kmh": 4.5,
       "dir_viento": 104.0,
       "factor_racha": 1.2,
-      "dpresion_12h": 2.8,
+      "dpresion_12h": 2.7,
       "lluvia_72h": 2.3,
       "ola_m": null
      }
@@ -1633,6 +1585,51 @@
       "lluvia_72h": 2.3,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.0448,
+     "prob": 0.044,
+     "normal": 0.0444,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0113,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0099,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0077,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Fiesta local: San Andrés"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 6.6,
+      "humedad": 96.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.2,
+      "racha_kmh": 3.3,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.9,
+      "dir_viento": 102.0,
+      "factor_racha": 0.7,
+      "dpresion_12h": 2.1,
+      "lluvia_72h": 2.3,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -1640,8 +1637,8 @@
      "carretera": "N-637",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0082,
-     "prob": 0.0081,
+     "esperados": 0.0066,
+     "prob": 0.0066,
      "accidentes_anio": 17.286,
      "pct_graves": 5.8,
      "hora_pico": 14,
@@ -1652,8 +1649,8 @@
      "carretera": "N-637",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.004,
-     "prob": 0.004,
+     "esperados": 0.0032,
+     "prob": 0.0032,
      "accidentes_anio": 8.429,
      "pct_graves": 5.1,
      "hora_pico": 7,
@@ -1664,8 +1661,8 @@
      "carretera": "BI-631",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0039,
-     "prob": 0.0038,
+     "esperados": 0.0031,
+     "prob": 0.0031,
      "accidentes_anio": 8.143,
      "pct_graves": 1.8,
      "hora_pico": 13,
@@ -1679,9 +1676,9 @@
    "nombre": "Iurreta",
    "lat": 43.176,
    "lon": -2.634,
-   "salidas_esperadas_6h": 0.35,
-   "normal_6h": 0.35,
-   "prob_6h": 0.293,
+   "salidas_esperadas_6h": 0.33,
+   "normal_6h": 0.33,
+   "prob_6h": 0.278,
    "ratio_max": 1.03,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -1693,52 +1690,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.0763,
-     "prob": 0.073,
-     "normal": 0.0776,
-     "ratio": 0.98,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0169,
-       "mult": 1.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0149,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0102,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona",
-      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.4,
-      "humedad": 97.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.4,
-      "racha_kmh": 7.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 3.3,
-      "dir_viento": 131.0,
-      "factor_racha": 1.5,
-      "dpresion_12h": 5.6,
-      "lluvia_72h": 2.6,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.0616,
@@ -1773,24 +1724,24 @@
       "temp": 9.7,
       "humedad": 97.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 2.4,
+      "lluvia_12h": 2.3,
       "racha_kmh": 4.0,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 2.4,
       "dir_viento": 27.0,
       "factor_racha": 0.8,
-      "dpresion_12h": 5.1,
-      "lluvia_72h": 2.6,
+      "dpresion_12h": 5.0,
+      "lluvia_72h": 2.5,
       "ola_m": null
      }
     },
     {
      "hora": "2026-11-29T21:00:00",
-     "lambda": 0.0553,
-     "prob": 0.054,
+     "lambda": 0.0577,
+     "prob": 0.056,
      "normal": 0.0569,
-     "ratio": 0.97,
+     "ratio": 1.01,
      "nivel": "verde",
      "familias_top": [
       {
@@ -1804,12 +1755,13 @@
        "mult": 1.0
       },
       {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0088,
-       "mult": 1.0
+       "familia": "TRAFICO",
+       "lambda": 0.0101,
+       "mult": 1.49
       }
      ],
      "factores": [
+      "Accidentes de tráfico activos en la zona",
       "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
      ],
      "situaciones": [],
@@ -1818,15 +1770,15 @@
       "temp": 8.5,
       "humedad": 98.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.8,
+      "lluvia_12h": 1.7,
       "racha_kmh": 1.1,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 0.8,
       "dir_viento": 27.0,
       "factor_racha": 0.2,
-      "dpresion_12h": 4.7,
-      "lluvia_72h": 2.6,
+      "dpresion_12h": 4.8,
+      "lluvia_72h": 2.5,
       "ola_m": null
      }
     },
@@ -1863,15 +1815,15 @@
       "temp": 7.7,
       "humedad": 98.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 0.8,
+      "lluvia_12h": 0.7,
       "racha_kmh": 3.2,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 2.9,
       "dir_viento": 60.0,
       "factor_racha": 0.6,
-      "dpresion_12h": 3.6,
-      "lluvia_72h": 2.6,
+      "dpresion_12h": 3.7,
+      "lluvia_72h": 2.5,
       "ola_m": null
      }
     },
@@ -1908,7 +1860,7 @@
       "temp": 7.0,
       "humedad": 99.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 0.8,
+      "lluvia_12h": 0.7,
       "racha_kmh": 2.2,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
@@ -1916,7 +1868,7 @@
       "dir_viento": 56.0,
       "factor_racha": 0.4,
       "dpresion_12h": 2.9,
-      "lluvia_72h": 2.6,
+      "lluvia_72h": 2.5,
       "ola_m": null
      }
     },
@@ -1953,7 +1905,7 @@
       "temp": 6.6,
       "humedad": 97.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 0.7,
+      "lluvia_12h": 0.6,
       "racha_kmh": 3.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1961,7 +1913,52 @@
       "dir_viento": 74.0,
       "factor_racha": 0.7,
       "dpresion_12h": 2.6,
-      "lluvia_72h": 2.6,
+      "lluvia_72h": 2.5,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.0519,
+     "prob": 0.051,
+     "normal": 0.0516,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0159,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0107,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0088,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Fiestas: Programa Fiestas San Andrés de Zaldibar 2026"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 6.2,
+      "humedad": 94.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.6,
+      "racha_kmh": 3.6,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.9,
+      "dir_viento": 54.0,
+      "factor_racha": 0.7,
+      "dpresion_12h": 2.7,
+      "lluvia_72h": 2.5,
       "ola_m": null
      }
     }
@@ -1971,8 +1968,8 @@
      "carretera": "N-634",
      "km_ini": 80,
      "km_fin": 85,
-     "esperados": 0.0049,
-     "prob": 0.0049,
+     "esperados": 0.0037,
+     "prob": 0.0037,
      "accidentes_anio": 9.857,
      "pct_graves": 7.2,
      "hora_pico": 10,
@@ -1983,8 +1980,8 @@
      "carretera": "N-634",
      "km_ini": 85,
      "km_fin": 90,
-     "esperados": 0.0043,
-     "prob": 0.0043,
+     "esperados": 0.0032,
+     "prob": 0.0032,
      "accidentes_anio": 8.571,
      "pct_graves": 15.0,
      "hora_pico": 14,
@@ -1995,8 +1992,8 @@
      "carretera": "N-634",
      "km_ini": 90,
      "km_fin": 95,
-     "esperados": 0.0029,
-     "prob": 0.0029,
+     "esperados": 0.0022,
+     "prob": 0.0022,
      "accidentes_anio": 5.857,
      "pct_graves": 22.0,
      "hora_pico": 20,
@@ -2010,9 +2007,9 @@
    "nombre": "Arratzu",
    "lat": 43.309,
    "lon": -2.64,
-   "salidas_esperadas_6h": 0.18,
-   "normal_6h": 0.18,
-   "prob_6h": 0.167,
+   "salidas_esperadas_6h": 0.16,
+   "normal_6h": 0.15,
+   "prob_6h": 0.144,
    "ratio_max": 1.03,
    "nivel": "verde",
    "hora_pico": "2026-11-29T22:00:00",
@@ -2025,51 +2022,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.0521,
-     "prob": 0.051,
-     "normal": 0.0515,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.014,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0112,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0099,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiesta local: San Andrés"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.7,
-      "humedad": 96.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 4.7,
-      "racha_kmh": 6.5,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 4.6,
-      "dir_viento": 141.0,
-      "factor_racha": 1.3,
-      "dpresion_12h": 5.7,
-      "lluvia_72h": 7.4,
-      "ola_m": 1.3
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.0277,
@@ -2110,7 +2062,7 @@
       "viento_kmh": 2.7,
       "dir_viento": 113.0,
       "factor_racha": 0.8,
-      "dpresion_12h": 5.3,
+      "dpresion_12h": 5.2,
       "lluvia_72h": 5.8,
       "ola_m": 1.3
      }
@@ -2155,7 +2107,7 @@
       "viento_kmh": 2.9,
       "dir_viento": 150.0,
       "factor_racha": 1.1,
-      "dpresion_12h": 4.7,
+      "dpresion_12h": 4.8,
       "lluvia_72h": 5.8,
       "ola_m": 1.3
      }
@@ -2202,7 +2154,7 @@
       "viento_kmh": 2.9,
       "dir_viento": 150.0,
       "factor_racha": 1.3,
-      "dpresion_12h": 3.7,
+      "dpresion_12h": 3.9,
       "lluvia_72h": 5.0,
       "ola_m": 1.2
      }
@@ -2247,7 +2199,7 @@
       "viento_kmh": 4.9,
       "dir_viento": 126.0,
       "factor_racha": 1.5,
-      "dpresion_12h": 2.7,
+      "dpresion_12h": 2.6,
       "lluvia_72h": 5.0,
       "ola_m": 1.2
      }
@@ -2296,6 +2248,51 @@
       "lluvia_72h": 5.0,
       "ola_m": 1.2
      }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.0249,
+     "prob": 0.025,
+     "normal": 0.0248,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0096,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0065,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0035,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Fiesta local: San Andrés"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 6.1,
+      "humedad": 95.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 1.4,
+      "racha_kmh": 4.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 3.1,
+      "dir_viento": 99.0,
+      "factor_racha": 0.8,
+      "dpresion_12h": 2.4,
+      "lluvia_72h": 5.0,
+      "ola_m": 1.2
+     }
     }
    ],
    "carreteras": [
@@ -2303,8 +2300,8 @@
      "carretera": "BI-635",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0039,
-     "prob": 0.0039,
+     "esperados": 0.0031,
+     "prob": 0.0031,
      "accidentes_anio": 7.857,
      "pct_graves": 7.3,
      "hora_pico": 15,
@@ -2315,8 +2312,8 @@
      "carretera": "BI-631",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0027,
-     "prob": 0.0027,
+     "esperados": 0.0021,
+     "prob": 0.0021,
      "accidentes_anio": 5.429,
      "pct_graves": 10.5,
      "hora_pico": 19,
@@ -2327,8 +2324,8 @@
      "carretera": "BI-2238",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0016,
-     "prob": 0.0016,
+     "esperados": 0.0013,
+     "prob": 0.0013,
      "accidentes_anio": 3.286,
      "pct_graves": 0.0,
      "hora_pico": 17,
@@ -2342,9 +2339,9 @@
    "nombre": "Markina-Xemein",
    "lat": 43.268,
    "lon": -2.497,
-   "salidas_esperadas_6h": 0.12,
-   "normal_6h": 0.12,
-   "prob_6h": 0.114,
+   "salidas_esperadas_6h": 0.11,
+   "normal_6h": 0.11,
+   "prob_6h": 0.108,
    "ratio_max": 1.03,
    "nivel": "verde",
    "hora_pico": "2026-11-29T20:00:00",
@@ -2357,53 +2354,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-11-29T19:00:00",
-     "lambda": 0.0237,
-     "prob": 0.023,
-     "normal": 0.0235,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0139,
-       "mult": 1.0
-      },
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0042,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0024,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Fiesta local: San Andrés",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.2 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.6,
-      "humedad": 95.0,
-      "lluvia_1h": 0.4,
-      "lluvia_12h": 1.7,
-      "racha_kmh": 5.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 2.0,
-      "viento_kmh": 3.9,
-      "dir_viento": 146.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": 6.1,
-      "lluvia_72h": 2.6,
-      "ola_m": 1.5
-     }
-    },
     {
      "hora": "2026-11-29T20:00:00",
      "lambda": 0.0215,
@@ -2437,15 +2387,15 @@
       "temp": 9.3,
       "humedad": 95.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 2.1,
+      "lluvia_12h": 2.2,
       "racha_kmh": 1.4,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 1.1,
       "dir_viento": 180.0,
       "factor_racha": 0.3,
-      "dpresion_12h": 5.4,
-      "lluvia_72h": 2.5,
+      "dpresion_12h": 5.3,
+      "lluvia_72h": 2.6,
       "ola_m": 1.5
      }
     },
@@ -2482,15 +2432,15 @@
       "temp": 9.0,
       "humedad": 96.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.5,
+      "lluvia_12h": 1.6,
       "racha_kmh": 2.2,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 1.6,
       "dir_viento": 153.0,
       "factor_racha": 0.4,
-      "dpresion_12h": 4.9,
-      "lluvia_72h": 2.4,
+      "dpresion_12h": 5.0,
+      "lluvia_72h": 2.5,
       "ola_m": 1.5
      }
     },
@@ -2527,15 +2477,15 @@
       "temp": 8.7,
       "humedad": 95.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.0,
+      "lluvia_12h": 1.1,
       "racha_kmh": 2.2,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 0.5,
       "dir_viento": 225.0,
       "factor_racha": 0.4,
-      "dpresion_12h": 4.5,
-      "lluvia_72h": 2.3,
+      "dpresion_12h": 4.6,
+      "lluvia_72h": 2.4,
       "ola_m": 1.5
      }
     },
@@ -2572,15 +2522,15 @@
       "temp": 7.6,
       "humedad": 95.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.0,
+      "lluvia_12h": 1.1,
       "racha_kmh": 2.3,
       "viento_sur": false,
       "dias_sin_lluvia": 2.0,
       "viento_kmh": 1.7,
       "dir_viento": 169.0,
       "factor_racha": 0.5,
-      "dpresion_12h": 3.0,
-      "lluvia_72h": 2.3,
+      "dpresion_12h": 2.9,
+      "lluvia_72h": 2.4,
       "ola_m": 1.4
      }
     },
@@ -2617,7 +2567,7 @@
       "temp": 6.9,
       "humedad": 94.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.0,
+      "lluvia_12h": 1.1,
       "racha_kmh": 2.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -2625,7 +2575,54 @@
       "dir_viento": 158.0,
       "factor_racha": 0.4,
       "dpresion_12h": 2.5,
-      "lluvia_72h": 2.3,
+      "lluvia_72h": 2.4,
+      "ola_m": 1.4
+     }
+    },
+    {
+     "hora": "2026-11-30T01:00:00",
+     "lambda": 0.0179,
+     "prob": 0.018,
+     "normal": 0.0173,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0059,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0056,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0031,
+       "mult": 1.12
+      }
+     ],
+     "factores": [
+      "Evento: Fiesta local: San Andrés",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.2 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 6.6,
+      "humedad": 93.0,
+      "lluvia_1h": 0.1,
+      "lluvia_12h": 1.1,
+      "racha_kmh": 1.7,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.5,
+      "dir_viento": 208.0,
+      "factor_racha": 0.3,
+      "dpresion_12h": 2.8,
+      "lluvia_72h": 2.5,
       "ola_m": 1.4
      }
     }
@@ -2635,8 +2632,8 @@
      "carretera": "BI-633",
      "km_ini": 55,
      "km_fin": 60,
-     "esperados": 0.0017,
-     "prob": 0.0017,
+     "esperados": 0.0013,
+     "prob": 0.0013,
      "accidentes_anio": 3.571,
      "pct_graves": 12.0,
      "hora_pico": 12,
@@ -2647,8 +2644,8 @@
      "carretera": "BI-633",
      "km_ini": 35,
      "km_fin": 40,
-     "esperados": 0.0014,
-     "prob": 0.0014,
+     "esperados": 0.001,
+     "prob": 0.001,
      "accidentes_anio": 2.857,
      "pct_graves": 10.0,
      "hora_pico": 16,
@@ -2659,8 +2656,8 @@
      "carretera": "BI-633",
      "km_ini": 40,
      "km_fin": 45,
-     "esperados": 0.0014,
-     "prob": 0.0014,
+     "esperados": 0.001,
+     "prob": 0.001,
      "accidentes_anio": 2.857,
      "pct_graves": 20.0,
      "hora_pico": 16,
