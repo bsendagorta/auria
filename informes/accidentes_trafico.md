@@ -1,5 +1,5 @@
 # AURIA — Accidentes de tráfico en Bizkaia (DGT)
-Generado: 2026-11-17 · años 2019-2025 · 12,743 accidentes con víctimas (8,842 fuera de Bilbao, 5,914 en vías interurbanas)
+Generado: 2026-12-01 · años 2019-2025 · 12,743 accidentes con víctimas (8,842 fuera de Bilbao, 5,914 en vías interurbanas)
 
 ## Asignación a parque
 | parque_por   |   accidentes |
@@ -48,14 +48,14 @@ Generado: 2026-11-17 · años 2019-2025 · 12,743 accidentes con víctimas (8,84
 ## Salidas SPEIS por accidente con víctimas (2023-2025)
 |         |   salidas_speis_anio |   accidentes_dgt_anio |   salidas_por_accidente |
 |:--------|---------------------:|----------------------:|------------------------:|
-| URIOSTE |                 61.7 |                 208.7 |                   0.296 |
-| ARTAZA  |                 58   |                 448.3 |                   0.129 |
-| DERIO   |                 61.3 |                 111.7 |                   0.549 |
-| BASAURI |                 79.7 |                 186   |                   0.428 |
-| IURRETA |                 44   |                 135   |                   0.326 |
+| URIOSTE |                 53   |                 208.7 |                   0.254 |
+| ARTAZA  |                 70.7 |                 448.3 |                   0.158 |
+| DERIO   |                 60.3 |                 111.7 |                   0.54  |
+| BASAURI |                 78   |                 186   |                   0.419 |
+| IURRETA |                 40   |                 135   |                   0.296 |
 | ARRATZU |                 18.7 |                  43   |                   0.435 |
-| MARKINA |                 11   |                  28.3 |                   0.389 |
-| ZALLA   |                 20.3 |                  60.3 |                   0.337 |
+| MARKINA |                 14   |                  28.3 |                   0.495 |
+| ZALLA   |                 20   |                  60.3 |                   0.332 |
 
 ## Perfil horario Bizkaia (factor sobre la media de su franja)
 |   hora |   LJ |    V |    S |    D |
