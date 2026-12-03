@@ -1,5 +1,5 @@
 # AURIA — Intensidad de tráfico (aforos Gobierno Vasco, Bizkaia)
-Generado 2026-11-17
+Generado 2026-12-03
 
 ## Estaciones de aforo (IMD = vehículos/día, media semanal)
 | carretera   |    pk | estacion                       |   imd |   pct_pesados |   vel_media |   hora_punta |   dias_medidos |
