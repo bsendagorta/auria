@@ -1,5 +1,5 @@
 # AURIA — Accidentes y obstáculos con hora exacta frente a la meteo de esa hora
-Generado 2026-12-06. Incidencias de tráfico de Open Data Euskadi (Bizkaia sin Bilbao ciudad) × meteo horaria ERA5 de la zona de cada parque.
+Generado 2026-12-07. Incidencias de tráfico de Open Data Euskadi (Bizkaia sin Bilbao ciudad) × meteo horaria ERA5 de la zona de cada parque.
 
 ## Accidente: 7,855 casos en 61 meses completos (2021-03-01 → 2026-11-25) · meteo: estaciones Euskalmet (medido)
 Mejora en la validación según la fuente de meteo: ERA5 0.34 % · estaciones 0.37 %
