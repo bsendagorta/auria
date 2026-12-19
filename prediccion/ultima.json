@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T06:51+01:00",
+ "generado": "2026-12-19T07:07+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
@@ -7,8 +7,8 @@
   "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 4.6,
-  "normal_6h": 4.1,
+  "salidas_esperadas_6h": 4.9,
+  "normal_6h": 4.3,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
    "desde_8": 0,
@@ -17,23 +17,23 @@
  },
  "parques": [
   {
-   "id": "DERIO",
-   "nombre": "Derio",
-   "lat": 43.293,
-   "lon": -2.884,
-   "salidas_esperadas_6h": 0.42,
-   "normal_6h": 0.36,
-   "prob_6h": 0.343,
-   "ratio_max": 1.35,
+   "id": "ARTAZA",
+   "nombre": "Artaza (Leioa)",
+   "lat": 43.335,
+   "lon": -2.987,
+   "salidas_esperadas_6h": 1.0,
+   "normal_6h": 0.81,
+   "prob_6h": 0.632,
+   "ratio_max": 1.39,
    "nivel": "verde",
-   "hora_pico": "2026-12-19T10:00:00",
+   "hora_pico": "2026-12-19T11:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
+    "Rachas de 60-80 km/h",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
+    "Lluvia moderada",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Lluvia moderada",
     "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
     "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
    ],
@@ -44,32 +44,32 @@
    "directo": {},
    "horas": [
     {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.0359,
-     "prob": 0.035,
-     "normal": 0.0346,
-     "ratio": 1.04,
+     "hora": "2026-12-19T07:00:00",
+     "lambda": 0.1104,
+     "prob": 0.105,
+     "normal": 0.1083,
+     "ratio": 1.02,
      "nivel": "verde",
      "familias_top": [
       {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0103,
+       "lambda": 0.0356,
        "mult": 1.0
       },
       {
        "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.009,
+       "lambda": 0.0191,
        "mult": 1.0
       },
       {
        "familia": "INCENDIO_URBANO",
-       "lambda": 0.0047,
+       "lambda": 0.0181,
        "mult": 1.0
       }
      ],
      "factores": [
       "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
+      "Rachas de 60-80 km/h",
       "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
      ],
      "situaciones": [
@@ -77,21 +77,329 @@
      ],
      "situacion_txt": "🌀 Borrasca (presión cayendo)",
      "meteo": {
-      "temp": 16.3,
-      "humedad": 62.0,
+      "temp": 17.5,
+      "humedad": 58.0,
       "lluvia_1h": 0.0,
       "lluvia_12h": 0.0,
-      "racha_kmh": 48.2,
+      "racha_kmh": 64.1,
       "viento_sur": true,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 24.9,
-      "dir_viento": 200.0,
+      "viento_kmh": 33.0,
+      "dir_viento": 216.0,
       "factor_racha": 1.9,
-      "dpresion_12h": -8.2,
-      "lluvia_72h": 11.1,
-      "ola_m": null
+      "dpresion_12h": -9.4,
+      "lluvia_72h": 13.5,
+      "ola_m": 2.5
      }
     },
+    {
+     "hora": "2026-12-19T08:00:00",
+     "lambda": 0.1422,
+     "prob": 0.133,
+     "normal": 0.1361,
+     "ratio": 1.05,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0501,
+       "mult": 1.14
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.037,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "🌀 Borrasca (presión cayendo)",
+      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [
+      "BORRASCA"
+     ],
+     "situacion_txt": "🌀 Borrasca (presión cayendo)",
+     "meteo": {
+      "temp": 17.1,
+      "humedad": 61.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 53.3,
+      "viento_sur": true,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 28.3,
+      "dir_viento": 222.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": -8.4,
+      "lluvia_72h": 13.5,
+      "ola_m": 2.7
+     }
+    },
+    {
+     "hora": "2026-12-19T09:00:00",
+     "lambda": 0.1778,
+     "prob": 0.163,
+     "normal": 0.1388,
+     "ratio": 1.28,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0811,
+       "mult": 1.85
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.037,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "🌀 Borrasca (presión cayendo)",
+      "Lluvia moderada",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [
+      "BORRASCA"
+     ],
+     "situacion_txt": "🌀 Borrasca (presión cayendo)",
+     "meteo": {
+      "temp": 13.1,
+      "humedad": 89.0,
+      "lluvia_1h": 3.2,
+      "lluvia_12h": 0.0,
+      "racha_kmh": 50.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 20.3,
+      "dir_viento": 300.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": -6.9,
+      "lluvia_72h": 16.7,
+      "ola_m": 2.8
+     }
+    },
+    {
+     "hora": "2026-12-19T10:00:00",
+     "lambda": 0.1952,
+     "prob": 0.177,
+     "normal": 0.1411,
+     "ratio": 1.38,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0905,
+       "mult": 2.06
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.037,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia moderada",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.1,
+      "humedad": 93.0,
+      "lluvia_1h": 4.3,
+      "lluvia_12h": 3.2,
+      "racha_kmh": 31.6,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 7.5,
+      "dir_viento": 263.0,
+      "factor_racha": 4.2,
+      "dpresion_12h": -5.2,
+      "lluvia_72h": 21.0,
+      "ola_m": 3.0
+     }
+    },
+    {
+     "hora": "2026-12-19T11:00:00",
+     "lambda": 0.199,
+     "prob": 0.18,
+     "normal": 0.1432,
+     "ratio": 1.39,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0905,
+       "mult": 2.06
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.037,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0206,
+       "mult": 1.81
+      }
+     ],
+     "factores": [
+      "Lluvia moderada",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.2,
+      "humedad": 92.0,
+      "lluvia_1h": 5.5,
+      "lluvia_12h": 7.5,
+      "racha_kmh": 23.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 13.2,
+      "dir_viento": 340.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": -4.5,
+      "lluvia_72h": 26.4,
+      "ola_m": 3.1
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.1764,
+     "prob": 0.162,
+     "normal": 0.1455,
+     "ratio": 1.21,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0711,
+       "mult": 1.62
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.037,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Rachas de 60-80 km/h",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.8,
+      "humedad": 79.0,
+      "lluvia_1h": 2.0,
+      "lluvia_12h": 12.9,
+      "racha_kmh": 64.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 35.7,
+      "dir_viento": 297.0,
+      "factor_racha": 1.8,
+      "dpresion_12h": -3.2,
+      "lluvia_72h": 28.4,
+      "ola_m": 3.3
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "BI-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0644,
+     "prob": 0.0623,
+     "accidentes_anio": 28.143,
+     "pct_graves": 3.6,
+     "hora_pico": 14,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "N-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0572,
+     "prob": 0.0556,
+     "accidentes_anio": 25.0,
+     "pct_graves": 4.6,
+     "hora_pico": 7,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-637",
+     "km_ini": 5,
+     "km_fin": 10,
+     "esperados": 0.0261,
+     "prob": 0.0258,
+     "accidentes_anio": 11.429,
+     "pct_graves": 5.0,
+     "hora_pico": 18,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "DERIO",
+   "nombre": "Derio",
+   "lat": 43.293,
+   "lon": -2.884,
+   "salidas_esperadas_6h": 0.48,
+   "normal_6h": 0.4,
+   "prob_6h": 0.383,
+   "ratio_max": 1.36,
+   "nivel": "verde",
+   "hora_pico": "2026-12-19T11:00:00",
+   "factores": [
+    "🌀 Borrasca (presión cayendo)",
+    "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia moderada",
+    "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+   ],
+   "situacion_ahora": "🌀 Borrasca (presión cayendo)",
+   "situaciones_6h": [
+    "BORRASCA"
+   ],
+   "directo": {},
+   "horas": [
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0372,
@@ -135,7 +443,7 @@
       "viento_kmh": 29.8,
       "dir_viento": 212.0,
       "factor_racha": 1.7,
-      "dpresion_12h": -8.6,
+      "dpresion_12h": -9.0,
       "lluvia_72h": 11.1,
       "ola_m": null
      }
@@ -183,7 +491,7 @@
       "viento_kmh": 26.6,
       "dir_viento": 218.0,
       "factor_racha": 1.8,
-      "dpresion_12h": -7.7,
+      "dpresion_12h": -8.5,
       "lluvia_72h": 11.1,
       "ola_m": null
      }
@@ -272,36 +580,36 @@
      "meteo": {
       "temp": 12.7,
       "humedad": 95.0,
-      "lluvia_1h": 7.8,
+      "lluvia_1h": 9.3,
       "lluvia_12h": 1.8,
-      "racha_kmh": 25.1,
+      "racha_kmh": 29.5,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 10.0,
-      "dir_viento": 287.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": -5.1,
-      "lluvia_72h": 20.7,
+      "viento_kmh": 10.9,
+      "dir_viento": 278.0,
+      "factor_racha": 2.7,
+      "dpresion_12h": -5.3,
+      "lluvia_72h": 22.2,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-19T11:00:00",
-     "lambda": 0.0895,
-     "prob": 0.086,
+     "lambda": 0.1038,
+     "prob": 0.099,
      "normal": 0.0763,
-     "ratio": 1.17,
+     "ratio": 1.36,
      "nivel": "verde",
      "familias_top": [
       {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0243,
-       "mult": 1.62
+       "lambda": 0.0309,
+       "mult": 2.06
       },
       {
        "familia": "TRAFICO",
-       "lambda": 0.0182,
-       "mult": 1.27
+       "lambda": 0.0259,
+       "mult": 1.81
       },
       {
        "familia": "RESCATE_SALVAMENTO",
@@ -310,24 +618,71 @@
       }
      ],
      "factores": [
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia moderada",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
      ],
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.4,
-      "humedad": 92.0,
-      "lluvia_1h": 2.4,
-      "lluvia_12h": 9.6,
-      "racha_kmh": 8.3,
+      "temp": 13.2,
+      "humedad": 93.0,
+      "lluvia_1h": 4.1,
+      "lluvia_12h": 11.1,
+      "racha_kmh": 13.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 3.5,
-      "dir_viento": 178.0,
-      "factor_racha": 1.7,
-      "dpresion_12h": -5.0,
-      "lluvia_72h": 23.1,
+      "viento_kmh": 6.2,
+      "dir_viento": 327.0,
+      "factor_racha": 2.1,
+      "dpresion_12h": -4.9,
+      "lluvia_72h": 26.4,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.0851,
+     "prob": 0.082,
+     "normal": 0.0771,
+     "ratio": 1.1,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0213,
+       "mult": 1.41
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0177,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0168,
+       "mult": 1.12
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.3,
+      "humedad": 80.0,
+      "lluvia_1h": 0.3,
+      "lluvia_12h": 15.2,
+      "racha_kmh": 48.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 26.3,
+      "dir_viento": 296.0,
+      "factor_racha": 1.8,
+      "dpresion_12h": -3.8,
+      "lluvia_72h": 26.6,
       "ola_m": null
      }
     }
@@ -337,8 +692,8 @@
      "carretera": "N-637",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0265,
-     "prob": 0.0261,
+     "esperados": 0.0418,
+     "prob": 0.0409,
      "accidentes_anio": 17.286,
      "pct_graves": 5.8,
      "hora_pico": 14,
@@ -349,8 +704,8 @@
      "carretera": "N-637",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0129,
-     "prob": 0.0128,
+     "esperados": 0.0204,
+     "prob": 0.0202,
      "accidentes_anio": 8.429,
      "pct_graves": 5.1,
      "hora_pico": 7,
@@ -361,8 +716,8 @@
      "carretera": "BI-631",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0125,
-     "prob": 0.0124,
+     "esperados": 0.0197,
+     "prob": 0.0195,
      "accidentes_anio": 8.143,
      "pct_graves": 1.8,
      "hora_pico": 13,
@@ -376,16 +731,15 @@
    "nombre": "Urioste (Ortuella)",
    "lat": 43.3075,
    "lon": -3.051,
-   "salidas_esperadas_6h": 1.55,
-   "normal_6h": 1.34,
-   "prob_6h": 0.787,
-   "ratio_max": 1.34,
+   "salidas_esperadas_6h": 1.67,
+   "normal_6h": 1.38,
+   "prob_6h": 0.811,
+   "ratio_max": 1.35,
    "nivel": "verde",
-   "hora_pico": "2026-12-19T10:00:00",
+   "hora_pico": "2026-12-19T11:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
     "Rachas de 60-80 km/h",
-    "Noche de fin de semana",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -399,56 +753,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.206,
-     "prob": 0.186,
-     "normal": 0.1998,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0833,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0351,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0346,
-       "mult": 1.14
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Rachas de 60-80 km/h",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 16.5,
-      "humedad": 62.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.1,
-      "racha_kmh": 61.2,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 18.6,
-      "dir_viento": 212.0,
-      "factor_racha": 3.3,
-      "dpresion_12h": -8.1,
-      "lluvia_72h": 11.7,
-      "ola_m": 2.4
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.2042,
@@ -493,7 +797,7 @@
       "viento_kmh": 20.7,
       "dir_viento": 211.0,
       "factor_racha": 3.0,
-      "dpresion_12h": -8.5,
+      "dpresion_12h": -8.9,
       "lluvia_72h": 11.7,
       "ola_m": 2.4
      }
@@ -541,7 +845,7 @@
       "viento_kmh": 18.1,
       "dir_viento": 224.0,
       "factor_racha": 2.9,
-      "dpresion_12h": -6.4,
+      "dpresion_12h": -8.0,
       "lluvia_72h": 11.7,
       "ola_m": 2.6
      }
@@ -591,7 +895,7 @@
       "viento_kmh": 9.8,
       "dir_viento": 294.0,
       "factor_racha": 4.0,
-      "dpresion_12h": -6.3,
+      "dpresion_12h": -6.5,
       "lluvia_72h": 13.4,
       "ola_m": 2.7
      }
@@ -628,26 +932,73 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.1,
-      "humedad": 92.0,
-      "lluvia_1h": 4.2,
+      "temp": 13.0,
+      "humedad": 93.0,
+      "lluvia_1h": 5.5,
       "lluvia_12h": 1.7,
-      "racha_kmh": 16.6,
+      "racha_kmh": 19.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 5.7,
-      "dir_viento": 250.0,
-      "factor_racha": 2.9,
-      "dpresion_12h": -4.4,
-      "lluvia_72h": 17.6,
+      "viento_kmh": 5.5,
+      "dir_viento": 243.0,
+      "factor_racha": 3.5,
+      "dpresion_12h": -4.8,
+      "lluvia_72h": 18.9,
       "ola_m": 2.9
      }
     },
     {
      "hora": "2026-12-19T11:00:00",
-     "lambda": 0.2871,
-     "prob": 0.25,
+     "lambda": 0.3255,
+     "prob": 0.278,
      "normal": 0.2407,
+     "ratio": 1.35,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.1403,
+       "mult": 2.06
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0807,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0283,
+       "mult": 1.81
+      }
+     ],
+     "factores": [
+      "Lluvia moderada",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.4,
+      "humedad": 92.0,
+      "lluvia_1h": 4.2,
+      "lluvia_12h": 7.2,
+      "racha_kmh": 11.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 3.4,
+      "dir_viento": 329.0,
+      "factor_racha": 2.3,
+      "dpresion_12h": -4.1,
+      "lluvia_72h": 23.1,
+      "ola_m": 3.1
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.2867,
+     "prob": 0.249,
+     "normal": 0.2403,
      "ratio": 1.19,
      "nivel": "verde",
      "familias_top": [
@@ -674,19 +1025,19 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.8,
-      "humedad": 88.0,
-      "lluvia_1h": 2.3,
-      "lluvia_12h": 5.9,
-      "racha_kmh": 11.5,
+      "temp": 12.8,
+      "humedad": 80.0,
+      "lluvia_1h": 1.6,
+      "lluvia_12h": 11.4,
+      "racha_kmh": 50.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 2.5,
-      "dir_viento": 324.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": -4.3,
-      "lluvia_72h": 19.9,
-      "ola_m": 3.1
+      "viento_kmh": 20.2,
+      "dir_viento": 299.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": -2.8,
+      "lluvia_72h": 24.6,
+      "ola_m": 3.2
      }
     }
    ],
@@ -695,8 +1046,8 @@
      "carretera": "A-8",
      "km_ini": 120,
      "km_fin": 125,
-     "esperados": 0.0268,
-     "prob": 0.0264,
+     "esperados": 0.0433,
+     "prob": 0.0424,
      "accidentes_anio": 27.714,
      "pct_graves": 6.7,
      "hora_pico": 14,
@@ -707,8 +1058,8 @@
      "carretera": "A-8",
      "km_ini": 125,
      "km_fin": 130,
-     "esperados": 0.015,
-     "prob": 0.0149,
+     "esperados": 0.0243,
+     "prob": 0.024,
      "accidentes_anio": 15.571,
      "pct_graves": 2.8,
      "hora_pico": 15,
@@ -719,8 +1070,8 @@
      "carretera": "N-637",
      "km_ini": 5,
      "km_fin": 10,
-     "esperados": 0.0116,
-     "prob": 0.0115,
+     "esperados": 0.0187,
+     "prob": 0.0186,
      "accidentes_anio": 12.0,
      "pct_graves": 0.0,
      "hora_pico": 14,
@@ -734,21 +1085,22 @@
    "nombre": "Markina-Xemein",
    "lat": 43.268,
    "lon": -2.497,
-   "salidas_esperadas_6h": 0.19,
+   "salidas_esperadas_6h": 0.2,
    "normal_6h": 0.18,
-   "prob_6h": 0.177,
+   "prob_6h": 0.185,
    "ratio_max": 1.29,
    "nivel": "verde",
    "hora_pico": "2026-12-19T10:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia moderada",
     "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
     "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
    ],
    "situacion_ahora": "🌀 Borrasca (presión cayendo)",
    "situaciones_6h": [
@@ -756,55 +1108,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.0253,
-     "prob": 0.025,
-     "normal": 0.0242,
-     "ratio": 1.05,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0065,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0055,
-       "mult": 1.14
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0036,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 15.5,
-      "humedad": 66.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.1,
-      "racha_kmh": 52.2,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 19.0,
-      "dir_viento": 195.0,
-      "factor_racha": 2.8,
-      "dpresion_12h": -8.1,
-      "lluvia_72h": 18.0,
-      "ola_m": 2.1
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0263,
@@ -848,7 +1151,7 @@
       "viento_kmh": 21.6,
       "dir_viento": 204.0,
       "factor_racha": 2.6,
-      "dpresion_12h": -8.9,
+      "dpresion_12h": -9.2,
       "lluvia_72h": 18.0,
       "ola_m": 2.1
      }
@@ -896,7 +1199,7 @@
       "viento_kmh": 20.0,
       "dir_viento": 206.0,
       "factor_racha": 2.8,
-      "dpresion_12h": -8.1,
+      "dpresion_12h": -8.9,
       "lluvia_72h": 18.0,
       "ola_m": 2.2
      }
@@ -944,7 +1247,7 @@
       "viento_kmh": 13.8,
       "dir_viento": 223.0,
       "factor_racha": 3.2,
-      "dpresion_12h": -6.3,
+      "dpresion_12h": -8.2,
       "lluvia_72h": 18.0,
       "ola_m": 2.3
      }
@@ -983,16 +1286,16 @@
      "meteo": {
       "temp": 12.7,
       "humedad": 93.0,
-      "lluvia_1h": 5.0,
+      "lluvia_1h": 6.0,
       "lluvia_12h": 0.0,
-      "racha_kmh": 22.1,
+      "racha_kmh": 23.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.7,
-      "dir_viento": 222.0,
-      "factor_racha": 4.4,
-      "dpresion_12h": -5.5,
-      "lluvia_72h": 23.0,
+      "viento_kmh": 5.5,
+      "dir_viento": 229.0,
+      "factor_racha": 4.2,
+      "dpresion_12h": -5.6,
+      "lluvia_72h": 24.0,
       "ola_m": 2.3
      }
     },
@@ -1027,19 +1330,65 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.2,
+      "temp": 13.3,
       "humedad": 90.0,
-      "lluvia_1h": 2.0,
-      "lluvia_12h": 5.0,
-      "racha_kmh": 14.6,
+      "lluvia_1h": 1.7,
+      "lluvia_12h": 6.0,
+      "racha_kmh": 15.5,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.0,
-      "dir_viento": 160.0,
-      "factor_racha": 2.9,
-      "dpresion_12h": -5.5,
-      "lluvia_72h": 25.1,
+      "viento_kmh": 4.5,
+      "dir_viento": 220.0,
+      "factor_racha": 3.1,
+      "dpresion_12h": -5.4,
+      "lluvia_72h": 25.7,
       "ola_m": 2.5
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.0345,
+     "prob": 0.034,
+     "normal": 0.0325,
+     "ratio": 1.06,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.008,
+       "mult": 1.12
+      },
+      {
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0061,
+       "mult": 1.0
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0056,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.4,
+      "humedad": 89.0,
+      "lluvia_1h": 0.5,
+      "lluvia_12h": 7.7,
+      "racha_kmh": 23.9,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 5.2,
+      "dir_viento": 313.0,
+      "factor_racha": 4.6,
+      "dpresion_12h": -3.8,
+      "lluvia_72h": 26.2,
+      "ola_m": 2.7
      }
     }
    ],
@@ -1048,8 +1397,8 @@
      "carretera": "BI-633",
      "km_ini": 55,
      "km_fin": 60,
-     "esperados": 0.0048,
-     "prob": 0.0048,
+     "esperados": 0.0059,
+     "prob": 0.0059,
      "accidentes_anio": 3.571,
      "pct_graves": 12.0,
      "hora_pico": 12,
@@ -1060,8 +1409,8 @@
      "carretera": "BI-633",
      "km_ini": 35,
      "km_fin": 40,
-     "esperados": 0.0039,
-     "prob": 0.0039,
+     "esperados": 0.0047,
+     "prob": 0.0047,
      "accidentes_anio": 2.857,
      "pct_graves": 10.0,
      "hora_pico": 16,
@@ -1072,369 +1421,11 @@
      "carretera": "BI-633",
      "km_ini": 40,
      "km_fin": 45,
-     "esperados": 0.0039,
-     "prob": 0.0039,
+     "esperados": 0.0047,
+     "prob": 0.0047,
      "accidentes_anio": 2.857,
      "pct_graves": 20.0,
      "hora_pico": 16,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
-  {
-   "id": "ARTAZA",
-   "nombre": "Artaza (Leioa)",
-   "lat": 43.335,
-   "lon": -2.987,
-   "salidas_esperadas_6h": 0.88,
-   "normal_6h": 0.77,
-   "prob_6h": 0.587,
-   "ratio_max": 1.28,
-   "nivel": "verde",
-   "hora_pico": "2026-12-19T09:00:00",
-   "factores": [
-    "🌀 Borrasca (presión cayendo)",
-    "Rachas de 60-80 km/h",
-    "Noche de fin de semana",
-    "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
-    "Lluvia moderada",
-    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
-   ],
-   "situacion_ahora": "🌀 Borrasca (presión cayendo)",
-   "situaciones_6h": [
-    "BORRASCA"
-   ],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.1094,
-     "prob": 0.104,
-     "normal": 0.106,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0356,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0191,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Rachas de 60-80 km/h",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 17.1,
-      "humedad": 58.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 62.6,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 24.6,
-      "dir_viento": 212.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": -8.5,
-      "lluvia_72h": 13.5,
-      "ola_m": 2.5
-     }
-    },
-    {
-     "hora": "2026-12-19T07:00:00",
-     "lambda": 0.1104,
-     "prob": 0.105,
-     "normal": 0.1083,
-     "ratio": 1.02,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0356,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0191,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Rachas de 60-80 km/h",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 17.5,
-      "humedad": 58.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 64.1,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 33.0,
-      "dir_viento": 216.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": -8.9,
-      "lluvia_72h": 13.5,
-      "ola_m": 2.5
-     }
-    },
-    {
-     "hora": "2026-12-19T08:00:00",
-     "lambda": 0.1422,
-     "prob": 0.133,
-     "normal": 0.1361,
-     "ratio": 1.05,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0501,
-       "mult": 1.14
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.037,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 17.1,
-      "humedad": 61.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 53.3,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 28.3,
-      "dir_viento": 222.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": -6.5,
-      "lluvia_72h": 13.5,
-      "ola_m": 2.7
-     }
-    },
-    {
-     "hora": "2026-12-19T09:00:00",
-     "lambda": 0.1778,
-     "prob": 0.163,
-     "normal": 0.1388,
-     "ratio": 1.28,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0811,
-       "mult": 1.85
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.037,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Lluvia moderada",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 13.1,
-      "humedad": 89.0,
-      "lluvia_1h": 3.2,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 50.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 20.3,
-      "dir_viento": 300.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": -6.6,
-      "lluvia_72h": 16.7,
-      "ola_m": 2.8
-     }
-    },
-    {
-     "hora": "2026-12-19T10:00:00",
-     "lambda": 0.1709,
-     "prob": 0.157,
-     "normal": 0.1411,
-     "ratio": 1.21,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0711,
-       "mult": 1.62
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.037,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Lluvia moderada",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.2,
-      "humedad": 91.0,
-      "lluvia_1h": 3.4,
-      "lluvia_12h": 3.2,
-      "racha_kmh": 26.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 7.4,
-      "dir_viento": 257.0,
-      "factor_racha": 3.5,
-      "dpresion_12h": -4.9,
-      "lluvia_72h": 20.1,
-      "ola_m": 3.0
-     }
-    },
-    {
-     "hora": "2026-12-19T11:00:00",
-     "lambda": 0.1735,
-     "prob": 0.159,
-     "normal": 0.1432,
-     "ratio": 1.21,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0711,
-       "mult": 1.62
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.037,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Lluvia moderada",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.4,
-      "humedad": 91.0,
-      "lluvia_1h": 3.1,
-      "lluvia_12h": 6.6,
-      "racha_kmh": 13.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 7.8,
-      "dir_viento": 183.0,
-      "factor_racha": 1.8,
-      "dpresion_12h": -4.6,
-      "lluvia_72h": 23.2,
-      "ola_m": 3.1
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "BI-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0562,
-     "prob": 0.0546,
-     "accidentes_anio": 28.143,
-     "pct_graves": 3.6,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0499,
-     "prob": 0.0487,
-     "accidentes_anio": 25.0,
-     "pct_graves": 4.6,
-     "hora_pico": 7,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-637",
-     "km_ini": 5,
-     "km_fin": 10,
-     "esperados": 0.0228,
-     "prob": 0.0226,
-     "accidentes_anio": 11.429,
-     "pct_graves": 5.0,
-     "hora_pico": 18,
      "imd": null,
      "ip": null
     }
@@ -1445,15 +1436,14 @@
    "nombre": "Zalla",
    "lat": 43.213,
    "lon": -3.137,
-   "salidas_esperadas_6h": 0.19,
-   "normal_6h": 0.17,
-   "prob_6h": 0.17,
+   "salidas_esperadas_6h": 0.2,
+   "normal_6h": 0.18,
+   "prob_6h": 0.178,
    "ratio_max": 1.24,
    "nivel": "verde",
    "hora_pico": "2026-12-19T10:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -1467,55 +1457,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.0221,
-     "prob": 0.022,
-     "normal": 0.0213,
-     "ratio": 1.04,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0067,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.005,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0046,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 15.4,
-      "humedad": 68.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.1,
-      "racha_kmh": 46.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 15.2,
-      "dir_viento": 239.0,
-      "factor_racha": 3.0,
-      "dpresion_12h": -7.8,
-      "lluvia_72h": 12.1,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0237,
@@ -1559,7 +1500,7 @@
       "viento_kmh": 17.9,
       "dir_viento": 232.0,
       "factor_racha": 2.7,
-      "dpresion_12h": -8.4,
+      "dpresion_12h": -8.7,
       "lluvia_72h": 12.1,
       "ola_m": null
      }
@@ -1607,7 +1548,7 @@
       "viento_kmh": 15.8,
       "dir_viento": 243.0,
       "factor_racha": 2.6,
-      "dpresion_12h": -7.3,
+      "dpresion_12h": -8.1,
       "lluvia_72h": 12.1,
       "ola_m": null
      }
@@ -1657,7 +1598,7 @@
       "viento_kmh": 3.3,
       "dir_viento": 283.0,
       "factor_racha": 4.8,
-      "dpresion_12h": -6.6,
+      "dpresion_12h": -7.3,
       "lluvia_72h": 12.8,
       "ola_m": null
      }
@@ -1696,16 +1637,16 @@
      "meteo": {
       "temp": 12.8,
       "humedad": 98.0,
-      "lluvia_1h": 4.8,
+      "lluvia_1h": 5.9,
       "lluvia_12h": 0.7,
-      "racha_kmh": 5.0,
+      "racha_kmh": 8.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 2.5,
-      "dir_viento": 223.0,
-      "factor_racha": 1.0,
-      "dpresion_12h": -5.1,
-      "lluvia_72h": 17.6,
+      "viento_kmh": 2.7,
+      "dir_viento": 258.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": -5.5,
+      "lluvia_72h": 18.7,
       "ola_m": null
      }
     },
@@ -1740,18 +1681,61 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 14.4,
-      "humedad": 86.0,
-      "lluvia_1h": 0.8,
-      "lluvia_12h": 5.5,
-      "racha_kmh": 17.8,
+      "temp": 13.6,
+      "humedad": 95.0,
+      "lluvia_1h": 0.9,
+      "lluvia_12h": 6.6,
+      "racha_kmh": 6.7,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 6.9,
-      "dir_viento": 221.0,
-      "factor_racha": 2.6,
-      "dpresion_12h": -5.8,
-      "lluvia_72h": 18.4,
+      "viento_kmh": 2.2,
+      "dir_viento": 256.0,
+      "factor_racha": 1.3,
+      "dpresion_12h": -5.6,
+      "lluvia_72h": 19.6,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.0319,
+     "prob": 0.031,
+     "normal": 0.0319,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0105,
+       "mult": 1.0
+      },
+      {
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0069,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0045,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.5,
+      "humedad": 78.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 7.5,
+      "racha_kmh": 38.9,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 12.4,
+      "dir_viento": 310.0,
+      "factor_racha": 3.1,
+      "dpresion_12h": -4.1,
+      "lluvia_72h": 19.6,
       "ola_m": null
      }
     }
@@ -1761,8 +1745,8 @@
      "carretera": "BI-636",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0093,
-     "prob": 0.0093,
+     "esperados": 0.0104,
+     "prob": 0.0103,
      "accidentes_anio": 4.714,
      "pct_graves": 18.2,
      "hora_pico": 8,
@@ -1773,8 +1757,8 @@
      "carretera": "BI-636",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0065,
-     "prob": 0.0065,
+     "esperados": 0.0073,
+     "prob": 0.0072,
      "accidentes_anio": 3.286,
      "pct_graves": 4.3,
      "hora_pico": 18,
@@ -1785,8 +1769,8 @@
      "carretera": "BI-3651",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0059,
-     "prob": 0.0059,
+     "esperados": 0.0066,
+     "prob": 0.0066,
      "accidentes_anio": 3.0,
      "pct_graves": 14.3,
      "hora_pico": 11,
@@ -1800,22 +1784,23 @@
    "nombre": "Arratzu",
    "lat": 43.309,
    "lon": -2.64,
-   "salidas_esperadas_6h": 0.28,
-   "normal_6h": 0.25,
-   "prob_6h": 0.242,
+   "salidas_esperadas_6h": 0.29,
+   "normal_6h": 0.27,
+   "prob_6h": 0.255,
    "ratio_max": 1.18,
    "nivel": "verde",
    "hora_pico": "2026-12-19T11:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
-    "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Rachas de 60-80 km/h",
+    "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
     "Lluvia moderada",
     "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
-    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
+    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
    ],
    "situacion_ahora": "🌀 Borrasca (presión cayendo)",
    "situaciones_6h": [
@@ -1823,55 +1808,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.0314,
-     "prob": 0.031,
-     "normal": 0.0306,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0087,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0068,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0063,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 15.3,
-      "humedad": 69.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 52.6,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 19.5,
-      "dir_viento": 210.0,
-      "factor_racha": 2.7,
-      "dpresion_12h": -8.0,
-      "lluvia_72h": 20.3,
-      "ola_m": 1.8
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0311,
@@ -1916,7 +1852,7 @@
       "viento_kmh": 24.0,
       "dir_viento": 213.0,
       "factor_racha": 2.5,
-      "dpresion_12h": -8.7,
+      "dpresion_12h": -9.1,
       "lluvia_72h": 20.3,
       "ola_m": 1.8
      }
@@ -1964,7 +1900,7 @@
       "viento_kmh": 21.3,
       "dir_viento": 219.0,
       "factor_racha": 2.6,
-      "dpresion_12h": -8.0,
+      "dpresion_12h": -8.7,
       "lluvia_72h": 20.3,
       "ola_m": 1.9
      }
@@ -2014,7 +1950,7 @@
       "viento_kmh": 13.1,
       "dir_viento": 291.0,
       "factor_racha": 2.9,
-      "dpresion_12h": -6.3,
+      "dpresion_12h": -7.0,
       "lluvia_72h": 22.1,
       "ola_m": 1.9
      }
@@ -2053,16 +1989,16 @@
      "meteo": {
       "temp": 12.4,
       "humedad": 95.0,
-      "lluvia_1h": 6.3,
+      "lluvia_1h": 6.6,
       "lluvia_12h": 1.8,
-      "racha_kmh": 20.7,
+      "racha_kmh": 21.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 5.9,
+      "viento_kmh": 7.3,
       "dir_viento": 201.0,
-      "factor_racha": 3.5,
-      "dpresion_12h": -5.1,
-      "lluvia_72h": 28.4,
+      "factor_racha": 3.0,
+      "dpresion_12h": -5.2,
+      "lluvia_72h": 28.7,
       "ola_m": 2.0
      }
     },
@@ -2100,17 +2036,63 @@
      "meteo": {
       "temp": 12.5,
       "humedad": 96.0,
-      "lluvia_1h": 4.2,
-      "lluvia_12h": 8.1,
-      "racha_kmh": 12.8,
+      "lluvia_1h": 4.5,
+      "lluvia_12h": 8.4,
+      "racha_kmh": 15.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 2.9,
-      "dir_viento": 115.0,
-      "factor_racha": 2.6,
-      "dpresion_12h": -5.2,
-      "lluvia_72h": 32.6,
+      "viento_kmh": 2.5,
+      "dir_viento": 124.0,
+      "factor_racha": 3.1,
+      "dpresion_12h": -5.0,
+      "lluvia_72h": 33.3,
       "ola_m": 2.2
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.0493,
+     "prob": 0.048,
+     "normal": 0.048,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.017,
+       "mult": 1.0
+      },
+      {
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0089,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0089,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.1,
+      "humedad": 88.0,
+      "lluvia_1h": 0.1,
+      "lluvia_12h": 13.0,
+      "racha_kmh": 34.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 14.1,
+      "dir_viento": 288.0,
+      "factor_racha": 2.4,
+      "dpresion_12h": -3.9,
+      "lluvia_72h": 33.4,
+      "ola_m": 2.3
      }
     }
    ],
@@ -2119,8 +2101,8 @@
      "carretera": "BI-635",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0151,
-     "prob": 0.015,
+     "esperados": 0.0167,
+     "prob": 0.0166,
      "accidentes_anio": 7.857,
      "pct_graves": 7.3,
      "hora_pico": 15,
@@ -2131,8 +2113,8 @@
      "carretera": "BI-631",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0104,
-     "prob": 0.0104,
+     "esperados": 0.0115,
+     "prob": 0.0115,
      "accidentes_anio": 5.429,
      "pct_graves": 10.5,
      "hora_pico": 19,
@@ -2143,8 +2125,8 @@
      "carretera": "BI-2238",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0063,
-     "prob": 0.0063,
+     "esperados": 0.007,
+     "prob": 0.007,
      "accidentes_anio": 3.286,
      "pct_graves": 0.0,
      "hora_pico": 17,
@@ -2158,23 +2140,20 @@
    "nombre": "Basauri",
    "lat": 43.237,
    "lon": -2.885,
-   "salidas_esperadas_6h": 0.66,
-   "normal_6h": 0.62,
-   "prob_6h": 0.485,
+   "salidas_esperadas_6h": 0.68,
+   "normal_6h": 0.65,
+   "prob_6h": 0.494,
    "ratio_max": 1.17,
    "nivel": "verde",
    "hora_pico": "2026-12-19T10:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia moderada",
     "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
-    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)"
    ],
    "situacion_ahora": "🌀 Borrasca (presión cayendo)",
    "situaciones_6h": [
@@ -2182,55 +2161,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.0944,
-     "prob": 0.09,
-     "normal": 0.0905,
-     "ratio": 1.04,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0259,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0205,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.017,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 15.5,
-      "humedad": 66.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.0,
-      "racha_kmh": 45.0,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 23.0,
-      "dir_viento": 207.0,
-      "factor_racha": 2.0,
-      "dpresion_12h": -8.0,
-      "lluvia_72h": 18.3,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0934,
@@ -2274,7 +2204,7 @@
       "viento_kmh": 24.4,
       "dir_viento": 211.0,
       "factor_racha": 1.9,
-      "dpresion_12h": -8.4,
+      "dpresion_12h": -8.9,
       "lluvia_72h": 18.3,
       "ola_m": null
      }
@@ -2322,7 +2252,7 @@
       "viento_kmh": 20.2,
       "dir_viento": 219.0,
       "factor_racha": 2.2,
-      "dpresion_12h": -7.5,
+      "dpresion_12h": -8.3,
       "lluvia_72h": 18.3,
       "ola_m": null
      }
@@ -2372,7 +2302,7 @@
       "viento_kmh": 13.1,
       "dir_viento": 323.0,
       "factor_racha": 2.9,
-      "dpresion_12h": -6.6,
+      "dpresion_12h": -6.9,
       "lluvia_72h": 18.7,
       "ola_m": null
      }
@@ -2411,25 +2341,25 @@
      "meteo": {
       "temp": 13.1,
       "humedad": 91.0,
-      "lluvia_1h": 7.1,
+      "lluvia_1h": 7.8,
       "lluvia_12h": 0.4,
-      "racha_kmh": 19.3,
+      "racha_kmh": 21.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.0,
-      "dir_viento": 304.0,
-      "factor_racha": 3.9,
-      "dpresion_12h": -5.0,
-      "lluvia_72h": 25.8,
+      "viento_kmh": 4.2,
+      "dir_viento": 310.0,
+      "factor_racha": 4.3,
+      "dpresion_12h": -5.4,
+      "lluvia_72h": 26.6,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-19T11:00:00",
-     "lambda": 0.1237,
-     "prob": 0.116,
+     "lambda": 0.1203,
+     "prob": 0.113,
      "normal": 0.1142,
-     "ratio": 1.08,
+     "ratio": 1.05,
      "nivel": "verde",
      "familias_top": [
       {
@@ -2438,35 +2368,78 @@
        "mult": 1.0
       },
       {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0165,
-       "mult": 1.62
+       "familia": "TRAFICO",
+       "lambda": 0.0168,
+       "mult": 1.41
       },
       {
-       "familia": "TRAFICO",
-       "lambda": 0.0151,
-       "mult": 1.27
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0144,
+       "mult": 1.0
       }
      ],
      "factores": [
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
      ],
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.9,
-      "humedad": 87.0,
-      "lluvia_1h": 1.2,
-      "lluvia_12h": 7.5,
-      "racha_kmh": 2.0,
+      "temp": 13.8,
+      "humedad": 88.0,
+      "lluvia_1h": 0.7,
+      "lluvia_12h": 8.2,
+      "racha_kmh": 8.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.7,
-      "dir_viento": 54.0,
-      "factor_racha": 0.4,
-      "dpresion_12h": -5.2,
-      "lluvia_72h": 27.1,
+      "viento_kmh": 5.3,
+      "dir_viento": 210.0,
+      "factor_racha": 1.7,
+      "dpresion_12h": -5.1,
+      "lluvia_72h": 27.2,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.1144,
+     "prob": 0.108,
+     "normal": 0.1144,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0496,
+       "mult": 1.0
+      },
+      {
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0144,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0129,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.6,
+      "humedad": 82.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 8.9,
+      "racha_kmh": 42.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 18.6,
+      "dir_viento": 321.0,
+      "factor_racha": 2.3,
+      "dpresion_12h": -3.9,
+      "lluvia_72h": 27.2,
       "ola_m": null
      }
     }
@@ -2476,8 +2449,8 @@
      "carretera": "N-634",
      "km_ini": 100,
      "km_fin": 105,
-     "esperados": 0.0186,
-     "prob": 0.0184,
+     "esperados": 0.0212,
+     "prob": 0.021,
      "accidentes_anio": 16.429,
      "pct_graves": 2.6,
      "hora_pico": 17,
@@ -2488,8 +2461,8 @@
      "carretera": "N-634",
      "km_ini": 95,
      "km_fin": 100,
-     "esperados": 0.0141,
-     "prob": 0.014,
+     "esperados": 0.016,
+     "prob": 0.0159,
      "accidentes_anio": 12.429,
      "pct_graves": 14.9,
      "hora_pico": 16,
@@ -2500,8 +2473,8 @@
      "carretera": "A-8",
      "km_ini": 110,
      "km_fin": 115,
-     "esperados": 0.0118,
-     "prob": 0.0117,
+     "esperados": 0.0135,
+     "prob": 0.0134,
      "accidentes_anio": 10.429,
      "pct_graves": 2.7,
      "hora_pico": 14,
@@ -2515,18 +2488,19 @@
    "nombre": "Iurreta",
    "lat": 43.176,
    "lon": -2.634,
-   "salidas_esperadas_6h": 0.39,
-   "normal_6h": 0.38,
-   "prob_6h": 0.321,
-   "ratio_max": 1.04,
+   "salidas_esperadas_6h": 0.42,
+   "normal_6h": 0.41,
+   "prob_6h": 0.343,
+   "ratio_max": 1.07,
    "nivel": "verde",
-   "hora_pico": "2026-12-19T10:00:00",
+   "hora_pico": "2026-12-19T12:00:00",
    "factores": [
     "🌀 Borrasca (presión cayendo)",
-    "Noche de fin de semana",
     "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
    ],
    "situacion_ahora": "🌀 Borrasca (presión cayendo)",
    "situaciones_6h": [
@@ -2534,55 +2508,6 @@
    ],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-19T06:00:00",
-     "lambda": 0.046,
-     "prob": 0.045,
-     "normal": 0.0449,
-     "ratio": 1.03,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0147,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0133,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0079,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌀 Borrasca (presión cayendo)",
-      "Noche de fin de semana",
-      "Borrasca: caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [
-      "BORRASCA"
-     ],
-     "situacion_txt": "🌀 Borrasca (presión cayendo)",
-     "meteo": {
-      "temp": 15.5,
-      "humedad": 67.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.2,
-      "racha_kmh": 47.2,
-      "viento_sur": true,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 20.9,
-      "dir_viento": 216.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": -7.6,
-      "lluvia_72h": 19.7,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-19T07:00:00",
      "lambda": 0.0455,
@@ -2626,7 +2551,7 @@
       "viento_kmh": 22.7,
       "dir_viento": 221.0,
       "factor_racha": 2.1,
-      "dpresion_12h": -8.0,
+      "dpresion_12h": -8.3,
       "lluvia_72h": 19.7,
       "ola_m": null
      }
@@ -2674,7 +2599,7 @@
       "viento_kmh": 21.1,
       "dir_viento": 224.0,
       "factor_racha": 2.0,
-      "dpresion_12h": -7.7,
+      "dpresion_12h": -8.2,
       "lluvia_72h": 19.7,
       "ola_m": null
      }
@@ -2722,7 +2647,7 @@
       "viento_kmh": 15.9,
       "dir_viento": 245.0,
       "factor_racha": 2.1,
-      "dpresion_12h": -7.0,
+      "dpresion_12h": -8.1,
       "lluvia_72h": 19.7,
       "ola_m": null
      }
@@ -2758,17 +2683,17 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 12.7,
-      "humedad": 94.0,
+      "temp": 12.8,
+      "humedad": 93.0,
       "lluvia_1h": 0.9,
       "lluvia_12h": 0.0,
-      "racha_kmh": 28.9,
+      "racha_kmh": 27.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 9.0,
-      "dir_viento": 307.0,
-      "factor_racha": 3.2,
-      "dpresion_12h": -5.7,
+      "viento_kmh": 10.1,
+      "dir_viento": 316.0,
+      "factor_racha": 2.8,
+      "dpresion_12h": -5.9,
       "lluvia_72h": 20.6,
       "ola_m": null
      }
@@ -2804,18 +2729,64 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 13.2,
-      "humedad": 91.0,
-      "lluvia_1h": 0.5,
+      "temp": 12.9,
+      "humedad": 93.0,
+      "lluvia_1h": 0.1,
       "lluvia_12h": 0.9,
-      "racha_kmh": 13.0,
+      "racha_kmh": 15.5,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.3,
-      "dir_viento": 221.0,
-      "factor_racha": 2.6,
-      "dpresion_12h": -5.9,
-      "lluvia_72h": 21.0,
+      "viento_kmh": 4.2,
+      "dir_viento": 226.0,
+      "factor_racha": 3.1,
+      "dpresion_12h": -5.7,
+      "lluvia_72h": 20.8,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-19T12:00:00",
+     "lambda": 0.0788,
+     "prob": 0.076,
+     "normal": 0.0736,
+     "ratio": 1.07,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0278,
+       "mult": 1.0
+      },
+      {
+       "familia": "ABEJAS_AVISPAS",
+       "lambda": 0.0117,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0117,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 13.1,
+      "humedad": 91.0,
+      "lluvia_1h": 1.8,
+      "lluvia_12h": 1.1,
+      "racha_kmh": 28.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 11.2,
+      "dir_viento": 316.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": -4.3,
+      "lluvia_72h": 22.6,
       "ola_m": null
      }
     }
@@ -2825,8 +2796,8 @@
      "carretera": "N-634",
      "km_ini": 80,
      "km_fin": 85,
-     "esperados": 0.0082,
-     "prob": 0.0082,
+     "esperados": 0.0099,
+     "prob": 0.0098,
      "accidentes_anio": 9.857,
      "pct_graves": 7.2,
      "hora_pico": 10,
@@ -2837,8 +2808,8 @@
      "carretera": "N-634",
      "km_ini": 85,
      "km_fin": 90,
-     "esperados": 0.0071,
-     "prob": 0.0071,
+     "esperados": 0.0086,
+     "prob": 0.0085,
      "accidentes_anio": 8.571,
      "pct_graves": 15.0,
      "hora_pico": 14,
@@ -2849,8 +2820,8 @@
      "carretera": "N-634",
      "km_ini": 90,
      "km_fin": 95,
-     "esperados": 0.0049,
-     "prob": 0.0049,
+     "esperados": 0.0059,
+     "prob": 0.0058,
      "accidentes_anio": 5.857,
      "pct_graves": 22.0,
      "hora_pico": 20,
