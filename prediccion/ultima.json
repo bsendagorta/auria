@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T16:21+01:00",
+ "generado": "2026-12-20T16:37+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
@@ -7,7 +7,7 @@
   "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 5.8,
+  "salidas_esperadas_6h": 5.7,
   "normal_6h": 4.3,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
@@ -16,385 +16,6 @@
   }
  },
  "parques": [
-  {
-   "id": "DERIO",
-   "nombre": "Derio",
-   "lat": 43.293,
-   "lon": -2.884,
-   "salidas_esperadas_6h": 0.48,
-   "normal_6h": 0.35,
-   "prob_6h": 0.379,
-   "ratio_max": 2.08,
-   "nivel": "amarillo",
-   "hora_pico": "2026-12-20T17:00:00",
-   "factores": [
-    "Rachas de 60-80 km/h",
-    "Incidencias de seguridad vial (objetos, desprendimientos)",
-    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-    "💨 Rachas ≥70 km/h 75 km/h",
-    "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-    "🌊 Norte/noroeste persistente 66 km/h",
-    "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)",
-    "🌊 Norte/noroeste persistente 76 km/h",
-    "💨 Rachas ≥70 km/h 76 km/h",
-    "☔ Lluvia persistente / suelo saturado",
-    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-   ],
-   "situacion_ahora": "",
-   "situaciones_6h": [
-    "VIENTO_FUERTE",
-    "NORTE_PERSISTENTE",
-    "LLUVIA_PERSISTENTE"
-   ],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-12-20T16:00:00",
-     "lambda": 0.081,
-     "prob": 0.078,
-     "normal": 0.067,
-     "ratio": 1.21,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0229,
-       "mult": 1.62
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0172,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0137,
-       "mult": 1.52
-      }
-     ],
-     "factores": [
-      "Rachas de 60-80 km/h",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 11.1,
-      "humedad": 76.0,
-      "lluvia_1h": 1.2,
-      "lluvia_12h": 16.2,
-      "racha_kmh": 62.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 29.6,
-      "dir_viento": 312.0,
-      "factor_racha": 2.1,
-      "dpresion_12h": 14.4,
-      "lluvia_72h": 31.9,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-20T17:00:00",
-     "lambda": 0.1406,
-     "prob": 0.131,
-     "normal": 0.0675,
-     "ratio": 2.08,
-     "nivel": "amarillo",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0849,
-       "mult": 6.0
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0172,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0113,
-       "mult": 1.19
-      }
-     ],
-     "factores": [
-      "💨 Rachas ≥70 km/h 75 km/h",
-      "Rachas de 60-80 km/h",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)"
-     ],
-     "situaciones": [
-      "VIENTO_FUERTE"
-     ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 75 km/h",
-     "meteo": {
-      "temp": 11.9,
-      "humedad": 71.0,
-      "lluvia_1h": 1.3,
-      "lluvia_12h": 15.7,
-      "racha_kmh": 75.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 34.0,
-      "dir_viento": 298.0,
-      "factor_racha": 2.2,
-      "dpresion_12h": 14.2,
-      "lluvia_72h": 33.2,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-20T18:00:00",
-     "lambda": 0.0719,
-     "prob": 0.069,
-     "normal": 0.0666,
-     "ratio": 1.08,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0172,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0159,
-       "mult": 1.12
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0121,
-       "mult": 1.41
-      }
-     ],
-     "factores": [
-      "Rachas de 60-80 km/h",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 10.7,
-      "humedad": 83.0,
-      "lluvia_1h": 0.5,
-      "lluvia_12h": 17.0,
-      "racha_kmh": 67.7,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 37.5,
-      "dir_viento": 284.0,
-      "factor_racha": 1.8,
-      "dpresion_12h": 14.4,
-      "lluvia_72h": 33.7,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-20T19:00:00",
-     "lambda": 0.0779,
-     "prob": 0.075,
-     "normal": 0.0667,
-     "ratio": 1.17,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0229,
-       "mult": 1.62
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0172,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.011,
-       "mult": 1.27
-      }
-     ],
-     "factores": [
-      "Rachas de 60-80 km/h",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 11.2,
-      "humedad": 80.0,
-      "lluvia_1h": 1.7,
-      "lluvia_12h": 16.5,
-      "racha_kmh": 65.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 29.3,
-      "dir_viento": 308.0,
-      "factor_racha": 2.2,
-      "dpresion_12h": 13.7,
-      "lluvia_72h": 35.4,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-20T20:00:00",
-     "lambda": 0.0501,
-     "prob": 0.049,
-     "normal": 0.0411,
-     "ratio": 1.22,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0122,
-       "mult": 1.27
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0103,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.009,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌊 Norte/noroeste persistente 66 km/h",
-      "Rachas de 60-80 km/h",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)"
-     ],
-     "situaciones": [
-      "NORTE_PERSISTENTE"
-     ],
-     "situacion_txt": "🌊 Norte/noroeste persistente 66 km/h",
-     "meteo": {
-      "temp": 11.3,
-      "humedad": 82.0,
-      "lluvia_1h": 1.4,
-      "lluvia_12h": 15.6,
-      "racha_kmh": 65.5,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 28.5,
-      "dir_viento": 315.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 13.2,
-      "lluvia_72h": 36.8,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-20T21:00:00",
-     "lambda": 0.0552,
-     "prob": 0.054,
-     "normal": 0.04,
-     "ratio": 1.38,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0151,
-       "mult": 6.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.011,
-       "mult": 1.3
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0103,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "🌊 Norte/noroeste persistente 76 km/h",
-      "💨 Rachas ≥70 km/h 76 km/h",
-      "☔ Lluvia persistente / suelo saturado",
-      "Rachas de 60-80 km/h",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
-      "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "NORTE_PERSISTENTE",
-      "VIENTO_FUERTE",
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "🌊 Norte/noroeste persistente 76 km/h · 💨 Rachas ≥70 km/h 76 km/h · ☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 11.0,
-      "humedad": 79.0,
-      "lluvia_1h": 1.5,
-      "lluvia_12h": 16.9,
-      "racha_kmh": 76.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 39.4,
-      "dir_viento": 301.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": 13.7,
-      "lluvia_72h": 38.3,
-      "ola_m": null
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "N-637",
-     "km_ini": 15,
-     "km_fin": 20,
-     "esperados": 0.0138,
-     "prob": 0.0137,
-     "accidentes_anio": 17.286,
-     "pct_graves": 5.8,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-637",
-     "km_ini": 20,
-     "km_fin": 25,
-     "esperados": 0.0067,
-     "prob": 0.0067,
-     "accidentes_anio": 8.429,
-     "pct_graves": 5.1,
-     "hora_pico": 7,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-631",
-     "km_ini": 15,
-     "km_fin": 20,
-     "esperados": 0.0065,
-     "prob": 0.0065,
-     "accidentes_anio": 8.143,
-     "pct_graves": 1.8,
-     "hora_pico": 13,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
   {
    "id": "ARTAZA",
    "nombre": "Artaza (Leioa)",
@@ -414,20 +35,19 @@
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
     "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
-    "💨 Rachas ≥70 km/h 79 km/h",
+    "💨 Rachas ≥70 km/h 73 km/h",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-    "💨 Rachas ≥70 km/h 78 km/h",
+    "💨 Rachas ≥70 km/h 79 km/h",
     "☔ Lluvia persistente / suelo saturado",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "💨 Rachas ≥70 km/h 85 km/h",
+    "💨 Rachas ≥70 km/h 90 km/h",
     "Rachas fuertes (80-100 km/h)",
-    "🌊 Norte/noroeste persistente 88 km/h",
-    "💨 Rachas ≥70 km/h 88 km/h",
+    "🌊 Norte/noroeste persistente 81 km/h",
+    "💨 Rachas ≥70 km/h 81 km/h",
     "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)",
-    "🌊 Norte/noroeste persistente 86 km/h",
-    "💨 Rachas ≥70 km/h 86 km/h"
+    "🌊 Norte/noroeste persistente 79 km/h"
    ],
    "situacion_ahora": "💨 Rachas ≥70 km/h 72 km/h · 🌊 Mar grueso (ola ≥4 m)",
    "situaciones_6h": [
@@ -477,7 +97,7 @@
      ],
      "situacion_txt": "💨 Rachas ≥70 km/h 72 km/h · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 12.4,
+      "temp": 11.6,
       "humedad": 78.0,
       "lluvia_1h": 1.1,
       "lluvia_12h": 20.0,
@@ -517,7 +137,7 @@
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 79 km/h",
+      "💨 Rachas ≥70 km/h 73 km/h",
       "🌊 Mar grueso (ola ≥4 m)",
       "Rachas de 60-80 km/h",
       "Incidencias de seguridad vial (objetos, desprendimientos)",
@@ -529,18 +149,18 @@
       "VIENTO_FUERTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 79 km/h · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "💨 Rachas ≥70 km/h 73 km/h · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 12.7,
+      "temp": 12.4,
       "humedad": 67.0,
       "lluvia_1h": 0.6,
       "lluvia_12h": 18.9,
-      "racha_kmh": 78.8,
+      "racha_kmh": 72.7,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 41.5,
       "dir_viento": 301.0,
-      "factor_racha": 1.9,
+      "factor_racha": 1.8,
       "dpresion_12h": 14.3,
       "lluvia_72h": 35.7,
       "ola_m": 6.2
@@ -571,7 +191,7 @@
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 78 km/h",
+      "💨 Rachas ≥70 km/h 79 km/h",
       "☔ Lluvia persistente / suelo saturado",
       "🌊 Mar grueso (ola ≥4 m)",
       "Rachas de 60-80 km/h",
@@ -586,18 +206,18 @@
       "LLUVIA_PERSISTENTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 78 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "💨 Rachas ≥70 km/h 79 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.7,
+      "temp": 11.4,
       "humedad": 77.0,
       "lluvia_1h": 0.8,
       "lluvia_12h": 19.5,
-      "racha_kmh": 78.1,
+      "racha_kmh": 78.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 32.2,
       "dir_viento": 288.0,
-      "factor_racha": 2.4,
+      "factor_racha": 2.5,
       "dpresion_12h": 14.5,
       "lluvia_72h": 36.5,
       "ola_m": 6.1
@@ -628,7 +248,7 @@
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 85 km/h",
+      "💨 Rachas ≥70 km/h 90 km/h",
       "☔ Lluvia persistente / suelo saturado",
       "🌊 Mar grueso (ola ≥4 m)",
       "Rachas fuertes (80-100 km/h)",
@@ -643,18 +263,18 @@
       "LLUVIA_PERSISTENTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 85 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "💨 Rachas ≥70 km/h 90 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 12.3,
+      "temp": 12.4,
       "humedad": 72.0,
       "lluvia_1h": 1.4,
       "lluvia_12h": 18.9,
-      "racha_kmh": 84.7,
+      "racha_kmh": 90.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 43.5,
       "dir_viento": 305.0,
-      "factor_racha": 1.9,
+      "factor_racha": 2.1,
       "dpresion_12h": 13.9,
       "lluvia_72h": 37.9,
       "ola_m": 6.1
@@ -685,8 +305,8 @@
       }
      ],
      "factores": [
-      "🌊 Norte/noroeste persistente 88 km/h",
-      "💨 Rachas ≥70 km/h 88 km/h",
+      "🌊 Norte/noroeste persistente 81 km/h",
+      "💨 Rachas ≥70 km/h 81 km/h",
       "☔ Lluvia persistente / suelo saturado",
       "🌊 Mar grueso (ola ≥4 m)",
       "Rachas fuertes (80-100 km/h)",
@@ -703,18 +323,18 @@
       "LLUVIA_PERSISTENTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "🌊 Norte/noroeste persistente 88 km/h · 💨 Rachas ≥70 km/h 88 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "🌊 Norte/noroeste persistente 81 km/h · 💨 Rachas ≥70 km/h 81 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 12.3,
+      "temp": 12.2,
       "humedad": 71.0,
       "lluvia_1h": 0.8,
       "lluvia_12h": 18.0,
-      "racha_kmh": 88.2,
+      "racha_kmh": 81.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 45.4,
       "dir_viento": 305.0,
-      "factor_racha": 1.9,
+      "factor_racha": 1.8,
       "dpresion_12h": 13.4,
       "lluvia_72h": 38.8,
       "ola_m": 5.9
@@ -745,11 +365,11 @@
       }
      ],
      "factores": [
-      "🌊 Norte/noroeste persistente 86 km/h",
-      "💨 Rachas ≥70 km/h 86 km/h",
+      "🌊 Norte/noroeste persistente 79 km/h",
+      "💨 Rachas ≥70 km/h 79 km/h",
       "☔ Lluvia persistente / suelo saturado",
       "🌊 Mar grueso (ola ≥4 m)",
-      "Rachas fuertes (80-100 km/h)",
+      "Rachas de 60-80 km/h",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -763,18 +383,18 @@
       "LLUVIA_PERSISTENTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "🌊 Norte/noroeste persistente 86 km/h · 💨 Rachas ≥70 km/h 86 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "🌊 Norte/noroeste persistente 79 km/h · 💨 Rachas ≥70 km/h 79 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.2,
+      "temp": 11.1,
       "humedad": 79.0,
       "lluvia_1h": 0.5,
       "lluvia_12h": 18.8,
-      "racha_kmh": 86.1,
+      "racha_kmh": 78.7,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 33.6,
       "dir_viento": 293.0,
-      "factor_racha": 2.6,
+      "factor_racha": 2.3,
       "dpresion_12h": 13.4,
       "lluvia_72h": 39.2,
       "ola_m": 5.8
@@ -835,11 +455,11 @@
     "🌊 Mar grueso (ola ≥4 m)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Rachas de 60-80 km/h",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+    "Rachas de 60-80 km/h",
     "Lluvia moderada",
-    "💨 Rachas ≥70 km/h 72 km/h",
+    "💨 Rachas ≥70 km/h 75 km/h",
     "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)"
    ],
    "situacion_ahora": "🌊 Mar grueso (ola ≥4 m)",
@@ -883,7 +503,7 @@
      ],
      "situacion_txt": "🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.8,
+      "temp": 11.1,
       "humedad": 78.0,
       "lluvia_1h": 2.0,
       "lluvia_12h": 15.3,
@@ -924,7 +544,6 @@
      ],
      "factores": [
       "🌊 Mar grueso (ola ≥4 m)",
-      "Rachas de 60-80 km/h",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
      ],
@@ -933,16 +552,16 @@
      ],
      "situacion_txt": "🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.8,
+      "temp": 11.4,
       "humedad": 69.0,
       "lluvia_1h": 0.2,
       "lluvia_12h": 16.8,
-      "racha_kmh": 63.7,
+      "racha_kmh": 58.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 27.1,
       "dir_viento": 293.0,
-      "factor_racha": 2.4,
+      "factor_racha": 2.1,
       "dpresion_12h": 14.5,
       "lluvia_72h": 28.1,
       "ola_m": 5.9
@@ -984,11 +603,11 @@
      ],
      "situacion_txt": "🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.0,
+      "temp": 10.9,
       "humedad": 77.0,
       "lluvia_1h": 3.3,
       "lluvia_12h": 17.0,
-      "racha_kmh": 60.1,
+      "racha_kmh": 61.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 26.5,
@@ -1024,7 +643,7 @@
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 72 km/h",
+      "💨 Rachas ≥70 km/h 75 km/h",
       "🌊 Mar grueso (ola ≥4 m)",
       "Rachas de 60-80 km/h",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
@@ -1035,18 +654,18 @@
       "VIENTO_FUERTE",
       "MAR_GRUESO"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 72 km/h · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "💨 Rachas ≥70 km/h 75 km/h · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.8,
+      "temp": 11.6,
       "humedad": 71.0,
       "lluvia_1h": 1.4,
       "lluvia_12h": 16.8,
-      "racha_kmh": 71.7,
+      "racha_kmh": 74.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 31.3,
       "dir_viento": 299.0,
-      "factor_racha": 2.3,
+      "factor_racha": 2.4,
       "dpresion_12h": 13.9,
       "lluvia_72h": 32.8,
       "ola_m": 5.8
@@ -1087,16 +706,16 @@
      ],
      "situacion_txt": "🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.6,
+      "temp": 11.5,
       "humedad": 73.0,
       "lluvia_1h": 1.0,
       "lluvia_12h": 18.1,
-      "racha_kmh": 68.8,
+      "racha_kmh": 66.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 30.5,
       "dir_viento": 289.0,
-      "factor_racha": 2.3,
+      "factor_racha": 2.2,
       "dpresion_12h": 13.4,
       "lluvia_72h": 33.8,
       "ola_m": 5.7
@@ -1137,16 +756,16 @@
      ],
      "situacion_txt": "🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 10.6,
+      "temp": 10.4,
       "humedad": 75.0,
       "lluvia_1h": 0.5,
       "lluvia_12h": 19.0,
-      "racha_kmh": 68.7,
+      "racha_kmh": 64.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 20.7,
       "dir_viento": 297.0,
-      "factor_racha": 3.3,
+      "factor_racha": 3.1,
       "dpresion_12h": 13.3,
       "lluvia_72h": 34.3,
       "ola_m": 5.6
@@ -1193,339 +812,172 @@
    ]
   },
   {
-   "id": "ARRATZU",
-   "nombre": "Arratzu",
-   "lat": 43.309,
-   "lon": -2.64,
-   "salidas_esperadas_6h": 0.32,
-   "normal_6h": 0.26,
-   "prob_6h": 0.271,
-   "ratio_max": 1.58,
+   "id": "IURRETA",
+   "nombre": "Iurreta",
+   "lat": 43.176,
+   "lon": -2.634,
+   "salidas_esperadas_6h": 0.53,
+   "normal_6h": 0.42,
+   "prob_6h": 0.414,
+   "ratio_max": 1.53,
    "nivel": "amarillo",
-   "hora_pico": "2026-12-20T21:00:00",
+   "hora_pico": "2026-12-20T18:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
-    "🌊 Mar grueso (ola ≥4 m)",
     "Incidencias de seguridad vial (objetos, desprendimientos)",
-    "Evento: Fiesta local: Santo Tomás",
-    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-    "💨 Rachas ≥70 km/h 70 km/h",
+    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia moderada",
+    "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
+    "💨 Rachas ≥70 km/h 74 km/h",
     "Rachas de 60-80 km/h",
-    "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)"
+    "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
    ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
    "situaciones_6h": [
     "LLUVIA_PERSISTENTE",
-    "MAR_GRUESO",
     "VIENTO_FUERTE"
    ],
    "directo": {},
    "horas": [
     {
      "hora": "2026-12-20T16:00:00",
-     "lambda": 0.0527,
-     "prob": 0.051,
-     "normal": 0.0471,
-     "ratio": 1.12,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0137,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.012,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0074,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Evento: Fiesta local: Santo Tomás",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
-     "meteo": {
-      "temp": 12.1,
-      "humedad": 72.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 11.7,
-      "racha_kmh": 52.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 23.4,
-      "dir_viento": 293.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 15.6,
-      "lluvia_72h": 46.4,
-      "ola_m": 4.4
-     }
-    },
-    {
-     "hora": "2026-12-20T17:00:00",
-     "lambda": 0.0583,
-     "prob": 0.057,
-     "normal": 0.0472,
-     "ratio": 1.24,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0137,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.012,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0092,
-       "mult": 2.56
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Evento: Fiesta local: Santo Tomás",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
-     "meteo": {
-      "temp": 11.3,
-      "humedad": 79.0,
-      "lluvia_1h": 1.7,
-      "lluvia_12h": 10.7,
-      "racha_kmh": 56.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 21.8,
-      "dir_viento": 304.0,
-      "factor_racha": 2.6,
-      "dpresion_12h": 14.5,
-      "lluvia_72h": 48.1,
-      "ola_m": 4.4
-     }
-    },
-    {
-     "hora": "2026-12-20T18:00:00",
-     "lambda": 0.0529,
-     "prob": 0.052,
-     "normal": 0.0465,
+     "lambda": 0.0919,
+     "prob": 0.088,
+     "normal": 0.0803,
      "ratio": 1.14,
      "nivel": "verde",
      "familias_top": [
       {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0137,
+       "lambda": 0.0285,
        "mult": 1.0
       },
       {
        "familia": "INCENDIO_URBANO",
-       "lambda": 0.012,
+       "lambda": 0.0147,
        "mult": 1.0
       },
       {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0074,
-       "mult": 1.0
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0145,
+       "mult": 1.77
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
-      "Evento: Fiesta local: Santo Tomás",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
       "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
      "situaciones": [
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
+      "LLUVIA_PERSISTENTE"
      ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.9,
-      "humedad": 76.0,
-      "lluvia_1h": 0.6,
-      "lluvia_12h": 11.6,
-      "racha_kmh": 54.0,
+      "temp": 9.9,
+      "humedad": 87.0,
+      "lluvia_1h": 0.5,
+      "lluvia_12h": 27.9,
+      "racha_kmh": 54.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 24.2,
-      "dir_viento": 300.0,
-      "factor_racha": 2.2,
-      "dpresion_12h": 14.6,
-      "lluvia_72h": 48.7,
-      "ola_m": 4.4
+      "viento_kmh": 22.7,
+      "dir_viento": 288.0,
+      "factor_racha": 2.4,
+      "dpresion_12h": 14.0,
+      "lluvia_72h": 40.4,
+      "ola_m": null
      }
     },
     {
-     "hora": "2026-12-20T19:00:00",
-     "lambda": 0.0559,
-     "prob": 0.054,
-     "normal": 0.047,
-     "ratio": 1.19,
+     "hora": "2026-12-20T17:00:00",
+     "lambda": 0.1074,
+     "prob": 0.102,
+     "normal": 0.0807,
+     "ratio": 1.33,
      "nivel": "verde",
      "familias_top": [
       {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0137,
+       "lambda": 0.0285,
        "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0266,
+       "mult": 3.25
       },
       {
        "familia": "INCENDIO_URBANO",
-       "lambda": 0.012,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0092,
-       "mult": 2.56
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
-      "Evento: Fiesta local: Santo Tomás",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
-     "meteo": {
-      "temp": 10.6,
-      "humedad": 82.0,
-      "lluvia_1h": 1.4,
-      "lluvia_12h": 12.2,
-      "racha_kmh": 53.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 21.9,
-      "dir_viento": 288.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": 14.1,
-      "lluvia_72h": 50.1,
-      "ola_m": 4.4
-     }
-    },
-    {
-     "hora": "2026-12-20T20:00:00",
-     "lambda": 0.0437,
-     "prob": 0.043,
-     "normal": 0.0342,
-     "ratio": 1.28,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0089,
-       "mult": 1.91
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0087,
-       "mult": 2.56
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0087,
+       "lambda": 0.0147,
        "mult": 1.0
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
-      "Evento: Fiesta local: Santo Tomás",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
       "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
      "situaciones": [
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
+      "LLUVIA_PERSISTENTE"
      ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.0,
-      "humedad": 75.0,
-      "lluvia_1h": 2.5,
-      "lluvia_12h": 13.6,
-      "racha_kmh": 58.7,
+      "temp": 8.9,
+      "humedad": 88.0,
+      "lluvia_1h": 4.1,
+      "lluvia_12h": 24.0,
+      "racha_kmh": 41.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 21.9,
-      "dir_viento": 304.0,
-      "factor_racha": 2.7,
-      "dpresion_12h": 13.1,
-      "lluvia_72h": 52.6,
-      "ola_m": 4.3
+      "viento_kmh": 18.7,
+      "dir_viento": 295.0,
+      "factor_racha": 2.2,
+      "dpresion_12h": 13.3,
+      "lluvia_72h": 44.5,
+      "ola_m": null
      }
     },
     {
-     "hora": "2026-12-20T21:00:00",
-     "lambda": 0.0522,
-     "prob": 0.051,
-     "normal": 0.033,
-     "ratio": 1.58,
+     "hora": "2026-12-20T18:00:00",
+     "lambda": 0.1237,
+     "prob": 0.116,
+     "normal": 0.0809,
+     "ratio": 1.53,
      "nivel": "amarillo",
      "familias_top": [
       {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0204,
+       "lambda": 0.049,
        "mult": 6.0
       },
       {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0087,
+       "lambda": 0.0285,
        "mult": 1.0
       },
       {
        "familia": "INCENDIO_URBANO",
-       "lambda": 0.0068,
+       "lambda": 0.0147,
        "mult": 1.0
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 70 km/h",
+      "💨 Rachas ≥70 km/h 74 km/h",
       "☔ Lluvia persistente / suelo saturado",
-      "🌊 Mar grueso (ola ≥4 m)",
       "Rachas de 60-80 km/h",
-      "Evento: Fiesta local: Santo Tomás",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -1534,61 +986,216 @@
      ],
      "situaciones": [
       "VIENTO_FUERTE",
-      "LLUVIA_PERSISTENTE",
-      "MAR_GRUESO"
+      "LLUVIA_PERSISTENTE"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 70 km/h · ☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "situacion_txt": "💨 Rachas ≥70 km/h 74 km/h · ☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.4,
-      "humedad": 72.0,
-      "lluvia_1h": 0.9,
-      "lluvia_12h": 16.0,
-      "racha_kmh": 70.0,
+      "temp": 9.5,
+      "humedad": 80.0,
+      "lluvia_1h": 0.3,
+      "lluvia_12h": 26.4,
+      "racha_kmh": 73.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 23.0,
+      "viento_kmh": 21.6,
+      "dir_viento": 294.0,
+      "factor_racha": 3.4,
+      "dpresion_12h": 14.3,
+      "lluvia_72h": 44.8,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-20T19:00:00",
+     "lambda": 0.0964,
+     "prob": 0.092,
+     "normal": 0.0809,
+     "ratio": 1.19,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0285,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0209,
+       "mult": 2.56
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0147,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 9.7,
+      "humedad": 87.0,
+      "lluvia_1h": 3.0,
+      "lluvia_12h": 26.6,
+      "racha_kmh": 59.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 26.3,
+      "dir_viento": 288.0,
+      "factor_racha": 2.2,
+      "dpresion_12h": 14.2,
+      "lluvia_72h": 47.8,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-20T20:00:00",
+     "lambda": 0.057,
+     "prob": 0.055,
+     "normal": 0.0494,
+     "ratio": 1.15,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0147,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0133,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0127,
+       "mult": 1.66
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Rachas de 60-80 km/h",
+      "Lluvia moderada",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 9.4,
+      "humedad": 83.0,
+      "lluvia_1h": 3.1,
+      "lluvia_12h": 28.5,
+      "racha_kmh": 69.8,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 26.3,
+      "dir_viento": 301.0,
+      "factor_racha": 2.6,
+      "dpresion_12h": 13.3,
+      "lluvia_72h": 50.9,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-20T21:00:00",
+     "lambda": 0.0584,
+     "prob": 0.057,
+     "normal": 0.0473,
+     "ratio": 1.23,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0147,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0133,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.013,
+       "mult": 2.37
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia moderada",
+      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 10.3,
+      "humedad": 77.0,
+      "lluvia_1h": 4.5,
+      "lluvia_12h": 29.4,
+      "racha_kmh": 56.2,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 26.1,
       "dir_viento": 295.0,
-      "factor_racha": 3.0,
-      "dpresion_12h": 13.0,
-      "lluvia_72h": 53.5,
-      "ola_m": 4.3
+      "factor_racha": 2.1,
+      "dpresion_12h": 13.2,
+      "lluvia_72h": 55.3,
+      "ola_m": null
      }
     }
    ],
    "carreteras": [
     {
-     "carretera": "BI-635",
-     "km_ini": 30,
-     "km_fin": 35,
-     "esperados": 0.007,
-     "prob": 0.007,
-     "accidentes_anio": 7.857,
-     "pct_graves": 7.3,
-     "hora_pico": 15,
+     "carretera": "N-634",
+     "km_ini": 80,
+     "km_fin": 85,
+     "esperados": 0.0205,
+     "prob": 0.0203,
+     "accidentes_anio": 9.857,
+     "pct_graves": 7.2,
+     "hora_pico": 10,
      "imd": null,
      "ip": null
     },
     {
-     "carretera": "BI-631",
-     "km_ini": 30,
-     "km_fin": 35,
-     "esperados": 0.0049,
-     "prob": 0.0048,
-     "accidentes_anio": 5.429,
-     "pct_graves": 10.5,
-     "hora_pico": 19,
+     "carretera": "N-634",
+     "km_ini": 85,
+     "km_fin": 90,
+     "esperados": 0.0178,
+     "prob": 0.0176,
+     "accidentes_anio": 8.571,
+     "pct_graves": 15.0,
+     "hora_pico": 14,
      "imd": null,
      "ip": null
     },
     {
-     "carretera": "BI-2238",
-     "km_ini": 30,
-     "km_fin": 35,
-     "esperados": 0.0029,
-     "prob": 0.0029,
-     "accidentes_anio": 3.286,
-     "pct_graves": 0.0,
-     "hora_pico": 17,
+     "carretera": "N-634",
+     "km_ini": 90,
+     "km_fin": 95,
+     "esperados": 0.0122,
+     "prob": 0.0121,
+     "accidentes_anio": 5.857,
+     "pct_graves": 22.0,
+     "hora_pico": 20,
      "imd": null,
      "ip": null
     }
@@ -1663,7 +1270,7 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 11.8,
+      "temp": 11.4,
       "humedad": 75.0,
       "lluvia_1h": 0.8,
       "lluvia_12h": 36.5,
@@ -1718,16 +1325,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 10.6,
+      "temp": 10.2,
       "humedad": 83.0,
       "lluvia_1h": 3.1,
       "lluvia_12h": 33.5,
-      "racha_kmh": 58.7,
+      "racha_kmh": 44.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 9.9,
       "dir_viento": 303.0,
-      "factor_racha": 5.9,
+      "factor_racha": 4.5,
       "dpresion_12h": 14.1,
       "lluvia_72h": 58.5,
       "ola_m": 5.1
@@ -1771,16 +1378,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 10.9,
+      "temp": 10.2,
       "humedad": 79.0,
       "lluvia_1h": 1.2,
       "lluvia_12h": 35.0,
-      "racha_kmh": 42.8,
+      "racha_kmh": 38.5,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 10.9,
       "dir_viento": 304.0,
-      "factor_racha": 3.9,
+      "factor_racha": 3.5,
       "dpresion_12h": 14.5,
       "lluvia_72h": 59.7,
       "ola_m": 5.1
@@ -1824,11 +1431,11 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 10.2,
+      "temp": 10.5,
       "humedad": 79.0,
       "lluvia_1h": 1.5,
       "lluvia_12h": 34.9,
-      "racha_kmh": 46.4,
+      "racha_kmh": 46.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 10.0,
@@ -1882,12 +1489,12 @@
       "humedad": 82.0,
       "lluvia_1h": 3.1,
       "lluvia_12h": 33.6,
-      "racha_kmh": 49.1,
+      "racha_kmh": 45.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 12.7,
       "dir_viento": 292.0,
-      "factor_racha": 3.9,
+      "factor_racha": 3.6,
       "dpresion_12h": 13.3,
       "lluvia_72h": 64.4,
       "ola_m": 5.0
@@ -1931,16 +1538,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
      "meteo": {
-      "temp": 10.8,
+      "temp": 10.6,
       "humedad": 76.0,
       "lluvia_1h": 1.4,
       "lluvia_12h": 35.1,
-      "racha_kmh": 50.4,
+      "racha_kmh": 46.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 14.8,
       "dir_viento": 292.0,
-      "factor_racha": 3.4,
+      "factor_racha": 3.1,
       "dpresion_12h": 12.8,
       "lluvia_72h": 65.8,
       "ola_m": 5.0
@@ -1987,390 +1594,374 @@
    ]
   },
   {
-   "id": "IURRETA",
-   "nombre": "Iurreta",
-   "lat": 43.176,
-   "lon": -2.634,
-   "salidas_esperadas_6h": 0.5,
-   "normal_6h": 0.42,
-   "prob_6h": 0.396,
-   "ratio_max": 1.33,
+   "id": "DERIO",
+   "nombre": "Derio",
+   "lat": 43.293,
+   "lon": -2.884,
+   "salidas_esperadas_6h": 0.42,
+   "normal_6h": 0.35,
+   "prob_6h": 0.342,
+   "ratio_max": 1.38,
    "nivel": "verde",
-   "hora_pico": "2026-12-20T17:00:00",
+   "hora_pico": "2026-12-20T21:00:00",
    "factores": [
-    "☔ Lluvia persistente / suelo saturado",
-    "Incidencias de seguridad vial (objetos, desprendimientos)",
-    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Lluvia moderada",
-    "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
-    "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
     "Rachas de 60-80 km/h",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-    "💨 Rachas ≥70 km/h 71 km/h",
-    "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)"
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+    "🌊 Norte/noroeste persistente 67 km/h",
+    "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)",
+    "🌊 Norte/noroeste persistente 75 km/h",
+    "💨 Rachas ≥70 km/h 75 km/h",
+    "☔ Lluvia persistente / suelo saturado",
+    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+    "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
+    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
    ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
+   "situacion_ahora": "",
    "situaciones_6h": [
-    "LLUVIA_PERSISTENTE",
-    "VIENTO_FUERTE"
+    "NORTE_PERSISTENTE",
+    "VIENTO_FUERTE",
+    "LLUVIA_PERSISTENTE"
    ],
    "directo": {},
    "horas": [
     {
      "hora": "2026-12-20T16:00:00",
-     "lambda": 0.0919,
-     "prob": 0.088,
-     "normal": 0.0803,
-     "ratio": 1.14,
+     "lambda": 0.081,
+     "prob": 0.078,
+     "normal": 0.067,
+     "ratio": 1.21,
      "nivel": "verde",
      "familias_top": [
       {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0285,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
-       "mult": 1.0
-      },
-      {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0145,
-       "mult": 1.77
+       "lambda": 0.0229,
+       "mult": 1.62
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0172,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0137,
+       "mult": 1.52
       }
      ],
      "factores": [
-      "☔ Lluvia persistente / suelo saturado",
+      "Rachas de 60-80 km/h",
       "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "situaciones": [],
+     "situacion_txt": "",
      "meteo": {
-      "temp": 10.4,
-      "humedad": 87.0,
-      "lluvia_1h": 0.5,
-      "lluvia_12h": 27.9,
-      "racha_kmh": 54.4,
+      "temp": 10.5,
+      "humedad": 76.0,
+      "lluvia_1h": 1.2,
+      "lluvia_12h": 16.2,
+      "racha_kmh": 62.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 22.7,
-      "dir_viento": 288.0,
-      "factor_racha": 2.4,
-      "dpresion_12h": 14.0,
-      "lluvia_72h": 40.4,
+      "viento_kmh": 29.6,
+      "dir_viento": 312.0,
+      "factor_racha": 2.1,
+      "dpresion_12h": 14.4,
+      "lluvia_72h": 31.9,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-20T17:00:00",
-     "lambda": 0.1074,
-     "prob": 0.102,
-     "normal": 0.0807,
-     "ratio": 1.33,
+     "lambda": 0.0818,
+     "prob": 0.079,
+     "normal": 0.0675,
+     "ratio": 1.21,
      "nivel": "verde",
      "familias_top": [
       {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0285,
-       "mult": 1.0
-      },
-      {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0266,
-       "mult": 3.25
+       "lambda": 0.0229,
+       "mult": 1.62
       },
       {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0172,
        "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0144,
+       "mult": 1.52
       }
      ],
      "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia moderada",
+      "Rachas de 60-80 km/h",
       "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "situaciones": [],
+     "situacion_txt": "",
      "meteo": {
-      "temp": 10.0,
-      "humedad": 88.0,
-      "lluvia_1h": 4.1,
-      "lluvia_12h": 24.0,
-      "racha_kmh": 43.6,
+      "temp": 11.3,
+      "humedad": 71.0,
+      "lluvia_1h": 1.3,
+      "lluvia_12h": 15.7,
+      "racha_kmh": 65.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 18.7,
-      "dir_viento": 295.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 13.3,
-      "lluvia_72h": 44.5,
+      "viento_kmh": 34.0,
+      "dir_viento": 298.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 14.2,
+      "lluvia_72h": 33.2,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-20T18:00:00",
-     "lambda": 0.0909,
-     "prob": 0.087,
-     "normal": 0.0809,
-     "ratio": 1.12,
+     "lambda": 0.0719,
+     "prob": 0.069,
+     "normal": 0.0666,
+     "ratio": 1.08,
      "nivel": "verde",
      "familias_top": [
       {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0285,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
+       "lambda": 0.0172,
        "mult": 1.0
       },
       {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0145,
-       "mult": 1.77
+       "lambda": 0.0159,
+       "mult": 1.12
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0121,
+       "mult": 1.41
       }
      ],
      "factores": [
-      "☔ Lluvia persistente / suelo saturado",
       "Rachas de 60-80 km/h",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
      ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "situaciones": [],
+     "situacion_txt": "",
      "meteo": {
-      "temp": 9.6,
-      "humedad": 80.0,
-      "lluvia_1h": 0.3,
-      "lluvia_12h": 26.4,
-      "racha_kmh": 67.3,
+      "temp": 10.8,
+      "humedad": 83.0,
+      "lluvia_1h": 0.5,
+      "lluvia_12h": 17.0,
+      "racha_kmh": 69.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 21.6,
-      "dir_viento": 294.0,
-      "factor_racha": 3.1,
-      "dpresion_12h": 14.3,
-      "lluvia_72h": 44.8,
+      "viento_kmh": 37.5,
+      "dir_viento": 284.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 14.4,
+      "lluvia_72h": 33.7,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-20T19:00:00",
-     "lambda": 0.0964,
-     "prob": 0.092,
-     "normal": 0.0809,
-     "ratio": 1.19,
+     "lambda": 0.0779,
+     "prob": 0.075,
+     "normal": 0.0667,
+     "ratio": 1.17,
      "nivel": "verde",
      "familias_top": [
       {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0285,
-       "mult": 1.0
-      },
-      {
        "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0209,
-       "mult": 2.56
+       "lambda": 0.0229,
+       "mult": 1.62
       },
       {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0172,
        "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.011,
+       "mult": 1.27
       }
      ],
      "factores": [
-      "☔ Lluvia persistente / suelo saturado",
+      "Rachas de 60-80 km/h",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "situaciones": [],
+     "situacion_txt": "",
      "meteo": {
-      "temp": 9.8,
-      "humedad": 87.0,
-      "lluvia_1h": 3.0,
-      "lluvia_12h": 26.6,
-      "racha_kmh": 58.1,
+      "temp": 11.2,
+      "humedad": 80.0,
+      "lluvia_1h": 1.7,
+      "lluvia_12h": 16.5,
+      "racha_kmh": 66.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 26.3,
-      "dir_viento": 288.0,
-      "factor_racha": 2.2,
-      "dpresion_12h": 14.2,
-      "lluvia_72h": 47.8,
+      "viento_kmh": 29.3,
+      "dir_viento": 308.0,
+      "factor_racha": 2.3,
+      "dpresion_12h": 13.7,
+      "lluvia_72h": 35.4,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-20T20:00:00",
-     "lambda": 0.0597,
-     "prob": 0.058,
-     "normal": 0.0494,
-     "ratio": 1.21,
+     "lambda": 0.0501,
+     "prob": 0.049,
+     "normal": 0.0411,
+     "ratio": 1.22,
      "nivel": "verde",
      "familias_top": [
       {
+       "familia": "TRAFICO",
+       "lambda": 0.0122,
+       "mult": 1.27
+      },
+      {
        "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0147,
+       "lambda": 0.0103,
        "mult": 1.0
       },
       {
        "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0133,
+       "lambda": 0.009,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0099,
-       "mult": 1.3
       }
      ],
      "factores": [
-      "💨 Rachas ≥70 km/h 71 km/h",
-      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Norte/noroeste persistente 67 km/h",
       "Rachas de 60-80 km/h",
-      "Lluvia moderada",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+      "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)"
      ],
      "situaciones": [
-      "VIENTO_FUERTE",
-      "LLUVIA_PERSISTENTE"
+      "NORTE_PERSISTENTE"
      ],
-     "situacion_txt": "💨 Rachas ≥70 km/h 71 km/h · ☔ Lluvia persistente / suelo saturado",
+     "situacion_txt": "🌊 Norte/noroeste persistente 67 km/h",
      "meteo": {
-      "temp": 9.8,
-      "humedad": 83.0,
-      "lluvia_1h": 3.1,
-      "lluvia_12h": 28.5,
-      "racha_kmh": 70.6,
+      "temp": 11.1,
+      "humedad": 82.0,
+      "lluvia_1h": 1.4,
+      "lluvia_12h": 15.6,
+      "racha_kmh": 66.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 26.3,
-      "dir_viento": 301.0,
-      "factor_racha": 2.7,
-      "dpresion_12h": 13.3,
-      "lluvia_72h": 50.9,
+      "viento_kmh": 28.5,
+      "dir_viento": 315.0,
+      "factor_racha": 2.3,
+      "dpresion_12h": 13.2,
+      "lluvia_72h": 36.8,
       "ola_m": null
      }
     },
     {
      "hora": "2026-12-20T21:00:00",
-     "lambda": 0.0584,
-     "prob": 0.057,
-     "normal": 0.0473,
-     "ratio": 1.23,
+     "lambda": 0.0552,
+     "prob": 0.054,
+     "normal": 0.04,
+     "ratio": 1.38,
      "nivel": "verde",
      "familias_top": [
       {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0147,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0133,
-       "mult": 1.0
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0151,
+       "mult": 6.0
       },
       {
        "familia": "TRAFICO",
-       "lambda": 0.013,
-       "mult": 2.37
+       "lambda": 0.011,
+       "mult": 1.3
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0103,
+       "mult": 1.0
       }
      ],
      "factores": [
+      "🌊 Norte/noroeste persistente 75 km/h",
+      "💨 Rachas ≥70 km/h 75 km/h",
       "☔ Lluvia persistente / suelo saturado",
-      "Lluvia moderada",
-      "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
+      "Rachas de 60-80 km/h",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Rachas ≥70 km/h: caídas de objetos/árboles ×3.9 (medido por horas)",
+      "Norte persistente: caídas de objetos/árboles ×2.2 (medido por horas)",
       "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
      ],
      "situaciones": [
+      "NORTE_PERSISTENTE",
+      "VIENTO_FUERTE",
       "LLUVIA_PERSISTENTE"
      ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "situacion_txt": "🌊 Norte/noroeste persistente 75 km/h · 💨 Rachas ≥70 km/h 75 km/h · ☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.4,
-      "humedad": 77.0,
-      "lluvia_1h": 4.5,
-      "lluvia_12h": 29.4,
-      "racha_kmh": 59.9,
+      "temp": 10.8,
+      "humedad": 79.0,
+      "lluvia_1h": 1.5,
+      "lluvia_12h": 16.9,
+      "racha_kmh": 75.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 26.1,
-      "dir_viento": 295.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 13.2,
-      "lluvia_72h": 55.3,
+      "viento_kmh": 39.4,
+      "dir_viento": 301.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 13.7,
+      "lluvia_72h": 38.3,
       "ola_m": null
      }
     }
    ],
    "carreteras": [
     {
-     "carretera": "N-634",
-     "km_ini": 80,
-     "km_fin": 85,
-     "esperados": 0.0205,
-     "prob": 0.0203,
-     "accidentes_anio": 9.857,
-     "pct_graves": 7.2,
-     "hora_pico": 10,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-634",
-     "km_ini": 85,
-     "km_fin": 90,
-     "esperados": 0.0178,
-     "prob": 0.0176,
-     "accidentes_anio": 8.571,
-     "pct_graves": 15.0,
+     "carretera": "N-637",
+     "km_ini": 15,
+     "km_fin": 20,
+     "esperados": 0.0138,
+     "prob": 0.0137,
+     "accidentes_anio": 17.286,
+     "pct_graves": 5.8,
      "hora_pico": 14,
      "imd": null,
      "ip": null
     },
     {
-     "carretera": "N-634",
-     "km_ini": 90,
-     "km_fin": 95,
-     "esperados": 0.0122,
-     "prob": 0.0121,
-     "accidentes_anio": 5.857,
-     "pct_graves": 22.0,
-     "hora_pico": 20,
+     "carretera": "N-637",
+     "km_ini": 20,
+     "km_fin": 25,
+     "esperados": 0.0067,
+     "prob": 0.0067,
+     "accidentes_anio": 8.429,
+     "pct_graves": 5.1,
+     "hora_pico": 7,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-631",
+     "km_ini": 15,
+     "km_fin": 20,
+     "esperados": 0.0065,
+     "prob": 0.0065,
+     "accidentes_anio": 8.143,
+     "pct_graves": 1.8,
+     "hora_pico": 13,
      "imd": null,
      "ip": null
     }
@@ -2493,16 +2084,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 12.1,
+      "temp": 11.5,
       "humedad": 66.0,
       "lluvia_1h": 1.2,
       "lluvia_12h": 21.0,
-      "racha_kmh": 59.8,
+      "racha_kmh": 52.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 23.7,
       "dir_viento": 292.0,
-      "factor_racha": 2.5,
+      "factor_racha": 2.2,
       "dpresion_12h": 13.9,
       "lluvia_72h": 43.5,
       "ola_m": null
@@ -2544,16 +2135,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.4,
+      "temp": 10.7,
       "humedad": 82.0,
       "lluvia_1h": 1.9,
       "lluvia_12h": 22.2,
-      "racha_kmh": 51.1,
+      "racha_kmh": 55.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 21.0,
       "dir_viento": 276.0,
-      "factor_racha": 2.4,
+      "factor_racha": 2.7,
       "dpresion_12h": 14.2,
       "lluvia_72h": 45.4,
       "ola_m": null
@@ -2595,11 +2186,11 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.1,
+      "temp": 11.2,
       "humedad": 78.0,
       "lluvia_1h": 2.9,
       "lluvia_12h": 23.4,
-      "racha_kmh": 50.3,
+      "racha_kmh": 50.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 17.8,
@@ -2651,12 +2242,12 @@
       "humedad": 77.0,
       "lluvia_1h": 2.8,
       "lluvia_12h": 25.5,
-      "racha_kmh": 60.7,
+      "racha_kmh": 64.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 22.9,
       "dir_viento": 288.0,
-      "factor_racha": 2.6,
+      "factor_racha": 2.8,
       "dpresion_12h": 13.0,
       "lluvia_72h": 51.0,
       "ola_m": null
@@ -2699,11 +2290,11 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.7,
+      "temp": 11.2,
       "humedad": 66.0,
       "lluvia_1h": 0.8,
       "lluvia_12h": 28.1,
-      "racha_kmh": 64.0,
+      "racha_kmh": 64.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 27.9,
@@ -2751,6 +2342,403 @@
      "hora_pico": 14,
      "imd": 45083,
      "ip": 12.7
+    }
+   ]
+  },
+  {
+   "id": "ARRATZU",
+   "nombre": "Arratzu",
+   "lat": 43.309,
+   "lon": -2.64,
+   "salidas_esperadas_6h": 0.3,
+   "normal_6h": 0.26,
+   "prob_6h": 0.261,
+   "ratio_max": 1.28,
+   "nivel": "verde",
+   "hora_pico": "2026-12-20T20:00:00",
+   "factores": [
+    "☔ Lluvia persistente / suelo saturado",
+    "🌊 Mar grueso (ola ≥4 m)",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
+    "Evento: Fiesta local: Santo Tomás",
+    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+    "Rachas de 60-80 km/h"
+   ],
+   "situacion_ahora": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+   "situaciones_6h": [
+    "LLUVIA_PERSISTENTE",
+    "MAR_GRUESO"
+   ],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-12-20T16:00:00",
+     "lambda": 0.0527,
+     "prob": 0.051,
+     "normal": 0.0471,
+     "ratio": 1.12,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0137,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.012,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0074,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 11.5,
+      "humedad": 72.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 11.7,
+      "racha_kmh": 52.9,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 23.4,
+      "dir_viento": 293.0,
+      "factor_racha": 2.3,
+      "dpresion_12h": 15.6,
+      "lluvia_72h": 46.4,
+      "ola_m": 4.4
+     }
+    },
+    {
+     "hora": "2026-12-20T17:00:00",
+     "lambda": 0.0583,
+     "prob": 0.057,
+     "normal": 0.0472,
+     "ratio": 1.24,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0137,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.012,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0092,
+       "mult": 2.56
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 11.5,
+      "humedad": 79.0,
+      "lluvia_1h": 1.7,
+      "lluvia_12h": 10.7,
+      "racha_kmh": 45.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 21.8,
+      "dir_viento": 304.0,
+      "factor_racha": 2.1,
+      "dpresion_12h": 14.5,
+      "lluvia_72h": 48.1,
+      "ola_m": 4.4
+     }
+    },
+    {
+     "hora": "2026-12-20T18:00:00",
+     "lambda": 0.0529,
+     "prob": 0.052,
+     "normal": 0.0465,
+     "ratio": 1.14,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0137,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.012,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0074,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 10.9,
+      "humedad": 76.0,
+      "lluvia_1h": 0.6,
+      "lluvia_12h": 11.6,
+      "racha_kmh": 46.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 24.2,
+      "dir_viento": 300.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 14.6,
+      "lluvia_72h": 48.7,
+      "ola_m": 4.4
+     }
+    },
+    {
+     "hora": "2026-12-20T19:00:00",
+     "lambda": 0.0559,
+     "prob": 0.054,
+     "normal": 0.047,
+     "ratio": 1.19,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0137,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.012,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0092,
+       "mult": 2.56
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 10.4,
+      "humedad": 82.0,
+      "lluvia_1h": 1.4,
+      "lluvia_12h": 12.2,
+      "racha_kmh": 55.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 21.9,
+      "dir_viento": 288.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": 14.1,
+      "lluvia_72h": 50.1,
+      "ola_m": 4.4
+     }
+    },
+    {
+     "hora": "2026-12-20T20:00:00",
+     "lambda": 0.0437,
+     "prob": 0.043,
+     "normal": 0.0342,
+     "ratio": 1.28,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0089,
+       "mult": 1.91
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0087,
+       "mult": 2.56
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0087,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Rachas de 60-80 km/h",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 11.0,
+      "humedad": 75.0,
+      "lluvia_1h": 2.5,
+      "lluvia_12h": 13.6,
+      "racha_kmh": 66.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 21.9,
+      "dir_viento": 304.0,
+      "factor_racha": 3.0,
+      "dpresion_12h": 13.1,
+      "lluvia_72h": 52.6,
+      "ola_m": 4.3
+     }
+    },
+    {
+     "hora": "2026-12-20T21:00:00",
+     "lambda": 0.0394,
+     "prob": 0.039,
+     "normal": 0.033,
+     "ratio": 1.2,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0087,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0073,
+       "mult": 2.12
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0068,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "🌊 Mar grueso (ola ≥4 m)",
+      "Rachas de 60-80 km/h",
+      "Evento: Fiesta local: Santo Tomás",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE",
+      "MAR_GRUESO"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado · 🌊 Mar grueso (ola ≥4 m)",
+     "meteo": {
+      "temp": 11.2,
+      "humedad": 72.0,
+      "lluvia_1h": 0.9,
+      "lluvia_12h": 16.0,
+      "racha_kmh": 64.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 23.0,
+      "dir_viento": 295.0,
+      "factor_racha": 2.8,
+      "dpresion_12h": 13.0,
+      "lluvia_72h": 53.5,
+      "ola_m": 4.3
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "BI-635",
+     "km_ini": 30,
+     "km_fin": 35,
+     "esperados": 0.007,
+     "prob": 0.007,
+     "accidentes_anio": 7.857,
+     "pct_graves": 7.3,
+     "hora_pico": 15,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-631",
+     "km_ini": 30,
+     "km_fin": 35,
+     "esperados": 0.0049,
+     "prob": 0.0048,
+     "accidentes_anio": 5.429,
+     "pct_graves": 10.5,
+     "hora_pico": 19,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-2238",
+     "km_ini": 30,
+     "km_fin": 35,
+     "esperados": 0.0029,
+     "prob": 0.0029,
+     "accidentes_anio": 3.286,
+     "pct_graves": 0.0,
+     "hora_pico": 17,
+     "imd": null,
+     "ip": null
     }
    ]
   },
@@ -2806,7 +2794,7 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 10.9,
+      "temp": 10.3,
       "humedad": 82.0,
       "lluvia_1h": 1.9,
       "lluvia_12h": 15.8,
@@ -2852,16 +2840,16 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 10.2,
+      "temp": 9.7,
       "humedad": 85.0,
       "lluvia_1h": 2.1,
       "lluvia_12h": 17.2,
-      "racha_kmh": 47.5,
+      "racha_kmh": 45.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 19.7,
       "dir_viento": 301.0,
-      "factor_racha": 2.4,
+      "factor_racha": 2.3,
       "dpresion_12h": 13.9,
       "lluvia_72h": 29.0,
       "ola_m": null
@@ -2898,16 +2886,16 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 9.9,
+      "temp": 10.0,
       "humedad": 78.0,
       "lluvia_1h": 0.6,
       "lluvia_12h": 19.3,
-      "racha_kmh": 50.0,
+      "racha_kmh": 46.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 20.7,
       "dir_viento": 293.0,
-      "factor_racha": 2.4,
+      "factor_racha": 2.2,
       "dpresion_12h": 14.6,
       "lluvia_72h": 29.6,
       "ola_m": null
@@ -2944,16 +2932,16 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 9.8,
+      "temp": 9.6,
       "humedad": 86.0,
       "lluvia_1h": 1.8,
       "lluvia_12h": 16.4,
-      "racha_kmh": 45.2,
+      "racha_kmh": 33.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 18.4,
       "dir_viento": 296.0,
-      "factor_racha": 2.5,
+      "factor_racha": 1.8,
       "dpresion_12h": 13.8,
       "lluvia_72h": 31.4,
       "ola_m": null
@@ -2994,12 +2982,12 @@
       "humedad": 81.0,
       "lluvia_1h": 1.9,
       "lluvia_12h": 18.1,
-      "racha_kmh": 49.9,
+      "racha_kmh": 45.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 17.9,
       "dir_viento": 290.0,
-      "factor_racha": 2.8,
+      "factor_racha": 2.6,
       "dpresion_12h": 13.8,
       "lluvia_72h": 33.3,
       "ola_m": null
@@ -3036,11 +3024,11 @@
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
-      "temp": 9.8,
+      "temp": 9.6,
       "humedad": 81.0,
       "lluvia_1h": 0.8,
       "lluvia_12h": 19.9,
-      "racha_kmh": 48.6,
+      "racha_kmh": 50.0,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 18.3,
