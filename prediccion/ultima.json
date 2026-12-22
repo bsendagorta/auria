@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-22T14:02+01:00",
+ "generado": "2026-12-22T14:17+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
   "meteo": true,
-  "trafico": false
+  "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 5.9,
+  "salidas_esperadas_6h": 6.0,
   "normal_6h": 4.7,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
@@ -21,15 +21,17 @@
    "nombre": "Artaza (Leioa)",
    "lat": 43.335,
    "lon": -2.987,
-   "salidas_esperadas_6h": 1.2,
+   "salidas_esperadas_6h": 1.24,
    "normal_6h": 0.92,
-   "prob_6h": 0.699,
-   "ratio_max": 1.56,
+   "prob_6h": 0.711,
+   "ratio_max": 1.7,
    "nivel": "amarillo",
    "hora_pico": "2026-12-22T15:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
     "Rachas de 60-80 km/h",
+    "Accidentes de tráfico activos en la zona",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -48,10 +50,10 @@
    "horas": [
     {
      "hora": "2026-12-22T14:00:00",
-     "lambda": 0.1897,
-     "prob": 0.173,
+     "lambda": 0.2084,
+     "prob": 0.188,
      "normal": 0.1533,
-     "ratio": 1.24,
+     "ratio": 1.36,
      "nivel": "verde",
      "familias_top": [
       {
@@ -60,19 +62,21 @@
        "mult": 1.77
       },
       {
+       "familia": "TRAFICO",
+       "lambda": 0.0494,
+       "mult": 2.88
+      },
+      {
        "familia": "RESCATE_SALVAMENTO",
        "lambda": 0.0481,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0317,
-       "mult": 1.85
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
       "Rachas de 60-80 km/h",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -100,10 +104,10 @@
     },
     {
      "hora": "2026-12-22T15:00:00",
-     "lambda": 0.2361,
-     "prob": 0.21,
+     "lambda": 0.2571,
+     "prob": 0.227,
      "normal": 0.1513,
-     "ratio": 1.56,
+     "ratio": 1.7,
      "nivel": "amarillo",
      "familias_top": [
       {
@@ -112,19 +116,21 @@
        "mult": 3.25
       },
       {
+       "familia": "TRAFICO",
+       "lambda": 0.0558,
+       "mult": 3.7
+      },
+      {
        "familia": "RESCATE_SALVAMENTO",
        "lambda": 0.0481,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0358,
-       "mult": 2.37
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
       "Lluvia moderada",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
@@ -238,16 +244,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.3,
+      "temp": 11.5,
       "humedad": 78.0,
       "lluvia_1h": 0.6,
       "lluvia_12h": 17.6,
-      "racha_kmh": 53.9,
+      "racha_kmh": 54.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 18.1,
-      "dir_viento": 93.0,
-      "factor_racha": 3.0,
+      "viento_kmh": 18.9,
+      "dir_viento": 87.0,
+      "factor_racha": 2.9,
       "dpresion_12h": 7.6,
       "lluvia_72h": 93.3,
       "ola_m": 3.1
@@ -293,12 +299,12 @@
       "humedad": 74.0,
       "lluvia_1h": 0.6,
       "lluvia_12h": 16.0,
-      "racha_kmh": 59.9,
+      "racha_kmh": 56.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 21.3,
-      "dir_viento": 345.0,
-      "factor_racha": 2.8,
+      "viento_kmh": 21.0,
+      "dir_viento": 347.0,
+      "factor_racha": 2.7,
       "dpresion_12h": 8.7,
       "lluvia_72h": 94.0,
       "ola_m": 3.1
@@ -340,16 +346,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 12.1,
+      "temp": 12.2,
       "humedad": 68.0,
       "lluvia_1h": 0.5,
       "lluvia_12h": 15.4,
-      "racha_kmh": 47.5,
+      "racha_kmh": 48.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 26.0,
-      "dir_viento": 335.0,
-      "factor_racha": 1.8,
+      "viento_kmh": 25.5,
+      "dir_viento": 337.0,
+      "factor_racha": 1.9,
       "dpresion_12h": 7.2,
       "lluvia_72h": 94.5,
       "ola_m": 3.1
@@ -400,14 +406,15 @@
    "nombre": "Urioste (Ortuella)",
    "lat": 43.3075,
    "lon": -3.051,
-   "salidas_esperadas_6h": 1.79,
+   "salidas_esperadas_6h": 1.8,
    "normal_6h": 1.37,
-   "prob_6h": 0.833,
-   "ratio_max": 1.47,
-   "nivel": "verde",
+   "prob_6h": 0.835,
+   "ratio_max": 1.5,
+   "nivel": "amarillo",
    "hora_pico": "2026-12-22T15:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
+    "Accidentes de tráfico activos en la zona",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -424,10 +431,10 @@
    "horas": [
     {
      "hora": "2026-12-22T14:00:00",
-     "lambda": 0.3002,
-     "prob": 0.259,
+     "lambda": 0.3051,
+     "prob": 0.263,
      "normal": 0.2279,
-     "ratio": 1.32,
+     "ratio": 1.34,
      "nivel": "verde",
      "familias_top": [
       {
@@ -448,6 +455,7 @@
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -475,11 +483,11 @@
     },
     {
      "hora": "2026-12-22T15:00:00",
-     "lambda": 0.3344,
-     "prob": 0.284,
+     "lambda": 0.3409,
+     "prob": 0.289,
      "normal": 0.227,
-     "ratio": 1.47,
-     "nivel": "verde",
+     "ratio": 1.5,
+     "nivel": "amarillo",
      "familias_top": [
       {
        "familia": "METEO_ASISTENCIA",
@@ -500,6 +508,7 @@
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
       "Lluvia moderada",
+      "Accidentes de tráfico activos en la zona",
       "Lluvia fuerte (≥4 mm/h): accidentes ×1.8 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia fuerte (≥4 mm/h): caídas de objetos/árboles ×2.1 (medido por horas)",
@@ -612,16 +621,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.9,
+      "temp": 12.0,
       "humedad": 65.0,
       "lluvia_1h": 1.0,
       "lluvia_12h": 22.9,
-      "racha_kmh": 54.4,
+      "racha_kmh": 52.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
       "viento_kmh": 21.7,
       "dir_viento": 324.0,
-      "factor_racha": 2.5,
+      "factor_racha": 2.4,
       "dpresion_12h": 7.7,
       "lluvia_72h": 96.8,
       "ola_m": 3.1
@@ -663,16 +672,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.0,
+      "temp": 11.2,
       "humedad": 75.0,
       "lluvia_1h": 1.7,
       "lluvia_12h": 21.4,
-      "racha_kmh": 51.1,
+      "racha_kmh": 48.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 14.5,
-      "dir_viento": 329.0,
-      "factor_racha": 3.5,
+      "viento_kmh": 14.4,
+      "dir_viento": 330.0,
+      "factor_racha": 3.4,
       "dpresion_12h": 8.5,
       "lluvia_72h": 98.5,
       "ola_m": 3.0
@@ -712,16 +721,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 12.1,
+      "temp": 12.2,
       "humedad": 68.0,
       "lluvia_1h": 0.0,
       "lluvia_12h": 18.8,
-      "racha_kmh": 45.5,
+      "racha_kmh": 45.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 20.8,
-      "dir_viento": 320.0,
-      "factor_racha": 2.2,
+      "viento_kmh": 19.5,
+      "dir_viento": 325.0,
+      "factor_racha": 2.4,
       "dpresion_12h": 7.5,
       "lluvia_72h": 98.5,
       "ola_m": 3.0
@@ -984,15 +993,15 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.7,
+      "temp": 10.6,
       "humedad": 78.0,
       "lluvia_1h": 0.7,
       "lluvia_12h": 12.6,
-      "racha_kmh": 39.7,
+      "racha_kmh": 38.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 14.1,
-      "dir_viento": 90.0,
+      "viento_kmh": 14.0,
+      "dir_viento": 91.0,
       "factor_racha": 2.8,
       "dpresion_12h": 7.8,
       "lluvia_72h": 83.8,
@@ -1035,16 +1044,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.1,
+      "temp": 10.2,
       "humedad": 78.0,
       "lluvia_1h": 1.9,
       "lluvia_12h": 11.3,
-      "racha_kmh": 45.9,
+      "racha_kmh": 42.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 16.4,
-      "dir_viento": 339.0,
-      "factor_racha": 2.8,
+      "viento_kmh": 16.6,
+      "dir_viento": 337.0,
+      "factor_racha": 2.5,
       "dpresion_12h": 8.8,
       "lluvia_72h": 85.6,
       "ola_m": null
@@ -1086,16 +1095,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 9.4,
+      "temp": 9.7,
       "humedad": 84.0,
       "lluvia_1h": 0.2,
       "lluvia_12h": 12.2,
-      "racha_kmh": 27.5,
+      "racha_kmh": 38.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.0,
-      "dir_viento": 323.0,
-      "factor_racha": 5.5,
+      "viento_kmh": 3.6,
+      "dir_viento": 92.0,
+      "factor_racha": 7.7,
       "dpresion_12h": 7.1,
       "lluvia_72h": 85.8,
       "ola_m": null
@@ -1136,6 +1145,381 @@
      "accidentes_anio": 8.143,
      "pct_graves": 1.8,
      "hora_pico": 13,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "ZALLA",
+   "nombre": "Zalla",
+   "lat": 43.213,
+   "lon": -3.137,
+   "salidas_esperadas_6h": 0.33,
+   "normal_6h": 0.26,
+   "prob_6h": 0.284,
+   "ratio_max": 1.37,
+   "nivel": "verde",
+   "hora_pico": "2026-12-22T14:00:00",
+   "factores": [
+    "☔ Lluvia persistente / suelo saturado",
+    "Accidentes de tráfico activos en la zona",
+    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+   ],
+   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
+   "situaciones_6h": [
+    "LLUVIA_PERSISTENTE"
+   ],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-12-22T14:00:00",
+     "lambda": 0.0597,
+     "prob": 0.058,
+     "normal": 0.0436,
+     "ratio": 1.37,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0143,
+       "mult": 2.56
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0139,
+       "mult": 2.16
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 9.5,
+      "humedad": 85.0,
+      "lluvia_1h": 2.0,
+      "lluvia_12h": 19.6,
+      "racha_kmh": 33.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 13.6,
+      "dir_viento": 349.0,
+      "factor_racha": 2.4,
+      "dpresion_12h": 6.9,
+      "lluvia_72h": 88.9,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-22T15:00:00",
+     "lambda": 0.0581,
+     "prob": 0.056,
+     "normal": 0.0428,
+     "ratio": 1.36,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0143,
+       "mult": 2.56
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0122,
+       "mult": 2.16
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 10.2,
+      "humedad": 82.0,
+      "lluvia_1h": 1.3,
+      "lluvia_12h": 20.1,
+      "racha_kmh": 35.3,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 13.3,
+      "dir_viento": 322.0,
+      "factor_racha": 2.6,
+      "dpresion_12h": 7.2,
+      "lluvia_72h": 90.2,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-22T16:00:00",
+     "lambda": 0.0519,
+     "prob": 0.051,
+     "normal": 0.0429,
+     "ratio": 1.21,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0105,
+       "mult": 1.85
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0099,
+       "mult": 1.77
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 10.1,
+      "humedad": 86.0,
+      "lluvia_1h": 0.1,
+      "lluvia_12h": 18.6,
+      "racha_kmh": 12.6,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.3,
+      "dir_viento": 326.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": 5.9,
+      "lluvia_72h": 90.3,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-22T17:00:00",
+     "lambda": 0.0571,
+     "prob": 0.056,
+     "normal": 0.044,
+     "ratio": 1.3,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0143,
+       "mult": 2.56
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0112,
+       "mult": 1.66
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 10.0,
+      "humedad": 82.0,
+      "lluvia_1h": 2.6,
+      "lluvia_12h": 15.7,
+      "racha_kmh": 33.7,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 13.8,
+      "dir_viento": 307.0,
+      "factor_racha": 2.4,
+      "dpresion_12h": 7.4,
+      "lluvia_72h": 92.9,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-22T18:00:00",
+     "lambda": 0.0545,
+     "prob": 0.053,
+     "normal": 0.0443,
+     "ratio": 1.23,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.013,
+       "mult": 1.85
+      },
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0099,
+       "mult": 1.77
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 9.6,
+      "humedad": 84.0,
+      "lluvia_1h": 0.5,
+      "lluvia_12h": 15.8,
+      "racha_kmh": 36.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 11.0,
+      "dir_viento": 317.0,
+      "factor_racha": 3.3,
+      "dpresion_12h": 8.4,
+      "lluvia_72h": 93.3,
+      "ola_m": null
+     }
+    },
+    {
+     "hora": "2026-12-22T19:00:00",
+     "lambda": 0.0526,
+     "prob": 0.051,
+     "normal": 0.0432,
+     "ratio": 1.22,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0121,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0112,
+       "mult": 1.85
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0099,
+       "mult": 1.77
+      }
+     ],
+     "factores": [
+      "☔ Lluvia persistente / suelo saturado",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
+      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
+     ],
+     "situaciones": [
+      "LLUVIA_PERSISTENTE"
+     ],
+     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
+     "meteo": {
+      "temp": 9.5,
+      "humedad": 87.0,
+      "lluvia_1h": 0.7,
+      "lluvia_12h": 11.9,
+      "racha_kmh": 32.3,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 12.9,
+      "dir_viento": 264.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": 7.5,
+      "lluvia_72h": 94.0,
+      "ola_m": null
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "BI-636",
+     "km_ini": 15,
+     "km_fin": 20,
+     "esperados": 0.0076,
+     "prob": 0.0076,
+     "accidentes_anio": 4.714,
+     "pct_graves": 18.2,
+     "hora_pico": 8,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-636",
+     "km_ini": 20,
+     "km_fin": 25,
+     "esperados": 0.0053,
+     "prob": 0.0053,
+     "accidentes_anio": 3.286,
+     "pct_graves": 4.3,
+     "hora_pico": 18,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-3651",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0048,
+     "prob": 0.0048,
+     "accidentes_anio": 3.0,
+     "pct_graves": 14.3,
+     "hora_pico": 11,
      "imd": null,
      "ip": null
     }
@@ -1356,12 +1740,12 @@
       "humedad": 82.0,
       "lluvia_1h": 0.7,
       "lluvia_12h": 17.7,
-      "racha_kmh": 38.7,
+      "racha_kmh": 37.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 9.9,
-      "dir_viento": 336.0,
-      "factor_racha": 3.9,
+      "viento_kmh": 9.7,
+      "dir_viento": 339.0,
+      "factor_racha": 3.8,
       "dpresion_12h": 8.2,
       "lluvia_72h": 135.5,
       "ola_m": 2.8
@@ -1407,12 +1791,12 @@
       "humedad": 88.0,
       "lluvia_1h": 1.9,
       "lluvia_12h": 17.4,
-      "racha_kmh": 30.1,
+      "racha_kmh": 34.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 7.4,
-      "dir_viento": 305.0,
-      "factor_racha": 4.1,
+      "viento_kmh": 7.1,
+      "dir_viento": 308.0,
+      "factor_racha": 4.8,
       "dpresion_12h": 8.9,
       "lluvia_72h": 137.3,
       "ola_m": 2.8
@@ -1454,16 +1838,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 9.8,
+      "temp": 9.4,
       "humedad": 79.0,
       "lluvia_1h": 0.4,
       "lluvia_12h": 16.1,
-      "racha_kmh": 32.2,
+      "racha_kmh": 29.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 12.6,
-      "dir_viento": 354.0,
-      "factor_racha": 2.6,
+      "viento_kmh": 12.8,
+      "dir_viento": 347.0,
+      "factor_racha": 2.3,
       "dpresion_12h": 8.0,
       "lluvia_72h": 135.3,
       "ola_m": 2.7
@@ -1510,390 +1894,20 @@
    ]
   },
   {
-   "id": "ZALLA",
-   "nombre": "Zalla",
-   "lat": 43.213,
-   "lon": -3.137,
-   "salidas_esperadas_6h": 0.33,
-   "normal_6h": 0.26,
-   "prob_6h": 0.28,
-   "ratio_max": 1.3,
-   "nivel": "verde",
-   "hora_pico": "2026-12-22T14:00:00",
-   "factores": [
-    "☔ Lluvia persistente / suelo saturado",
-    "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-    "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-    "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
-   ],
-   "situacion_ahora": "☔ Lluvia persistente / suelo saturado",
-   "situaciones_6h": [
-    "LLUVIA_PERSISTENTE"
-   ],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-12-22T14:00:00",
-     "lambda": 0.0565,
-     "prob": 0.055,
-     "normal": 0.0436,
-     "ratio": 1.3,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0143,
-       "mult": 2.56
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0107,
-       "mult": 1.66
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 9.5,
-      "humedad": 85.0,
-      "lluvia_1h": 2.0,
-      "lluvia_12h": 19.6,
-      "racha_kmh": 33.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 13.6,
-      "dir_viento": 349.0,
-      "factor_racha": 2.4,
-      "dpresion_12h": 6.9,
-      "lluvia_72h": 88.9,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-22T15:00:00",
-     "lambda": 0.0553,
-     "prob": 0.054,
-     "normal": 0.0428,
-     "ratio": 1.29,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0143,
-       "mult": 2.56
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0094,
-       "mult": 1.66
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 10.2,
-      "humedad": 82.0,
-      "lluvia_1h": 1.3,
-      "lluvia_12h": 20.1,
-      "racha_kmh": 35.3,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 13.3,
-      "dir_viento": 322.0,
-      "factor_racha": 2.6,
-      "dpresion_12h": 7.2,
-      "lluvia_72h": 90.2,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-22T16:00:00",
-     "lambda": 0.0519,
-     "prob": 0.051,
-     "normal": 0.0429,
-     "ratio": 1.21,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0105,
-       "mult": 1.85
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0099,
-       "mult": 1.77
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 10.1,
-      "humedad": 86.0,
-      "lluvia_1h": 0.1,
-      "lluvia_12h": 18.6,
-      "racha_kmh": 12.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 1.3,
-      "dir_viento": 326.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": 5.9,
-      "lluvia_72h": 90.3,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-22T17:00:00",
-     "lambda": 0.0571,
-     "prob": 0.056,
-     "normal": 0.044,
-     "ratio": 1.3,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0143,
-       "mult": 2.56
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0112,
-       "mult": 1.66
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 10.0,
-      "humedad": 82.0,
-      "lluvia_1h": 2.6,
-      "lluvia_12h": 15.7,
-      "racha_kmh": 35.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 14.0,
-      "dir_viento": 306.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": 7.4,
-      "lluvia_72h": 92.9,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-22T18:00:00",
-     "lambda": 0.0545,
-     "prob": 0.053,
-     "normal": 0.0443,
-     "ratio": 1.23,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.013,
-       "mult": 1.85
-      },
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0099,
-       "mult": 1.77
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 9.5,
-      "humedad": 84.0,
-      "lluvia_1h": 0.5,
-      "lluvia_12h": 15.8,
-      "racha_kmh": 36.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 9.2,
-      "dir_viento": 327.0,
-      "factor_racha": 3.9,
-      "dpresion_12h": 8.4,
-      "lluvia_72h": 93.3,
-      "ola_m": null
-     }
-    },
-    {
-     "hora": "2026-12-22T19:00:00",
-     "lambda": 0.0526,
-     "prob": 0.051,
-     "normal": 0.0432,
-     "ratio": 1.22,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0112,
-       "mult": 1.85
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0099,
-       "mult": 1.77
-      }
-     ],
-     "factores": [
-      "☔ Lluvia persistente / suelo saturado",
-      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
-      "Lluvia persistente: accidentes ×1.3 (medido por horas)",
-      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
-      "Lluvia persistente: caídas de objetos/árboles ×1.6 (medido por horas)"
-     ],
-     "situaciones": [
-      "LLUVIA_PERSISTENTE"
-     ],
-     "situacion_txt": "☔ Lluvia persistente / suelo saturado",
-     "meteo": {
-      "temp": 9.3,
-      "humedad": 87.0,
-      "lluvia_1h": 0.7,
-      "lluvia_12h": 11.9,
-      "racha_kmh": 26.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 11.3,
-      "dir_viento": 263.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 7.5,
-      "lluvia_72h": 94.0,
-      "ola_m": null
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "BI-636",
-     "km_ini": 15,
-     "km_fin": 20,
-     "esperados": 0.0076,
-     "prob": 0.0076,
-     "accidentes_anio": 4.714,
-     "pct_graves": 18.2,
-     "hora_pico": 8,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-636",
-     "km_ini": 20,
-     "km_fin": 25,
-     "esperados": 0.0053,
-     "prob": 0.0053,
-     "accidentes_anio": 3.286,
-     "pct_graves": 4.3,
-     "hora_pico": 18,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-3651",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0048,
-     "prob": 0.0048,
-     "accidentes_anio": 3.0,
-     "pct_graves": 14.3,
-     "hora_pico": 11,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
-  {
    "id": "BASAURI",
    "nombre": "Basauri",
    "lat": 43.237,
    "lon": -2.885,
-   "salidas_esperadas_6h": 0.93,
+   "salidas_esperadas_6h": 0.97,
    "normal_6h": 0.78,
-   "prob_6h": 0.605,
-   "ratio_max": 1.2,
+   "prob_6h": 0.62,
+   "ratio_max": 1.33,
    "nivel": "verde",
-   "hora_pico": "2026-12-22T15:00:00",
+   "hora_pico": "2026-12-22T14:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
+    "Accidentes de tráfico activos en la zona",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
     "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -1910,21 +1924,21 @@
    "horas": [
     {
      "hora": "2026-12-22T14:00:00",
-     "lambda": 0.1552,
-     "prob": 0.144,
+     "lambda": 0.1761,
+     "prob": 0.161,
      "normal": 0.1323,
-     "ratio": 1.17,
+     "ratio": 1.33,
      "nivel": "verde",
      "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0537,
+       "mult": 2.88
+      },
       {
        "familia": "RESCATE_SALVAMENTO",
        "lambda": 0.039,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0344,
-       "mult": 1.85
       },
       {
        "familia": "INCENDIO_FORESTAL_EXTERIOR",
@@ -1934,6 +1948,8 @@
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -1961,21 +1977,21 @@
     },
     {
      "hora": "2026-12-22T15:00:00",
-     "lambda": 0.1558,
-     "prob": 0.144,
+     "lambda": 0.1727,
+     "prob": 0.159,
      "normal": 0.1302,
-     "ratio": 1.2,
+     "ratio": 1.33,
      "nivel": "verde",
      "familias_top": [
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.043,
+       "mult": 2.6
+      },
       {
        "familia": "RESCATE_SALVAMENTO",
        "lambda": 0.039,
        "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0276,
-       "mult": 1.66
       },
       {
        "familia": "METEO_ASISTENCIA",
@@ -1986,6 +2002,8 @@
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
       "Lluvia moderada",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -2098,15 +2116,15 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 11.3,
+      "temp": 11.2,
       "humedad": 74.0,
       "lluvia_1h": 1.2,
       "lluvia_12h": 20.2,
-      "racha_kmh": 39.1,
+      "racha_kmh": 38.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 17.7,
-      "dir_viento": 2.0,
+      "viento_kmh": 17.8,
+      "dir_viento": 3.0,
       "factor_racha": 2.2,
       "dpresion_12h": 7.0,
       "lluvia_72h": 120.3,
@@ -2153,12 +2171,12 @@
       "humedad": 74.0,
       "lluvia_1h": 1.7,
       "lluvia_12h": 17.7,
-      "racha_kmh": 48.8,
+      "racha_kmh": 40.7,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 18.9,
-      "dir_viento": 341.0,
-      "factor_racha": 2.6,
+      "viento_kmh": 18.2,
+      "dir_viento": 352.0,
+      "factor_racha": 2.2,
       "dpresion_12h": 8.8,
       "lluvia_72h": 121.9,
       "ola_m": null
@@ -2200,16 +2218,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.4,
+      "temp": 10.7,
       "humedad": 78.0,
       "lluvia_1h": 0.5,
       "lluvia_12h": 18.3,
-      "racha_kmh": 32.2,
+      "racha_kmh": 34.9,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 5.4,
-      "dir_viento": 8.0,
-      "factor_racha": 6.0,
+      "viento_kmh": 5.3,
+      "dir_viento": 272.0,
+      "factor_racha": 6.6,
       "dpresion_12h": 7.0,
       "lluvia_72h": 120.1,
       "ola_m": null
@@ -2260,14 +2278,16 @@
    "nombre": "Iurreta",
    "lat": 43.176,
    "lon": -2.634,
-   "salidas_esperadas_6h": 0.56,
+   "salidas_esperadas_6h": 0.58,
    "normal_6h": 0.49,
-   "prob_6h": 0.432,
-   "ratio_max": 1.2,
+   "prob_6h": 0.439,
+   "ratio_max": 1.29,
    "nivel": "verde",
    "hora_pico": "2026-12-22T14:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
+    "Accidentes de tráfico activos en la zona",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -2283,10 +2303,10 @@
    "horas": [
     {
      "hora": "2026-12-22T14:00:00",
-     "lambda": 0.0999,
-     "prob": 0.095,
+     "lambda": 0.1067,
+     "prob": 0.101,
      "normal": 0.083,
-     "ratio": 1.2,
+     "ratio": 1.29,
      "nivel": "verde",
      "familias_top": [
       {
@@ -2300,13 +2320,15 @@
        "mult": 2.56
       },
       {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
-       "mult": 1.0
+       "familia": "TRAFICO",
+       "lambda": 0.0165,
+       "mult": 2.6
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -2334,10 +2356,10 @@
     },
     {
      "hora": "2026-12-22T15:00:00",
-     "lambda": 0.0927,
-     "prob": 0.089,
+     "lambda": 0.099,
+     "prob": 0.094,
      "normal": 0.0819,
-     "ratio": 1.13,
+     "ratio": 1.21,
      "nivel": "verde",
      "familias_top": [
       {
@@ -2346,18 +2368,20 @@
        "mult": 1.0
       },
       {
+       "familia": "TRAFICO",
+       "lambda": 0.0153,
+       "mult": 2.88
+      },
+      {
        "familia": "INCENDIO_URBANO",
        "lambda": 0.0147,
        "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0145,
-       "mult": 1.77
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -2474,12 +2498,12 @@
       "humedad": 84.0,
       "lluvia_1h": 2.9,
       "lluvia_12h": 17.0,
-      "racha_kmh": 28.6,
+      "racha_kmh": 30.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 11.3,
-      "dir_viento": 327.0,
-      "factor_racha": 2.5,
+      "viento_kmh": 11.1,
+      "dir_viento": 330.0,
+      "factor_racha": 2.7,
       "dpresion_12h": 8.1,
       "lluvia_72h": 112.5,
       "ola_m": null
@@ -2521,16 +2545,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 9.1,
+      "temp": 8.9,
       "humedad": 85.0,
       "lluvia_1h": 1.6,
       "lluvia_12h": 15.6,
-      "racha_kmh": 30.6,
+      "racha_kmh": 33.5,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 11.5,
-      "dir_viento": 330.0,
-      "factor_racha": 2.7,
+      "viento_kmh": 11.2,
+      "dir_viento": 333.0,
+      "factor_racha": 3.0,
       "dpresion_12h": 8.2,
       "lluvia_72h": 114.1,
       "ola_m": null
@@ -2570,16 +2594,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 8.6,
+      "temp": 8.5,
       "humedad": 83.0,
       "lluvia_1h": 0.0,
       "lluvia_12h": 11.2,
-      "racha_kmh": 25.2,
+      "racha_kmh": 20.1,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 7.4,
-      "dir_viento": 303.0,
-      "factor_racha": 3.4,
+      "viento_kmh": 5.4,
+      "dir_viento": 321.0,
+      "factor_racha": 3.7,
       "dpresion_12h": 7.5,
       "lluvia_72h": 114.0,
       "ola_m": null
@@ -2630,14 +2654,15 @@
    "nombre": "Arratzu",
    "lat": 43.309,
    "lon": -2.64,
-   "salidas_esperadas_6h": 0.33,
+   "salidas_esperadas_6h": 0.34,
    "normal_6h": 0.29,
-   "prob_6h": 0.282,
-   "ratio_max": 1.19,
+   "prob_6h": 0.285,
+   "ratio_max": 1.24,
    "nivel": "verde",
    "hora_pico": "2026-12-22T14:00:00",
    "factores": [
     "☔ Lluvia persistente / suelo saturado",
+    "Incidencias de seguridad vial (objetos, desprendimientos)",
     "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
     "Lluvia persistente: accidentes ×1.3 (medido por horas)",
     "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -2654,10 +2679,10 @@
    "horas": [
     {
      "hora": "2026-12-22T14:00:00",
-     "lambda": 0.0582,
-     "prob": 0.057,
+     "lambda": 0.0606,
+     "prob": 0.059,
      "normal": 0.0489,
-     "ratio": 1.19,
+     "ratio": 1.24,
      "nivel": "verde",
      "familias_top": [
       {
@@ -2672,12 +2697,13 @@
       },
       {
        "familia": "TRAFICO",
-       "lambda": 0.0093,
-       "mult": 1.66
+       "lambda": 0.0111,
+       "mult": 2.0
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia moderada (1-4 mm/h): accidentes ×1.3 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia moderada (1-4 mm/h): caídas de objetos/árboles ×1.6 (medido por horas)",
@@ -2705,10 +2731,10 @@
     },
     {
      "hora": "2026-12-22T15:00:00",
-     "lambda": 0.0553,
-     "prob": 0.054,
+     "lambda": 0.0577,
+     "prob": 0.056,
      "normal": 0.0483,
-     "ratio": 1.14,
+     "ratio": 1.19,
      "nivel": "verde",
      "familias_top": [
       {
@@ -2723,12 +2749,13 @@
       },
       {
        "familia": "TRAFICO",
-       "lambda": 0.0092,
-       "mult": 1.85
+       "lambda": 0.011,
+       "mult": 2.22
       }
      ],
      "factores": [
       "☔ Lluvia persistente / suelo saturado",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
       "Lluvia persistente: accidentes ×1.3 (medido por horas)",
       "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)",
@@ -2843,12 +2870,12 @@
       "humedad": 85.0,
       "lluvia_1h": 0.9,
       "lluvia_12h": 5.3,
-      "racha_kmh": 41.9,
+      "racha_kmh": 39.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 10.8,
-      "dir_viento": 342.0,
-      "factor_racha": 3.9,
+      "viento_kmh": 10.7,
+      "dir_viento": 344.0,
+      "factor_racha": 3.7,
       "dpresion_12h": 7.9,
       "lluvia_72h": 80.7,
       "ola_m": 2.5
@@ -2891,16 +2918,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 9.8,
+      "temp": 9.5,
       "humedad": 82.0,
       "lluvia_1h": 3.4,
       "lluvia_12h": 6.0,
-      "racha_kmh": 34.2,
+      "racha_kmh": 37.4,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 10.7,
-      "dir_viento": 340.0,
-      "factor_racha": 3.2,
+      "viento_kmh": 9.8,
+      "dir_viento": 353.0,
+      "factor_racha": 3.8,
       "dpresion_12h": 8.5,
       "lluvia_72h": 83.9,
       "ola_m": 2.4
@@ -2940,16 +2967,16 @@
      ],
      "situacion_txt": "☔ Lluvia persistente / suelo saturado",
      "meteo": {
-      "temp": 10.1,
+      "temp": 9.4,
       "humedad": 78.0,
       "lluvia_1h": 0.1,
       "lluvia_12h": 9.3,
-      "racha_kmh": 39.2,
+      "racha_kmh": 32.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
-      "viento_kmh": 15.9,
-      "dir_viento": 354.0,
-      "factor_racha": 2.5,
+      "viento_kmh": 16.0,
+      "dir_viento": 348.0,
+      "factor_racha": 2.0,
       "dpresion_12h": 7.8,
       "lluvia_72h": 84.0,
       "ola_m": 2.4
