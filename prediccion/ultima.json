@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T17:54+01:00",
+ "generado": "2026-12-28T18:10+01:00",
  "horizonte_h": 6,
  "modelo": "base+reglas",
  "fuentes_ok": {
@@ -7,8 +7,8 @@
   "trafico": true
  },
  "bizkaia": {
-  "salidas_esperadas_6h": 4.2,
-  "normal_6h": 4.1,
+  "salidas_esperadas_6h": 4.0,
+  "normal_6h": 3.9,
   "contador": {
    "ts": "2026-11-19T09:14:44+01:00",
    "desde_8": 0,
@@ -21,12 +21,12 @@
    "nombre": "Basauri",
    "lat": 43.237,
    "lon": -2.885,
-   "salidas_esperadas_6h": 0.73,
-   "normal_6h": 0.69,
-   "prob_6h": 0.52,
+   "salidas_esperadas_6h": 0.69,
+   "normal_6h": 0.64,
+   "prob_6h": 0.496,
    "ratio_max": 1.12,
    "nivel": "verde",
-   "hora_pico": "2026-12-28T17:00:00",
+   "hora_pico": "2026-12-28T18:00:00",
    "factores": [
     "Accidentes de tráfico activos en la zona",
     "Incidencias de seguridad vial (objetos, desprendimientos)",
@@ -38,53 +38,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.1479,
-     "prob": 0.137,
-     "normal": 0.1318,
-     "ratio": 1.12,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.039,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0327,
-       "mult": 1.79
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0216,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona",
-      "Incidencias de seguridad vial (objetos, desprendimientos)",
-      "Evento: Fiesta local: San Esteban"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.4,
-      "humedad": 81.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 6.2,
-      "racha_kmh": 25.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 10.5,
-      "dir_viento": 322.0,
-      "factor_racha": 2.4,
-      "dpresion_12h": 0.6,
-      "lluvia_72h": 35.5,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.1465,
@@ -134,10 +87,10 @@
     },
     {
      "hora": "2026-12-28T19:00:00",
-     "lambda": 0.1297,
-     "prob": 0.122,
+     "lambda": 0.1403,
+     "prob": 0.131,
      "normal": 0.1276,
-     "ratio": 1.02,
+     "ratio": 1.1,
      "nivel": "verde",
      "familias_top": [
       {
@@ -146,17 +99,19 @@
        "mult": 1.0
       },
       {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0216,
-       "mult": 1.0
+       "familia": "TRAFICO",
+       "lambda": 0.0251,
+       "mult": 1.79
       },
       {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0194,
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0216,
        "mult": 1.0
       }
      ],
      "factores": [
+      "Accidentes de tráfico activos en la zona",
+      "Incidencias de seguridad vial (objetos, desprendimientos)",
       "Evento: Fiesta local: San Esteban"
      ],
      "situaciones": [],
@@ -313,6 +268,51 @@
       "lluvia_72h": 35.8,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.09,
+     "prob": 0.086,
+     "normal": 0.0888,
+     "ratio": 1.01,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0259,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0205,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.017,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Fiesta local: San Esteban"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 11.9,
+      "humedad": 89.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 15.2,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 5.0,
+      "dir_viento": 323.0,
+      "factor_racha": 3.0,
+      "dpresion_12h": 0.3,
+      "lluvia_72h": 35.8,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -320,8 +320,8 @@
      "carretera": "N-634",
      "km_ini": 100,
      "km_fin": 105,
-     "esperados": 0.0131,
-     "prob": 0.0131,
+     "esperados": 0.0105,
+     "prob": 0.0105,
      "accidentes_anio": 16.429,
      "pct_graves": 2.6,
      "hora_pico": 17,
@@ -332,8 +332,8 @@
      "carretera": "N-634",
      "km_ini": 95,
      "km_fin": 100,
-     "esperados": 0.0099,
-     "prob": 0.0099,
+     "esperados": 0.008,
+     "prob": 0.0079,
      "accidentes_anio": 12.429,
      "pct_graves": 14.9,
      "hora_pico": 16,
@@ -344,8 +344,8 @@
      "carretera": "A-8",
      "km_ini": 110,
      "km_fin": 115,
-     "esperados": 0.0083,
-     "prob": 0.0083,
+     "esperados": 0.0067,
+     "prob": 0.0067,
      "accidentes_anio": 10.429,
      "pct_graves": 2.7,
      "hora_pico": 14,
@@ -374,51 +374,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.0255,
-     "prob": 0.025,
-     "normal": 0.0246,
-     "ratio": 1.04,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0066,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0043,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.004,
-       "mult": 1.3
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.8,
-      "humedad": 85.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 3.4,
-      "racha_kmh": 14.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 3.0,
-      "dir_viento": 346.0,
-      "factor_racha": 2.8,
-      "dpresion_12h": 0.4,
-      "lluvia_72h": 19.0,
-      "ola_m": 2.0
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.0254,
@@ -466,10 +421,10 @@
     },
     {
      "hora": "2026-12-28T19:00:00",
-     "lambda": 0.024,
+     "lambda": 0.0247,
      "prob": 0.024,
      "normal": 0.024,
-     "ratio": 1.0,
+     "ratio": 1.03,
      "nivel": "verde",
      "familias_top": [
       {
@@ -488,7 +443,9 @@
        "mult": 1.0
       }
      ],
-     "factores": [],
+     "factores": [
+      "Accidentes de tráfico activos en la zona"
+     ],
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
@@ -638,6 +595,49 @@
       "lluvia_72h": 19.4,
       "ola_m": 1.9
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.0249,
+     "prob": 0.025,
+     "normal": 0.0249,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0065,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0048,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0036,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 11.0,
+      "humedad": 90.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 16.6,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 4.9,
+      "dir_viento": 347.0,
+      "factor_racha": 3.3,
+      "dpresion_12h": 0.4,
+      "lluvia_72h": 19.4,
+      "ola_m": 1.9
+     }
     }
    ],
    "carreteras": [
@@ -645,8 +645,8 @@
      "carretera": "BI-633",
      "km_ini": 55,
      "km_fin": 60,
-     "esperados": 0.0028,
-     "prob": 0.0028,
+     "esperados": 0.0023,
+     "prob": 0.0023,
      "accidentes_anio": 3.571,
      "pct_graves": 12.0,
      "hora_pico": 12,
@@ -657,8 +657,8 @@
      "carretera": "BI-633",
      "km_ini": 35,
      "km_fin": 40,
-     "esperados": 0.0023,
-     "prob": 0.0023,
+     "esperados": 0.0019,
+     "prob": 0.0019,
      "accidentes_anio": 2.857,
      "pct_graves": 10.0,
      "hora_pico": 16,
@@ -669,8 +669,8 @@
      "carretera": "BI-633",
      "km_ini": 40,
      "km_fin": 45,
-     "esperados": 0.0023,
-     "prob": 0.0023,
+     "esperados": 0.0019,
+     "prob": 0.0019,
      "accidentes_anio": 2.857,
      "pct_graves": 20.0,
      "hora_pico": 16,
@@ -684,9 +684,9 @@
    "nombre": "Derio",
    "lat": 43.293,
    "lon": -2.884,
-   "salidas_esperadas_6h": 0.34,
-   "normal_6h": 0.33,
-   "prob_6h": 0.285,
+   "salidas_esperadas_6h": 0.3,
+   "normal_6h": 0.3,
+   "prob_6h": 0.26,
    "ratio_max": 1.07,
    "nivel": "verde",
    "hora_pico": "2026-12-28T22:00:00",
@@ -698,49 +698,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.0713,
-     "prob": 0.069,
-     "normal": 0.0713,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0172,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0142,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0133,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.0,
-      "humedad": 85.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.3,
-      "racha_kmh": 19.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 8.4,
-      "dir_viento": 313.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 0.5,
-      "lluvia_72h": 22.3,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.0732,
@@ -958,6 +915,52 @@
       "lluvia_72h": 22.5,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.0367,
+     "prob": 0.036,
+     "normal": 0.035,
+     "ratio": 1.05,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0103,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.009,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0049,
+       "mult": 1.41
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 11.3,
+      "humedad": 93.0,
+      "lluvia_1h": 0.1,
+      "lluvia_12h": 0.4,
+      "racha_kmh": 14.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 5.2,
+      "dir_viento": 232.0,
+      "factor_racha": 2.7,
+      "dpresion_12h": 0.4,
+      "lluvia_72h": 22.6,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -965,8 +968,8 @@
      "carretera": "N-637",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0137,
-     "prob": 0.0136,
+     "esperados": 0.0116,
+     "prob": 0.0115,
      "accidentes_anio": 17.286,
      "pct_graves": 5.8,
      "hora_pico": 14,
@@ -977,8 +980,8 @@
      "carretera": "N-637",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0067,
-     "prob": 0.0067,
+     "esperados": 0.0056,
+     "prob": 0.0056,
      "accidentes_anio": 8.429,
      "pct_graves": 5.1,
      "hora_pico": 7,
@@ -989,8 +992,8 @@
      "carretera": "BI-631",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0065,
-     "prob": 0.0064,
+     "esperados": 0.0055,
+     "prob": 0.0054,
      "accidentes_anio": 8.143,
      "pct_graves": 1.8,
      "hora_pico": 13,
@@ -1004,9 +1007,9 @@
    "nombre": "Iurreta",
    "lat": 43.176,
    "lon": -2.634,
-   "salidas_esperadas_6h": 0.39,
-   "normal_6h": 0.39,
-   "prob_6h": 0.325,
+   "salidas_esperadas_6h": 0.36,
+   "normal_6h": 0.35,
+   "prob_6h": 0.301,
    "ratio_max": 1.06,
    "nivel": "verde",
    "hora_pico": "2026-12-28T22:00:00",
@@ -1019,51 +1022,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.0819,
-     "prob": 0.079,
-     "normal": 0.0812,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0285,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0147,
-       "mult": 1.0
-      },
-      {
-       "familia": "ABEJAS_AVISPAS",
-       "lambda": 0.0096,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Evento: Festival: MALUTA 2026 - Gala Gala de Circo de Navidad"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.3,
-      "humedad": 87.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.9,
-      "racha_kmh": 20.9,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 7.6,
-      "dir_viento": 301.0,
-      "factor_racha": 2.8,
-      "dpresion_12h": 0.4,
-      "lluvia_72h": 14.2,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.0819,
@@ -1290,6 +1248,53 @@
       "lluvia_72h": 14.3,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.0463,
+     "prob": 0.045,
+     "normal": 0.0445,
+     "ratio": 1.04,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0147,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0133,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0079,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Evento: Festival: MALUTA 2026 - Gala Gala de Circo de Navidad",
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 10.5,
+      "humedad": 95.0,
+      "lluvia_1h": 0.2,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 15.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 5.8,
+      "dir_viento": 302.0,
+      "factor_racha": 2.7,
+      "dpresion_12h": 0.4,
+      "lluvia_72h": 14.5,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -1297,8 +1302,8 @@
      "carretera": "N-634",
      "km_ini": 80,
      "km_fin": 85,
-     "esperados": 0.0075,
-     "prob": 0.0075,
+     "esperados": 0.0064,
+     "prob": 0.0064,
      "accidentes_anio": 9.857,
      "pct_graves": 7.2,
      "hora_pico": 10,
@@ -1309,8 +1314,8 @@
      "carretera": "N-634",
      "km_ini": 85,
      "km_fin": 90,
-     "esperados": 0.0066,
-     "prob": 0.0065,
+     "esperados": 0.0056,
+     "prob": 0.0056,
      "accidentes_anio": 8.571,
      "pct_graves": 15.0,
      "hora_pico": 14,
@@ -1321,8 +1326,8 @@
      "carretera": "N-634",
      "km_ini": 90,
      "km_fin": 95,
-     "esperados": 0.0045,
-     "prob": 0.0045,
+     "esperados": 0.0038,
+     "prob": 0.0038,
      "accidentes_anio": 5.857,
      "pct_graves": 22.0,
      "hora_pico": 20,
@@ -1336,9 +1341,9 @@
    "nombre": "Urioste (Ortuella)",
    "lat": 43.3075,
    "lon": -3.051,
-   "salidas_esperadas_6h": 1.33,
-   "normal_6h": 1.31,
-   "prob_6h": 0.737,
+   "salidas_esperadas_6h": 1.31,
+   "normal_6h": 1.28,
+   "prob_6h": 0.73,
    "ratio_max": 1.05,
    "nivel": "verde",
    "hora_pico": "2026-12-28T21:00:00",
@@ -1351,51 +1356,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.2296,
-     "prob": 0.205,
-     "normal": 0.2269,
-     "ratio": 1.01,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0844,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0421,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0307,
-       "mult": 1.0
-      }
-     ],
-     "factores": [
-      "Accidentes de tráfico activos en la zona"
-     ],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.2,
-      "humedad": 83.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 3.0,
-      "racha_kmh": 24.8,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 10.8,
-      "dir_viento": 307.0,
-      "factor_racha": 2.3,
-      "dpresion_12h": 0.3,
-      "lluvia_72h": 20.4,
-      "ola_m": 2.2
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.2319,
@@ -1443,10 +1403,10 @@
     },
     {
      "hora": "2026-12-28T19:00:00",
-     "lambda": 0.2285,
-     "prob": 0.204,
+     "lambda": 0.2317,
+     "prob": 0.207,
      "normal": 0.2285,
-     "ratio": 1.0,
+     "ratio": 1.01,
      "nivel": "verde",
      "familias_top": [
       {
@@ -1465,7 +1425,9 @@
        "mult": 1.0
       }
      ],
-     "factores": [],
+     "factores": [
+      "Accidentes de tráfico activos en la zona"
+     ],
      "situaciones": [],
      "situacion_txt": "",
      "meteo": {
@@ -1618,6 +1580,49 @@
       "lluvia_72h": 21.0,
       "ola_m": 2.1
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.2001,
+     "prob": 0.181,
+     "normal": 0.2001,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0833,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0351,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0303,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 11.7,
+      "humedad": 91.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.7,
+      "racha_kmh": 19.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 3.2,
+      "dir_viento": 308.0,
+      "factor_racha": 3.8,
+      "dpresion_12h": 0.5,
+      "lluvia_72h": 21.0,
+      "ola_m": 2.1
+     }
     }
    ],
    "carreteras": [
@@ -1625,8 +1630,8 @@
      "carretera": "A-8",
      "km_ini": 120,
      "km_fin": 125,
-     "esperados": 0.0243,
-     "prob": 0.024,
+     "esperados": 0.0211,
+     "prob": 0.0209,
      "accidentes_anio": 27.714,
      "pct_graves": 6.7,
      "hora_pico": 14,
@@ -1637,8 +1642,8 @@
      "carretera": "A-8",
      "km_ini": 125,
      "km_fin": 130,
-     "esperados": 0.0137,
-     "prob": 0.0136,
+     "esperados": 0.0118,
+     "prob": 0.0118,
      "accidentes_anio": 15.571,
      "pct_graves": 2.8,
      "hora_pico": 15,
@@ -1649,8 +1654,8 @@
      "carretera": "N-637",
      "km_ini": 5,
      "km_fin": 10,
-     "esperados": 0.0105,
-     "prob": 0.0105,
+     "esperados": 0.0091,
+     "prob": 0.0091,
      "accidentes_anio": 12.0,
      "pct_graves": 0.0,
      "hora_pico": 14,
@@ -1664,9 +1669,9 @@
    "nombre": "Arratzu",
    "lat": 43.309,
    "lon": -2.64,
-   "salidas_esperadas_6h": 0.24,
-   "normal_6h": 0.24,
-   "prob_6h": 0.216,
+   "salidas_esperadas_6h": 0.23,
+   "normal_6h": 0.22,
+   "prob_6h": 0.203,
    "ratio_max": 1.05,
    "nivel": "verde",
    "hora_pico": "2026-12-28T21:00:00",
@@ -1678,49 +1683,6 @@
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.0487,
-     "prob": 0.048,
-     "normal": 0.0487,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0137,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.012,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0074,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.8,
-      "humedad": 85.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 2.2,
-      "racha_kmh": 24.1,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 8.2,
-      "dir_viento": 345.0,
-      "factor_racha": 2.9,
-      "dpresion_12h": 0.4,
-      "lluvia_72h": 13.2,
-      "ola_m": 1.7
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.0485,
@@ -1752,7 +1714,7 @@
       "temp": 12.2,
       "humedad": 88.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.7,
+      "lluvia_12h": 1.8,
       "racha_kmh": 17.6,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1760,7 +1722,7 @@
       "dir_viento": 340.0,
       "factor_racha": 3.5,
       "dpresion_12h": 0.3,
-      "lluvia_72h": 13.2,
+      "lluvia_72h": 13.3,
       "ola_m": 1.7
      }
     },
@@ -1795,7 +1757,7 @@
       "temp": 11.7,
       "humedad": 90.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.4,
+      "lluvia_12h": 1.5,
       "racha_kmh": 9.7,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1803,7 +1765,7 @@
       "dir_viento": 246.0,
       "factor_racha": 1.9,
       "dpresion_12h": 0.2,
-      "lluvia_72h": 13.2,
+      "lluvia_72h": 13.3,
       "ola_m": 1.6
      }
     },
@@ -1838,7 +1800,7 @@
       "temp": 11.4,
       "humedad": 91.0,
       "lluvia_1h": 0.0,
-      "lluvia_12h": 1.0,
+      "lluvia_12h": 1.1,
       "racha_kmh": 7.2,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1846,7 +1808,7 @@
       "dir_viento": 194.0,
       "factor_racha": 1.4,
       "dpresion_12h": 0.3,
-      "lluvia_72h": 13.2,
+      "lluvia_72h": 13.3,
       "ola_m": 1.6
      }
     },
@@ -1884,7 +1846,7 @@
       "temp": 10.7,
       "humedad": 95.0,
       "lluvia_1h": 0.1,
-      "lluvia_12h": 0.5,
+      "lluvia_12h": 0.6,
       "racha_kmh": 6.8,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1892,7 +1854,7 @@
       "dir_viento": 107.0,
       "factor_racha": 1.4,
       "dpresion_12h": 0.7,
-      "lluvia_72h": 13.3,
+      "lluvia_72h": 13.4,
       "ola_m": 1.6
      }
     },
@@ -1927,7 +1889,7 @@
       "temp": 10.8,
       "humedad": 94.0,
       "lluvia_1h": 0.1,
-      "lluvia_12h": 0.5,
+      "lluvia_12h": 0.6,
       "racha_kmh": 10.3,
       "viento_sur": false,
       "dias_sin_lluvia": 0.0,
@@ -1935,7 +1897,53 @@
       "dir_viento": 115.0,
       "factor_racha": 2.1,
       "dpresion_12h": 0.6,
-      "lluvia_72h": 13.4,
+      "lluvia_72h": 13.5,
+      "ola_m": 1.6
+     }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.0316,
+     "prob": 0.031,
+     "normal": 0.0307,
+     "ratio": 1.03,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0087,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0068,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0063,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 10.8,
+      "humedad": 94.0,
+      "lluvia_1h": 0.1,
+      "lluvia_12h": 0.7,
+      "racha_kmh": 9.5,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 1.5,
+      "dir_viento": 256.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 0.5,
+      "lluvia_72h": 13.6,
       "ola_m": 1.6
      }
     }
@@ -1945,8 +1953,8 @@
      "carretera": "BI-635",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0062,
-     "prob": 0.0062,
+     "esperados": 0.0051,
+     "prob": 0.0051,
      "accidentes_anio": 7.857,
      "pct_graves": 7.3,
      "hora_pico": 15,
@@ -1957,8 +1965,8 @@
      "carretera": "BI-631",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0043,
-     "prob": 0.0043,
+     "esperados": 0.0035,
+     "prob": 0.0035,
      "accidentes_anio": 5.429,
      "pct_graves": 10.5,
      "hora_pico": 19,
@@ -1969,325 +1977,11 @@
      "carretera": "BI-2238",
      "km_ini": 30,
      "km_fin": 35,
-     "esperados": 0.0026,
-     "prob": 0.0026,
+     "esperados": 0.0021,
+     "prob": 0.0021,
      "accidentes_anio": 3.286,
      "pct_graves": 0.0,
      "hora_pico": 17,
-     "imd": null,
-     "ip": null
-    }
-   ]
-  },
-  {
-   "id": "ARTAZA",
-   "nombre": "Artaza (Leioa)",
-   "lat": 43.335,
-   "lon": -2.987,
-   "salidas_esperadas_6h": 0.8,
-   "normal_6h": 0.8,
-   "prob_6h": 0.552,
-   "ratio_max": 1.0,
-   "nivel": "verde",
-   "hora_pico": "2026-12-28T17:00:00",
-   "factores": [],
-   "situacion_ahora": "",
-   "situaciones_6h": [],
-   "directo": {},
-   "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.1533,
-     "prob": 0.142,
-     "normal": 0.1533,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0481,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0284,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0179,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 13.3,
-      "humedad": 82.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 1.7,
-      "racha_kmh": 26.6,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 12.2,
-      "dir_viento": 315.0,
-      "factor_racha": 2.2,
-      "dpresion_12h": 0.4,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.2
-     }
-    },
-    {
-     "hora": "2026-12-28T18:00:00",
-     "lambda": 0.1546,
-     "prob": 0.143,
-     "normal": 0.1546,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0481,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0284,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0185,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.8,
-      "humedad": 83.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 1.2,
-      "racha_kmh": 22.7,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 11.8,
-      "dir_viento": 333.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": 0.0,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.2
-     }
-    },
-    {
-     "hora": "2026-12-28T19:00:00",
-     "lambda": 0.1525,
-     "prob": 0.141,
-     "normal": 0.1525,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0481,
-       "mult": 1.0
-      },
-      {
-       "familia": "METEO_ASISTENCIA",
-       "lambda": 0.0284,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0179,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.5,
-      "humedad": 84.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 1.0,
-      "racha_kmh": 18.4,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 9.2,
-      "dir_viento": 321.0,
-      "factor_racha": 2.0,
-      "dpresion_12h": 0.3,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.2
-     }
-    },
-    {
-     "hora": "2026-12-28T20:00:00",
-     "lambda": 0.1196,
-     "prob": 0.113,
-     "normal": 0.1196,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0356,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0191,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.7,
-      "humedad": 82.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.5,
-      "racha_kmh": 22.0,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 11.2,
-      "dir_viento": 315.0,
-      "factor_racha": 2.0,
-      "dpresion_12h": 0.1,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.1
-     }
-    },
-    {
-     "hora": "2026-12-28T21:00:00",
-     "lambda": 0.1136,
-     "prob": 0.107,
-     "normal": 0.1136,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0356,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0191,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.5,
-      "humedad": 87.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.5,
-      "racha_kmh": 21.8,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 8.9,
-      "dir_viento": 328.0,
-      "factor_racha": 2.5,
-      "dpresion_12h": 0.7,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.1
-     }
-    },
-    {
-     "hora": "2026-12-28T22:00:00",
-     "lambda": 0.1095,
-     "prob": 0.104,
-     "normal": 0.1095,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0356,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_FORESTAL_EXTERIOR",
-       "lambda": 0.0191,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0181,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.4,
-      "humedad": 87.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 0.4,
-      "racha_kmh": 24.8,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 12.9,
-      "dir_viento": 351.0,
-      "factor_racha": 1.9,
-      "dpresion_12h": 0.6,
-      "lluvia_72h": 25.7,
-      "ola_m": 2.1
-     }
-    }
-   ],
-   "carreteras": [
-    {
-     "carretera": "BI-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0242,
-     "prob": 0.024,
-     "accidentes_anio": 28.143,
-     "pct_graves": 3.6,
-     "hora_pico": 14,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "N-637",
-     "km_ini": 10,
-     "km_fin": 15,
-     "esperados": 0.0215,
-     "prob": 0.0213,
-     "accidentes_anio": 25.0,
-     "pct_graves": 4.6,
-     "hora_pico": 7,
-     "imd": null,
-     "ip": null
-    },
-    {
-     "carretera": "BI-637",
-     "km_ini": 5,
-     "km_fin": 10,
-     "esperados": 0.0098,
-     "prob": 0.0098,
-     "accidentes_anio": 11.429,
-     "pct_graves": 5.0,
-     "hora_pico": 18,
      "imd": null,
      "ip": null
     }
@@ -2298,60 +1992,20 @@
    "nombre": "Zalla",
    "lat": 43.213,
    "lon": -3.137,
-   "salidas_esperadas_6h": 0.2,
-   "normal_6h": 0.2,
-   "prob_6h": 0.184,
-   "ratio_max": 1.0,
+   "salidas_esperadas_6h": 0.18,
+   "normal_6h": 0.18,
+   "prob_6h": 0.167,
+   "ratio_max": 1.05,
    "nivel": "verde",
-   "hora_pico": "2026-12-28T17:00:00",
-   "factores": [],
+   "hora_pico": "2026-12-28T23:00:00",
+   "factores": [
+    "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+    "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+   ],
    "situacion_ahora": "",
    "situaciones_6h": [],
    "directo": {},
    "horas": [
-    {
-     "hora": "2026-12-28T17:00:00",
-     "lambda": 0.044,
-     "prob": 0.043,
-     "normal": 0.044,
-     "ratio": 1.0,
-     "nivel": "verde",
-     "familias_top": [
-      {
-       "familia": "RESCATE_SALVAMENTO",
-       "lambda": 0.0121,
-       "mult": 1.0
-      },
-      {
-       "familia": "INCENDIO_URBANO",
-       "lambda": 0.0073,
-       "mult": 1.0
-      },
-      {
-       "familia": "TRAFICO",
-       "lambda": 0.0068,
-       "mult": 1.0
-      }
-     ],
-     "factores": [],
-     "situaciones": [],
-     "situacion_txt": "",
-     "meteo": {
-      "temp": 12.7,
-      "humedad": 86.0,
-      "lluvia_1h": 0.0,
-      "lluvia_12h": 3.0,
-      "racha_kmh": 12.2,
-      "viento_sur": false,
-      "dias_sin_lluvia": 0.0,
-      "viento_kmh": 4.8,
-      "dir_viento": 297.0,
-      "factor_racha": 2.4,
-      "dpresion_12h": 0.2,
-      "lluvia_72h": 20.4,
-      "ola_m": null
-     }
-    },
     {
      "hora": "2026-12-28T18:00:00",
      "lambda": 0.0443,
@@ -2566,6 +2220,52 @@
       "lluvia_72h": 20.4,
       "ola_m": null
      }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.0225,
+     "prob": 0.022,
+     "normal": 0.0215,
+     "ratio": 1.05,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0067,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.005,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0046,
+       "mult": 1.0
+      }
+     ],
+     "factores": [
+      "Lluvia débil (0,1-1 mm/h): accidentes ×1.4 (medido por horas)",
+      "Lluvia débil (0,1-1 mm/h): caídas de objetos/árboles ×1.1 (medido por horas)"
+     ],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 10.2,
+      "humedad": 95.0,
+      "lluvia_1h": 0.2,
+      "lluvia_12h": 0.2,
+      "racha_kmh": 9.1,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 2.9,
+      "dir_viento": 255.0,
+      "factor_racha": 1.8,
+      "dpresion_12h": 0.4,
+      "lluvia_72h": 20.7,
+      "ola_m": null
+     }
     }
    ],
    "carreteras": [
@@ -2573,8 +2273,8 @@
      "carretera": "BI-636",
      "km_ini": 15,
      "km_fin": 20,
-     "esperados": 0.0038,
-     "prob": 0.0038,
+     "esperados": 0.0031,
+     "prob": 0.0031,
      "accidentes_anio": 4.714,
      "pct_graves": 18.2,
      "hora_pico": 8,
@@ -2585,8 +2285,8 @@
      "carretera": "BI-636",
      "km_ini": 20,
      "km_fin": 25,
-     "esperados": 0.0026,
-     "prob": 0.0026,
+     "esperados": 0.0022,
+     "prob": 0.0022,
      "accidentes_anio": 3.286,
      "pct_graves": 4.3,
      "hora_pico": 18,
@@ -2597,11 +2297,325 @@
      "carretera": "BI-3651",
      "km_ini": 10,
      "km_fin": 15,
-     "esperados": 0.0024,
-     "prob": 0.0024,
+     "esperados": 0.002,
+     "prob": 0.002,
      "accidentes_anio": 3.0,
      "pct_graves": 14.3,
      "hora_pico": 11,
+     "imd": null,
+     "ip": null
+    }
+   ]
+  },
+  {
+   "id": "ARTAZA",
+   "nombre": "Artaza (Leioa)",
+   "lat": 43.335,
+   "lon": -2.987,
+   "salidas_esperadas_6h": 0.76,
+   "normal_6h": 0.76,
+   "prob_6h": 0.531,
+   "ratio_max": 1.0,
+   "nivel": "verde",
+   "hora_pico": "2026-12-28T18:00:00",
+   "factores": [],
+   "situacion_ahora": "",
+   "situaciones_6h": [],
+   "directo": {},
+   "horas": [
+    {
+     "hora": "2026-12-28T18:00:00",
+     "lambda": 0.1546,
+     "prob": 0.143,
+     "normal": 0.1546,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0481,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0284,
+       "mult": 1.0
+      },
+      {
+       "familia": "TRAFICO",
+       "lambda": 0.0185,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.8,
+      "humedad": 83.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 1.2,
+      "racha_kmh": 22.7,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 11.8,
+      "dir_viento": 333.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 0.0,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.2
+     }
+    },
+    {
+     "hora": "2026-12-28T19:00:00",
+     "lambda": 0.1525,
+     "prob": 0.141,
+     "normal": 0.1525,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0481,
+       "mult": 1.0
+      },
+      {
+       "familia": "METEO_ASISTENCIA",
+       "lambda": 0.0284,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0179,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.5,
+      "humedad": 84.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 1.0,
+      "racha_kmh": 18.4,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 9.2,
+      "dir_viento": 321.0,
+      "factor_racha": 2.0,
+      "dpresion_12h": 0.3,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.2
+     }
+    },
+    {
+     "hora": "2026-12-28T20:00:00",
+     "lambda": 0.1196,
+     "prob": 0.113,
+     "normal": 0.1196,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0356,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0191,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.7,
+      "humedad": 82.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 22.0,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 11.2,
+      "dir_viento": 315.0,
+      "factor_racha": 2.0,
+      "dpresion_12h": 0.1,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.1
+     }
+    },
+    {
+     "hora": "2026-12-28T21:00:00",
+     "lambda": 0.1136,
+     "prob": 0.107,
+     "normal": 0.1136,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0356,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0191,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.5,
+      "humedad": 87.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.5,
+      "racha_kmh": 21.8,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 8.9,
+      "dir_viento": 328.0,
+      "factor_racha": 2.5,
+      "dpresion_12h": 0.7,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.1
+     }
+    },
+    {
+     "hora": "2026-12-28T22:00:00",
+     "lambda": 0.1095,
+     "prob": 0.104,
+     "normal": 0.1095,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0356,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0191,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.4,
+      "humedad": 87.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.4,
+      "racha_kmh": 24.8,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 12.9,
+      "dir_viento": 351.0,
+      "factor_racha": 1.9,
+      "dpresion_12h": 0.6,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.1
+     }
+    },
+    {
+     "hora": "2026-12-28T23:00:00",
+     "lambda": 0.1081,
+     "prob": 0.102,
+     "normal": 0.1081,
+     "ratio": 1.0,
+     "nivel": "verde",
+     "familias_top": [
+      {
+       "familia": "RESCATE_SALVAMENTO",
+       "lambda": 0.0356,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_FORESTAL_EXTERIOR",
+       "lambda": 0.0191,
+       "mult": 1.0
+      },
+      {
+       "familia": "INCENDIO_URBANO",
+       "lambda": 0.0181,
+       "mult": 1.0
+      }
+     ],
+     "factores": [],
+     "situaciones": [],
+     "situacion_txt": "",
+     "meteo": {
+      "temp": 12.1,
+      "humedad": 87.0,
+      "lluvia_1h": 0.0,
+      "lluvia_12h": 0.1,
+      "racha_kmh": 22.8,
+      "viento_sur": false,
+      "dias_sin_lluvia": 0.0,
+      "viento_kmh": 12.7,
+      "dir_viento": 30.0,
+      "factor_racha": 1.8,
+      "dpresion_12h": 0.3,
+      "lluvia_72h": 25.7,
+      "ola_m": 2.1
+     }
+    }
+   ],
+   "carreteras": [
+    {
+     "carretera": "BI-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.0202,
+     "prob": 0.02,
+     "accidentes_anio": 28.143,
+     "pct_graves": 3.6,
+     "hora_pico": 14,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "N-637",
+     "km_ini": 10,
+     "km_fin": 15,
+     "esperados": 0.018,
+     "prob": 0.0178,
+     "accidentes_anio": 25.0,
+     "pct_graves": 4.6,
+     "hora_pico": 7,
+     "imd": null,
+     "ip": null
+    },
+    {
+     "carretera": "BI-637",
+     "km_ini": 5,
+     "km_fin": 10,
+     "esperados": 0.0082,
+     "prob": 0.0082,
+     "accidentes_anio": 11.429,
+     "pct_graves": 5.0,
+     "hora_pico": 18,
      "imd": null,
      "ip": null
     }
