@@ -1,46 +1,46 @@
 # AURIA — Accidentes y obstáculos con hora exacta frente a la meteo de esa hora
-Generado 2026-12-31. Incidencias de tráfico de Open Data Euskadi (Bizkaia sin Bilbao ciudad) × meteo horaria ERA5 de la zona de cada parque.
+Generado 2027-01-01. Incidencias de tráfico de Open Data Euskadi (Bizkaia sin Bilbao ciudad) × meteo horaria ERA5 de la zona de cada parque.
 
-## Accidente: 7,855 casos en 61 meses completos (2021-03-01 → 2026-11-25) · meteo: estaciones Euskalmet (medido)
-Mejora en la validación según la fuente de meteo: ERA5 0.34 % · estaciones 0.37 %
-Validación 2025-2026 (1616 casos): desviación 12312.8 → 12267.4 (**+0.37 %**) · en directo: sí
-
-| situación en esa hora | riesgo relativo | IC 95 % | horas | casos |
-|---|---:|---|---:|---:|
-| Lluvia fuerte (≥4 mm/h) | ×1.81 ✓ | 1.46-2.24 | 1,689 | 86 |
-| Helada | ×1.42 | 0.86-2.33 | 834 | 13 |
-| Lluvia débil (0,1-1 mm/h) | ×1.41 ✓ | 1.31-1.52 | 31,359 | 955 |
-| Nieve | ×1.31 | 0.77-2.22 | 206 | 11 |
-| Lluvia persistente | ×1.31 ✓ | 1.17-1.47 | 8,708 | 362 |
-| Lluvia moderada (1-4 mm/h) | ×1.27 ✓ | 1.14-1.41 | 12,045 | 396 |
-| Posible niebla (HR ≥97 %, sin viento) | ×1.05 | 0.96-1.16 | 31,796 | 427 |
-| Norte persistente | ×0.99 | 0.6-1.62 | 380 | 12 |
-| Fiesta local en la zona (y su víspera por la tarde) | ×0.97 | 0.83-1.13 | 6,444 | 151 |
-| Calor | ×0.95 | 0.84-1.08 | 15,690 | 245 |
-| Borrasca | ×0.94 | 0.84-1.06 | 11,070 | 279 |
-| Primera lluvia tras ≥3 días secos | ×0.86 ✓ | 0.75-0.98 | 9,732 | 270 |
-| Sur racheado | ×0.8 ✓ | 0.68-0.95 | 6,381 | 136 |
-| Rachas ≥70 km/h | ×0.78 ✓ | 0.65-0.95 | 5,883 | 109 |
-
-## Obstaculo: 5,284 casos en 59 meses completos (2021-04-01 → 2026-11-25) · meteo: ERA5 (reanálisis)
-Mejora en la validación según la fuente de meteo: ERA5 1.86 % · estaciones 1.75 %
-Validación 2025-2026 (1119 casos): desviación 9610.8 → 9432.1 (**+1.86 %**) · en directo: sí
+## Accidente: 7,962 casos en 62 meses completos (2021-03-01 → 2026-12-26) · meteo: estaciones Euskalmet (medido)
+Mejora en la validación según la fuente de meteo: ERA5 0.31 % · estaciones 0.33 %
+Validación 2025-2026 (1723 casos): desviación 13129.6 → 13086.7 (**+0.33 %**) · en directo: sí
 
 | situación en esa hora | riesgo relativo | IC 95 % | horas | casos |
 |---|---:|---|---:|---:|
-| Rachas ≥70 km/h | ×3.85 ✓ | 3.37-4.4 | 1,868 | 310 |
-| Norte persistente | ×2.17 ✓ | 1.75-2.7 | 805 | 101 |
-| Lluvia fuerte (≥4 mm/h) | ×2.06 ✓ | 1.69-2.5 | 1,262 | 110 |
-| Sur racheado | ×2.02 ✓ | 1.69-2.43 | 2,511 | 127 |
-| Lluvia moderada (1-4 mm/h) | ×1.62 ✓ | 1.48-1.77 | 14,142 | 575 |
-| Lluvia persistente | ×1.58 ✓ | 1.42-1.75 | 7,805 | 471 |
-| Nieve | ×1.57 | 0.85-2.9 | 206 | 8 |
-| Helada | ×1.52 | 0.96-2.4 | 666 | 16 |
-| Borrasca | ×1.14 ✓ | 1.03-1.27 | 10,982 | 411 |
-| Lluvia débil (0,1-1 mm/h) | ×1.12 ✓ | 1.06-1.18 | 70,078 | 1366 |
-| Calor | ×1.11 | 0.96-1.28 | 13,479 | 176 |
-| Fiesta local en la zona (y su víspera por la tarde) | ×1.01 | 0.83-1.22 | 6,042 | 102 |
-| Primera lluvia tras ≥3 días secos | ×0.7 ✓ | 0.6-0.81 | 12,477 | 176 |
-| Posible niebla (HR ≥97 %, sin viento) | ×0.69 ✓ | 0.59-0.8 | 22,763 | 152 |
+| Lluvia fuerte (≥4 mm/h) | ×1.83 ✓ | 1.48-2.26 | 1,730 | 87 |
+| Helada | ×1.42 | 0.86-2.34 | 834 | 13 |
+| Lluvia débil (0,1-1 mm/h) | ×1.4 ✓ | 1.31-1.51 | 32,173 | 973 |
+| Nieve | ×1.33 | 0.78-2.26 | 206 | 11 |
+| Lluvia moderada (1-4 mm/h) | ×1.27 ✓ | 1.15-1.42 | 12,451 | 404 |
+| Lluvia persistente | ×1.26 ✓ | 1.13-1.41 | 9,448 | 378 |
+| Posible niebla (HR ≥97 %, sin viento) | ×1.05 | 0.96-1.16 | 32,470 | 436 |
+| Norte persistente | ×0.98 | 0.6-1.61 | 382 | 12 |
+| Fiesta local en la zona (y su víspera por la tarde) | ×0.96 | 0.8-1.14 | 5,610 | 125 |
+| Calor | ×0.95 | 0.84-1.07 | 15,690 | 245 |
+| Borrasca | ×0.95 | 0.85-1.07 | 11,298 | 285 |
+| Primera lluvia tras ≥3 días secos | ×0.88 | 0.77-1.0 | 9,935 | 279 |
+| Sur racheado | ×0.8 ✓ | 0.67-0.94 | 6,447 | 137 |
+| Rachas ≥70 km/h | ×0.79 ✓ | 0.65-0.95 | 6,001 | 111 |
+
+## Obstaculo: 5,376 casos en 60 meses completos (2021-04-01 → 2026-12-26) · meteo: ERA5 (reanálisis)
+Mejora en la validación según la fuente de meteo: ERA5 2.36 % · estaciones 1.97 %
+Validación 2025-2026 (1211 casos): desviación 10409.5 → 10163.6 (**+2.36 %**) · en directo: sí
+
+| situación en esa hora | riesgo relativo | IC 95 % | horas | casos |
+|---|---:|---|---:|---:|
+| Rachas ≥70 km/h | ×3.85 ✓ | 3.38-4.39 | 1,903 | 315 |
+| Norte persistente | ×2.25 ✓ | 1.83-2.78 | 855 | 108 |
+| Lluvia fuerte (≥4 mm/h) | ×2.06 ✓ | 1.7-2.5 | 1,275 | 110 |
+| Sur racheado | ×2.02 ✓ | 1.69-2.43 | 2,512 | 127 |
+| Lluvia moderada (1-4 mm/h) | ×1.67 ✓ | 1.53-1.83 | 14,683 | 615 |
+| Lluvia persistente | ×1.56 ✓ | 1.41-1.72 | 8,693 | 514 |
+| Helada | ×1.55 | 0.98-2.45 | 648 | 16 |
+| Nieve | ×1.55 | 0.84-2.86 | 206 | 8 |
+| Borrasca | ×1.15 ✓ | 1.03-1.27 | 11,210 | 415 |
+| Lluvia débil (0,1-1 mm/h) | ×1.11 ✓ | 1.05-1.18 | 71,136 | 1379 |
+| Calor | ×1.11 | 0.96-1.28 | 13,791 | 179 |
+| Fiesta local en la zona (y su víspera por la tarde) | ×1.05 | 0.86-1.27 | 5,208 | 96 |
+| Primera lluvia tras ≥3 días secos | ×0.68 ✓ | 0.59-0.8 | 12,789 | 176 |
+| Posible niebla (HR ≥97 %, sin viento) | ×0.67 ✓ | 0.57-0.78 | 23,437 | 156 |
 
 _Riesgo relativo = accidentes en una hora con esa situación ÷ en una hora parecida (mismo parque, mes, tipo de día y hora) sin ella. ✓ = efecto claro._
